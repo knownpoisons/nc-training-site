@@ -6,7 +6,7 @@
 import { REPORTING_INTAKE, REPORTING_PLAN, REPORTING_TRANSCRIPT, SCOPING_OPTIONS, SCOPING_TRANSCRIPT, TIMESHEETS_BRIEF } from "./big5-docs";
 
 /** When the quickfire summary was last checked. */
-export const B5_UPDATED = "Fri 27 Nov";
+export const B5_UPDATED = "Mon 30 Nov";
 
 export const B5_STAGES = ["Intake", "Plan", "Build", "Test", "Live"] as const;
 /** -1 = not started; 0..4 = the stage it is working through now. */
@@ -35,6 +35,17 @@ const KICKOFF: B5Note = {
   date: "Wed 21 Oct", title: "Kickoff", who: "Ed, Micky, Allyssa, Fergus, Sam, Jem",
   heard: ["Big 5 confirmed, no sixth job.", "Owners named for each job (below each card)."],
   decided: ["Jem runs a 30 to 45 minute intake per job with its owners."],
+};
+
+const PROGRESS_CHECK: B5Note = {
+  date: "Mon 30 Nov", title: "Slack update", who: "Ed, Micky, Fergus",
+  heard: ["Ed asked for an update on the Big 5: from where he sits it looks at a standstill."],
+  decided: ["Ed wants each team on each job to share a deadline and the milestones to get there."],
+  open: ["Micky offered to put an initiatives meeting in before Wednesday's leadership meeting (Wed 2 Dec) to run through progress on each job and lock in deadlines. Not booked yet."],
+  actions: [
+    { task: "Book an initiatives meeting with everyone on the Big 5, before Wednesday leadership", who: "Micky", when: "proposed Wed 2 Dec, to confirm" },
+    { task: "Bring a deadline and milestones for each job to that meeting", who: "Each job's owners, Jem", when: "to confirm" },
+  ],
 };
 
 export const BIG5: B5Job[] = [
@@ -66,7 +77,7 @@ export const BIG5: B5Job[] = [
       { id: "scoping-6", stage: 2, task: "Build Barry into the Claude Team setup on the approved quote formats", who: "Jem", when: "to confirm" },
       { id: "scoping-7", stage: 3, task: "Run three real scopes through it with the owners", who: "Allyssa, Sam", when: "to confirm" },
     ],
-    notes: [{
+    notes: [PROGRESS_CHECK, {
       date: "Wed 11 Nov", title: "Slack update", who: "Sam, Jem",
       heard: ["Sam sent times for his three remaining Big 5 sessions, all after he's back. His Claude Console invite hasn't reached his inbox yet."],
       decided: ["Booked: timesheets Tue 17 Nov and budgets and invoicing Thu 19 Nov, both 10:30 Munich time.", "Jem asked to move task management to Thu 19 Nov at 13:15 Munich, as Fri 20 is his day off."],
@@ -146,7 +157,7 @@ export const BIG5: B5Job[] = [
       { id: "timesheets-8", stage: 3, task: "4-week pilot with about 6 volunteers across both offices", who: "Micky, Sam", when: "to confirm" },
       { id: "timesheets-9", stage: 4, task: "Go or no-go at a capacity meeting before the January rollout", who: "Ed, Micky", when: "before January" },
     ],
-    notes: [{
+    notes: [PROGRESS_CHECK, {
       date: "Fri 27 Nov", title: "Email update", who: "Micky",
       heard: [
         "Micky sent an invite for Resourcing & Capacity V.02 on Tue 8 Dec, 11am Bangkok time, with Ed, Fergus, Stef, Allyssa and Jem.",
@@ -285,7 +296,7 @@ export const BIG5: B5Job[] = [
       { id: "reporting-28", stage: 4, task: "Move the portal to a Two Palms domain with Workspace sign-in before any regulated client (Bank First) or Netflix goes near it", who: "Jem, Micky", when: "to confirm" },
       { id: "reporting-14", stage: 4, task: "Lock the template and roll it out client by client (Owala, Zambrero once on Sprout, then the rest)", who: "Stef, Fergus", when: "to confirm" },
     ],
-    notes: [{
+    notes: [PROGRESS_CHECK, {
       date: "Mon 23 Nov", title: "Slack update", who: "Nicky, Stef",
       heard: [
         "Zambrero have sent a list of requests for their reporting dashboard. Stef is working through them with Claude.",
@@ -375,7 +386,7 @@ export const BIG5: B5Job[] = [
       { id: "finance-2", stage: 0, task: "Book the intake call", who: "Jem", when: "Wed 11 Nov", done: true },
       { id: "finance-3", stage: 0, task: "Hold the intake call", who: "Sam, Jem (Ed, Allyssa)", when: "to confirm" },
     ],
-    notes: [{
+    notes: [PROGRESS_CHECK, {
       date: "Wed 18 Nov", title: "Update", who: "Jem",
       heard: ["The intake listed for Thu 19 Nov wasn't booked: Sam was away. To rebook."],
     }, {
@@ -402,7 +413,7 @@ export const BIG5: B5Job[] = [
       { id: "tasks-1", stage: 0, task: "Book the intake call", who: "Jem", when: "to confirm" },
       { id: "tasks-2", stage: 0, task: "Decide where a task lives: personal to-do or client board", who: "Nicky, Sam", when: "to confirm" },
     ],
-    notes: [{
+    notes: [PROGRESS_CHECK, {
       date: "Thu 19 Nov", title: "Slack update", who: "Stef",
       heard: ["Stef has set Claude up to run her post-WIP steps on its own once a client WIP wraps: a client follow-up email with tasks split into ours and theirs, an internal WIP summary with actions posted to the client's Slack channel, and an update to the WIP tracker (that last one still being tested)."],
       open: ["Whether Stef's setup is the starting point for the WIP and follow-up part of this job."],
