@@ -48,6 +48,27 @@ const PROGRESS_CHECK: B5Note = {
   ],
 };
 
+const DEADLINES_REPLY: B5Note = {
+  date: "Mon 30 Nov", title: "Slack update (later)", who: "Jem, Ed",
+  heard: [
+    "Jem replied to Ed in the Scoping thread with where each job stands. Scoping: quote format agreed, Barry is the base, rate card pulled into one place. Timesheets: plan agreed with Micky, Productive review booked Tue 8 Dec. Reporting: Turo pilot aiming for 18 Dec, waiting on Stef's Sprout export and Fergus's PR reports. Finance and tasks: not started, intakes being rebooked with Sam.",
+    "Ed said he hadn't known about the pricing recording he and Sam owe.",
+  ],
+  decided: [
+    "Ed will book the pricing recording with Sam and Jem.",
+    "Jem will set a deadline and milestones for each of the five on Fri 4 Dec, assuming owners make progress this week.",
+  ],
+  open: [
+    "Ed wants a completion date for each job shown in the hub, and asked who keeps the initiatives moving: Micky, Jem or someone else.",
+    "Jem suggested skipping the Big 5 run-through at Wednesday's leadership meeting and offered Micky a 1:1 walkthrough instead. No reply from Micky yet.",
+  ],
+  actions: [
+    { task: "Book the 20 to 30 minute pricing recording", who: "Ed (with Sam, Jem)", when: "to confirm" },
+    { task: "Set a deadline and milestones for each Big 5 job", who: "Jem", when: "Fri 4 Dec" },
+    { task: "Book the task management intake (Jem has sent Sam a booking link)", who: "Sam", when: "to confirm" },
+  ],
+};
+
 export const BIG5: B5Job[] = [
   {
     id: "scoping", n: 1, name: "Scoping to flighting", short: "Scoping",
@@ -71,12 +92,12 @@ export const BIG5: B5Job[] = [
       { id: "scoping-16", stage: 1, task: "Check which email Sam's Claude Console invite went to, so he can accept it", who: "Micky (Jem to ping)", when: "to confirm" },
       { id: "scoping-15", stage: 1, task: "Work out the Munich version of the quote and finance side (Qonto, DATEV). Not urgent, but don't build everything around Xero", who: "to confirm", when: "to confirm" },
       { id: "scoping-8", stage: 1, task: "Update the rate cards into one live source: per client, per role, AU and Germany", who: "Allyssa, Ed", when: "to confirm" },
-      { id: "scoping-9", stage: 1, task: "Record 20 to 30 minutes on how you want to price from now on (Barry's context)", who: "Ed, Sam", when: "to confirm" },
+      { id: "scoping-9", stage: 1, task: "Record 20 to 30 minutes on how you want to price from now on (Barry's context). Ed is booking it in with Sam and Jem", who: "Ed, Sam", when: "to confirm" },
       { id: "scoping-5", stage: 1, task: "Decide time-based or output-based pricing (its own session)", who: "Ed, Fergus, Jem", when: "to confirm" },
       { id: "scoping-6", stage: 2, task: "Build Barry into the Claude Team setup on the approved quote formats", who: "Jem", when: "to confirm" },
       { id: "scoping-7", stage: 3, task: "Run three real scopes through it with the owners", who: "Allyssa, Sam", when: "to confirm" },
     ],
-    notes: [PROGRESS_CHECK, {
+    notes: [DEADLINES_REPLY, PROGRESS_CHECK, {
       date: "Wed 11 Nov", title: "Slack update", who: "Sam, Jem",
       heard: ["Sam sent times for his three remaining Big 5 sessions, all after he's back. His Claude Console invite hasn't reached his inbox yet."],
       decided: ["Booked: timesheets Tue 17 Nov and budgets and invoicing Thu 19 Nov, both 10:30 Munich time.", "Jem asked to move task management to Thu 19 Nov at 13:15 Munich, as Fri 20 is his day off."],
@@ -155,7 +176,7 @@ export const BIG5: B5Job[] = [
       { id: "timesheets-8", stage: 3, task: "4-week pilot with about 6 volunteers across both offices", who: "Micky, Sam", when: "to confirm" },
       { id: "timesheets-9", stage: 4, task: "Go or no-go at a capacity meeting before the January rollout", who: "Ed, Micky", when: "before January" },
     ],
-    notes: [PROGRESS_CHECK, {
+    notes: [DEADLINES_REPLY, PROGRESS_CHECK, {
       date: "Mon 30 Nov", title: "Update", who: "Jem",
       heard: ["Correction: the timesheet setup being shared is Lucy's. Jem asked Lucy for it as a skill file today."],
       actions: [{ task: "Send Jem the timesheet skill file", who: "Lucy", when: "before training" }],
@@ -298,7 +319,7 @@ export const BIG5: B5Job[] = [
       { id: "reporting-28", stage: 4, task: "Move the portal to a Two Palms domain with Workspace sign-in before any regulated client (Bank First) or Netflix goes near it", who: "Jem, Micky", when: "to confirm" },
       { id: "reporting-14", stage: 4, task: "Lock the template and roll it out client by client (Owala, Zambrero once on Sprout, then the rest)", who: "Stef, Fergus", when: "to confirm" },
     ],
-    notes: [PROGRESS_CHECK, {
+    notes: [DEADLINES_REPLY, PROGRESS_CHECK, {
       date: "Mon 23 Nov", title: "Slack update", who: "Nicky, Stef",
       heard: [
         "Zambrero have sent a list of requests for their reporting dashboard. Stef is working through them with Claude.",
@@ -388,7 +409,7 @@ export const BIG5: B5Job[] = [
       { id: "finance-2", stage: 0, task: "Book the intake call", who: "Jem", when: "Wed 11 Nov", done: true },
       { id: "finance-3", stage: 0, task: "Hold the intake call", who: "Sam, Jem (Ed, Allyssa)", when: "to confirm" },
     ],
-    notes: [PROGRESS_CHECK, {
+    notes: [DEADLINES_REPLY, PROGRESS_CHECK, {
       date: "Wed 18 Nov", title: "Update", who: "Jem",
       heard: ["The intake listed for Thu 19 Nov wasn't booked: Sam was away. To rebook."],
     }, {
@@ -410,12 +431,12 @@ export const BIG5: B5Job[] = [
     quick: "Not started: Sam was away and the owner is changing. Munich intake with Sam and Will first; Australia starts in the new GAD's first week in December, with Fergus's WIP and follow-up standards folded in.",
     stage: -1,
     now: "Not started. Sam was away and the owner is changing: Nicky finishes 24 Nov and the new Group Account Director starts in December. Munich goes first with Sam and Will; Australia starts with the new GAD.",
-    next: { what: "Book the Munich intake", who: "Sam, Jem", when: "to confirm" },
+    next: { what: "Book the Munich intake: Jem has sent Sam a booking link", who: "Sam", when: "to confirm" },
     todos: [
-      { id: "tasks-1", stage: 0, task: "Book the intake call", who: "Jem", when: "to confirm" },
+      { id: "tasks-1", stage: 0, task: "Book the intake call (booking link sent to Sam, Mon 30 Nov)", who: "Sam, Jem", when: "to confirm" },
       { id: "tasks-2", stage: 0, task: "Decide where a task lives: personal to-do or client board", who: "Nicky, Sam", when: "to confirm" },
     ],
-    notes: [PROGRESS_CHECK, {
+    notes: [DEADLINES_REPLY, PROGRESS_CHECK, {
       date: "Thu 19 Nov", title: "Slack update", who: "Stef",
       heard: ["Stef has set Claude up to run her post-WIP steps on its own once a client WIP wraps: a client follow-up email with tasks split into ours and theirs, an internal WIP summary with actions posted to the client's Slack channel, and an update to the WIP tracker (that last one still being tested)."],
       open: ["Whether Stef's setup is the starting point for the WIP and follow-up part of this job."],
