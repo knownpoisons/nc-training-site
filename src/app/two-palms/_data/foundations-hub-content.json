@@ -1047,13 +1047,14 @@
         }
       },
       "line": "Build a tool for your own week. Use it. Bin it.",
-      "goal": "Everyone makes a disposable tool for their own work, and a deck in the Two Palms template.",
+      "goal": "Everyone makes a small tool for their own week that answers one question at a glance.",
       "cover": [
-        "Artifacts: tools you make in chat (a page, checklist, tracker, calculator)",
-        "Presets, not software. Make it, use it, bin it",
+        "Spotlight: a social scope tracker that says if we're on track, behind or over-servicing",
+        "One question, at a glance: green, orange, red",
+        "Make it, use it, bin it: tools you make in a chat",
         "Make-a-thon: build a tool from your Time · Money · Pain answer",
-        "A deck in the Two Palms template, with the images in it",
-        "Where images come from, and the rules for using them"
+        "Hit the limit? Make it lean",
+        "Tool to deck, and where it all came from"
       ],
       "homework": [
         {
@@ -1062,48 +1063,55 @@
         },
         {
           "type": "share",
-          "text": "Post a 30-second screen recording of it."
+          "text": "Post a 30-second screen recording in #tpm_ai_training: what would you change?"
         }
       ],
       "slack": "Show the tool. What would you change?",
       "slides": [
+        "One question, at a glance",
         "Make it, use it, bin it",
+        "Make it lean",
         "Provenance"
       ],
       "ros": [
         [
-          "0-5",
-          "Recap"
+          "0-4",
+          "Welcome, wins since last week"
         ],
         [
-          "5-15",
-          "Artifacts"
+          "4-11",
+          "Spotlight, and the one-question rule"
         ],
         [
-          "15-40",
-          "Make-a-thon; role examples: AM client recap page, ops self-checking checklist, editor licensing tracker"
+          "11-18",
+          "Make it, use it, bin it, and the make prompt"
         ],
         [
-          "40-50",
-          "The deck in the Two Palms template with images (needs the image connector)"
+          "18-42",
+          "Make-a-thon, then show and tell"
         ],
         [
-          "50-55",
-          "Provenance: image rules, client AI levels for visuals, keep the receipts"
+          "42-54",
+          "Make it lean, tool to deck, provenance"
         ],
         [
-          "55-60",
-          "Homework"
+          "54-60",
+          "This week, last line"
         ]
       ],
-      "notes": "Deck images depend on the OpenAI image connector being live.",
+      "notes": "Timesheet skill is not installed in this session: Lucy's version is being tested by 1 to 2 people first.",
       "number": "05",
       "label": "AI Foundations Training · Session 5: Make",
       "status": "upcoming",
       "recording_url": null,
       "cheat_sheet": null,
       "wrap_notes": null,
-      "meet_url": null
+      "meet_url": null,
+      "before": [
+        "Laptop open, Claude open, everything else closed",
+        "Know your Time · Money · Pain answer: the job that eats your week",
+        "Missed Session 4? The wrap-up is on the hub"
+      ]
     },
     {
       "n": 6,
