@@ -6,7 +6,7 @@
 import { REPORTING_INTAKE, REPORTING_PLAN, REPORTING_TRANSCRIPT, SCOPING_OPTIONS, SCOPING_TRANSCRIPT, TIMESHEETS_BRIEF } from "./big5-docs";
 
 /** When the quickfire summary was last checked. */
-export const B5_UPDATED = "Mon 30 Nov";
+export const B5_UPDATED = "Tue 1 Dec";
 
 export const B5_STAGES = ["Intake", "Plan", "Build", "Test", "Live"] as const;
 /** -1 = not started; 0..4 = the stage it is working through now. */
@@ -69,6 +69,35 @@ const DEADLINES_REPLY: B5Note = {
   ],
 };
 
+const WEEKLY_UPDATE: B5Note = {
+  date: "Tue 1 Dec", title: "Slack update", who: "Ed, Micky",
+  heard: [
+    "Ed will read Jem's update in the Scoping thread and flag any concerns.",
+    "Micky has sent an invite for Initiatives Connect on Wed 2 Dec, 9 to 9:30am Bangkok (1pm Sydney). The invite doesn't say whether it covers the Big 5.",
+  ],
+  decided: [
+    "Ed wants a weekly automated progress update on the Big 5 sent around, rather than adding work to people's plates. He suggested it could sit with the Monday WIP focus.",
+  ],
+  open: ["What the weekly update looks like, who receives it and which day it goes out."],
+  actions: [
+    { task: "Set up a weekly automated Big 5 progress update (Ed suggests Mondays, with WIP)", who: "Jem", when: "to confirm" },
+  ],
+};
+
+const FERGUS_PR: B5Note = {
+  date: "Mon 30 Nov", title: "Slack update", who: "Fergus, Jem",
+  heard: [
+    "Fergus shared his PR report spreadsheets with Jem, plus links to two of his live client portals (Fat Taco, and Zambrero Side A / Side B).",
+    "Fergus's level-up ideas: read social posts live so the numbers update themselves; prefill earned coverage from Google searches and check once a week for new clips; plug into a media monitoring service (Isentia, Meltwater or Streem) if Two Palms ever takes one on; let the client download the report as a PDF. All of them are about automating further.",
+    "He also sent his Claude's five ideas for the Zambrero portal: a business-results section using Zambrero's own numbers; a check of how much coverage carried the key messages (including the conditions that must sit next to the word free); a reach timeline; a creator leaderboard and content wall; and turning the portal into a repeatable product with a results hub and a one-click case study export.",
+  ],
+  decided: ["Jem: that covers the PR side for the pilot."],
+  open: [
+    "The portal passwords came over in a Slack message. They belong in NordPass with the other logins.",
+    "The product-style ideas (the results hub, the case study export) sit with the earlier note to Ed: client-facing product, outside the signed scope unless he places it.",
+  ],
+};
+
 export const BIG5: B5Job[] = [
   {
     id: "scoping", n: 1, name: "Scoping to flighting", short: "Scoping",
@@ -97,7 +126,7 @@ export const BIG5: B5Job[] = [
       { id: "scoping-6", stage: 2, task: "Build Barry into the Claude Team setup on the approved quote formats", who: "Jem", when: "to confirm" },
       { id: "scoping-7", stage: 3, task: "Run three real scopes through it with the owners", who: "Allyssa, Sam", when: "to confirm" },
     ],
-    notes: [DEADLINES_REPLY, PROGRESS_CHECK, {
+    notes: [WEEKLY_UPDATE, DEADLINES_REPLY, PROGRESS_CHECK, {
       date: "Wed 11 Nov", title: "Slack update", who: "Sam, Jem",
       heard: ["Sam sent times for his three remaining Big 5 sessions, all after he's back. His Claude Console invite hasn't reached his inbox yet."],
       decided: ["Booked: timesheets Tue 17 Nov and budgets and invoicing Thu 19 Nov, both 10:30 Munich time.", "Jem asked to move task management to Thu 19 Nov at 13:15 Munich, as Fri 20 is his day off."],
@@ -176,7 +205,7 @@ export const BIG5: B5Job[] = [
       { id: "timesheets-8", stage: 3, task: "4-week pilot with about 6 volunteers across both offices", who: "Micky, Sam", when: "to confirm" },
       { id: "timesheets-9", stage: 4, task: "Go or no-go at a capacity meeting before the January rollout", who: "Ed, Micky", when: "before January" },
     ],
-    notes: [DEADLINES_REPLY, PROGRESS_CHECK, {
+    notes: [WEEKLY_UPDATE, DEADLINES_REPLY, PROGRESS_CHECK, {
       date: "Mon 30 Nov", title: "Update", who: "Jem",
       heard: ["Correction: the timesheet setup being shared is Lucy's. Jem asked Lucy for it as a skill file today."],
       actions: [{ task: "Send Jem the timesheet skill file", who: "Lucy", when: "before training" }],
@@ -288,7 +317,7 @@ export const BIG5: B5Job[] = [
     tldr: "Every client report is built by hand: someone pulls numbers out of Sprout, Sprinklr or Brandwatch, pastes them into a spreadsheet, and the spreadsheet feeds Fergus's client portal. The portal is good. This job automates the pipe behind it: exports land in a drop-zone, Claude turns them into one standard table, code does the maths, Claude writes the so-what, a check flags gaps, the owner approves in Slack. One locked template, no knobs. First live report is Turo in December.",
     quick: "Stef's pack is in, so we're planning. One Sprout client (Turo), one monthly report, run beside the manual one and live 18 December. Netflix and talent follow in January.",
     stage: 1,
-    now: "Stef's pack is in (client list, three reports, six level-up ideas). Pilot proposed: Turo, November's monthly report, built from a Sprout export and run beside Taryn's manual one. Live 18 Dec. Three inputs block the build: the raw Sprout export, the Sprout plan tier, Fergus's PR reports.",
+    now: "Stef's pack is in (client list, three reports, six level-up ideas). Pilot proposed: Turo, November's monthly report, built from a Sprout export and run beside Taryn's manual one. Live 18 Dec. Fergus's PR reports and level-up ideas are in. Two inputs still block the build: the raw Sprout export and the Sprout plan tier.",
     next: { what: "Send the raw Sprout export behind Turo October and confirm which Sprout plan Two Palms is on", who: "Stef", when: "to confirm" },
     todos: [
       { id: "reporting-2", stage: 0, task: "Book the intake call", who: "Jem", when: "Thu 5 Nov", done: true },
@@ -296,9 +325,9 @@ export const BIG5: B5Job[] = [
       { id: "reporting-4", stage: 0, task: "Hold the intake call", who: "Stef, Fergus, Jem", when: "Thu 5 Nov", done: true },
       { id: "reporting-9", stage: 0, task: "List every client with reports: who handles the data now, which platform it comes from, who has the logins", who: "Stef", when: "Tue 17 Nov", done: true },
       { id: "reporting-6", stage: 0, task: "Share 2 or 3 current reports (Turo October, OM SYSTEM talent wrap, Zambrero October portal)", who: "Stef", when: "Tue 17 Nov", done: true },
-      { id: "reporting-10", stage: 0, task: "Level-up ideas from a Claude brainstorm off the transcript (Stef's six are in; Fergus's still to come)", who: "Stef done, Fergus to confirm", when: "to confirm" },
+      { id: "reporting-10", stage: 0, task: "Level-up ideas from a Claude brainstorm off the transcript (Stef's six and Fergus's are in)", who: "Stef, Fergus", when: "Mon 30 Nov", done: true },
       { id: "reporting-15", stage: 0, task: "Read Stef's pack and reply with next steps", who: "Jem", when: "Wed 18 Nov", done: true },
-      { id: "reporting-16", stage: 0, task: "Send Jem your 2 or 3 PR reports (Forward portal and the spreadsheets behind them)", who: "Fergus", when: "to confirm" },
+      { id: "reporting-16", stage: 0, task: "Send Jem your 2 or 3 PR reports (Forward portal and the spreadsheets behind them)", who: "Fergus", when: "Mon 30 Nov", done: true },
       { id: "reporting-5", stage: 1, task: "Agree the pilot: Turo, November monthly report, Taryn as the AM, run beside the manual version, not sent to the client", who: "Stef, Fergus, Jem", when: "to confirm", done: false },
       { id: "reporting-17", stage: 1, task: "Send the raw Sprout export (CSV or XLSX) behind the Turo October report, plus the Zambrero monthly template", who: "Stef, Taryn", when: "to confirm" },
       { id: "reporting-18", stage: 1, task: "Confirm which Sprout plan Two Palms is on and whether the Xane account is switching (Advanced has an API; anything below means a human clicks Export)", who: "Stef", when: "to confirm" },
@@ -319,7 +348,7 @@ export const BIG5: B5Job[] = [
       { id: "reporting-28", stage: 4, task: "Move the portal to a Two Palms domain with Workspace sign-in before any regulated client (Bank First) or Netflix goes near it", who: "Jem, Micky", when: "to confirm" },
       { id: "reporting-14", stage: 4, task: "Lock the template and roll it out client by client (Owala, Zambrero once on Sprout, then the rest)", who: "Stef, Fergus", when: "to confirm" },
     ],
-    notes: [DEADLINES_REPLY, PROGRESS_CHECK, {
+    notes: [WEEKLY_UPDATE, FERGUS_PR, DEADLINES_REPLY, PROGRESS_CHECK, {
       date: "Mon 23 Nov", title: "Slack update", who: "Nicky, Stef",
       heard: [
         "Zambrero have sent a list of requests for their reporting dashboard. Stef is working through them with Claude.",
@@ -409,7 +438,7 @@ export const BIG5: B5Job[] = [
       { id: "finance-2", stage: 0, task: "Book the intake call", who: "Jem", when: "Wed 11 Nov", done: true },
       { id: "finance-3", stage: 0, task: "Hold the intake call", who: "Sam, Jem (Ed, Allyssa)", when: "to confirm" },
     ],
-    notes: [DEADLINES_REPLY, PROGRESS_CHECK, {
+    notes: [WEEKLY_UPDATE, DEADLINES_REPLY, PROGRESS_CHECK, {
       date: "Wed 18 Nov", title: "Update", who: "Jem",
       heard: ["The intake listed for Thu 19 Nov wasn't booked: Sam was away. To rebook."],
     }, {
@@ -436,7 +465,7 @@ export const BIG5: B5Job[] = [
       { id: "tasks-1", stage: 0, task: "Book the intake call (booking link sent to Sam, Mon 30 Nov)", who: "Sam, Jem", when: "to confirm" },
       { id: "tasks-2", stage: 0, task: "Decide where a task lives: personal to-do or client board", who: "Nicky, Sam", when: "to confirm" },
     ],
-    notes: [DEADLINES_REPLY, PROGRESS_CHECK, {
+    notes: [WEEKLY_UPDATE, DEADLINES_REPLY, PROGRESS_CHECK, {
       date: "Thu 19 Nov", title: "Slack update", who: "Stef",
       heard: ["Stef has set Claude up to run her post-WIP steps on its own once a client WIP wraps: a client follow-up email with tasks split into ours and theirs, an internal WIP summary with actions posted to the client's Slack channel, and an update to the WIP tracker (that last one still being tested)."],
       open: ["Whether Stef's setup is the starting point for the WIP and follow-up part of this job."],
