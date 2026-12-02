@@ -1049,12 +1049,12 @@
       "line": "Build a tool for your own week. Use it. Bin it.",
       "goal": "Everyone makes a small tool for their own week that answers one question at a glance.",
       "cover": [
-        "Spotlight: a social scope tracker that says if we're on track, behind or over-servicing",
+        "Spotlight: a social scope tracker, and a slot machine for the weekly WIP",
         "One question, at a glance: green, orange, red",
-        "Make it, use it, bin it: tools you make in a chat",
         "Make-a-thon: build a tool from your Time · Money · Pain answer",
-        "Hit the limit? Make it lean",
-        "Tool to deck, and where it all came from"
+        "New: install your tool as a Mac app, and Claude Sheets",
+        "Which one do I make? Diagram, whiteboard, deck, sheet, app or image",
+        "Image generation: the rules, the use cases, and how to make one"
       ],
       "homework": [
         {
@@ -1075,27 +1075,27 @@
       ],
       "ros": [
         [
-          "0-4",
-          "Welcome, wins since last week"
-        ],
-        [
-          "4-10",
-          "Spotlight, and the one-question rule"
+          "0-10",
+          "Welcome, wins, spotlight, the one-question rule"
         ],
         [
           "10-20",
           "Make it, use it, bin it; make it lean; the make prompt"
         ],
         [
-          "20-43",
+          "20-42",
           "Make-a-thon, then show and tell"
         ],
         [
-          "43-51",
-          "Tool to deck, provenance"
+          "42-48",
+          "New: install as app, Claude Sheets, which one to make"
         ],
         [
-          "51-60",
+          "48-55",
+          "Image generation: use cases, rules, how to"
+        ],
+        [
+          "55-60",
           "This week, last line"
         ]
       ],
