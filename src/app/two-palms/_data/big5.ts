@@ -267,9 +267,15 @@ export const BIG5: B5Job[] = [
       { id: "timesheets-20", stage: 1, task: "Resourcing & Capacity call: what Productive is used for, what works, what doesn't, and whether to switch tools or build some of it with Claude", who: "Micky, Ed, Fergus, Stef, Allyssa, Jem", when: "Tue 8 Dec" },
       { id: "timesheets-2", stage: 2, task: "Proof of concept: automate Jem's own Productive timesheet", who: "Jem", when: "to confirm" },
       { id: "timesheets-8", stage: 3, task: "4-week pilot with about 6 volunteers across both offices", who: "Micky, Sam", when: "to confirm" },
+      { id: "timesheets-29", stage: 1, task: "Share the Productive set-up workflows for every department with Jem (Ed found the Client Service one), ahead of the Productive review", who: "Micky", when: "to confirm" },
       { id: "timesheets-9", stage: 4, task: "Go or no-go at a capacity meeting before the January rollout", who: "Ed, Micky", when: "before January" },
     ],
     notes: [{
+      date: "Wed 2 Dec", title: "Slack update (Productive)", who: "Ed, Micky",
+      heard: ["Ed found the Client Service workflows the team wrote when Productive was set up (every department did one), and asked Micky to share the full set with Jem."],
+      open: ["Whether Micky has all the department workflows in one folder."],
+      actions: [{ task: "Share the Productive set-up workflows for every department with Jem", who: "Micky", when: "to confirm" }],
+    }, {
       date: "Wed 2 Dec", title: "Initiatives Connect (timesheets)", who: "Fergus, Ed, Micky, Jem",
       heard: [
         "Micky: she combined Nicky's and Lucy's prompts into a draft skill, set up to run every Monday morning for the previous week. Testers trial it this week, one more refinement round next week, then roll-out to the team.",
@@ -434,7 +440,7 @@ export const BIG5: B5Job[] = [
     quick: "Stef's pack is in, so we're planning. One Sprout client (Turo), one monthly report, run beside the manual one and live 18 December. Netflix and talent follow in January.",
     stage: 1,
     now: "Stef's pack is in (client list, three reports, six level-up ideas). Pilot proposed: Turo, November's monthly report, built from a Sprout export and run beside Taryn's manual one. Live 18 Dec. Fergus's PR reports and level-up ideas are in. Two inputs still block the build: the raw Sprout export and the Sprout plan tier.",
-    next: { what: "Send the raw Sprout export behind Turo October and confirm which Sprout plan Two Palms is on", who: "Stef", when: "to confirm" },
+    next: { what: "Send the raw Sprout export behind Turo October and confirm which Sprout plan Two Palms is on (Stef handed this to Taryn, Wed 2 Dec)", who: "Taryn", when: "to confirm" },
     todos: [
       { id: "reporting-2", stage: 0, task: "Book the intake call", who: "Jem", when: "Thu 5 Nov", done: true },
       { id: "reporting-3", stage: 0, task: "Put the 20 intake questions in the invite", who: "Jem", when: "Wed 4 Nov", done: true },
@@ -446,7 +452,7 @@ export const BIG5: B5Job[] = [
       { id: "reporting-16", stage: 0, task: "Send Jem your 2 or 3 PR reports (Forward portal and the spreadsheets behind them)", who: "Fergus", when: "Mon 30 Nov", done: true },
       { id: "reporting-5", stage: 1, task: "Agree the pilot: Turo, November monthly report, Taryn as the AM, run beside the manual version, not sent to the client", who: "Stef, Fergus, Jem", when: "to confirm", done: false },
       { id: "reporting-17", stage: 1, task: "Send the raw Sprout export (CSV or XLSX) behind the Turo October report, plus the Zambrero monthly template", who: "Stef, Taryn", when: "to confirm" },
-      { id: "reporting-18", stage: 1, task: "Confirm which Sprout plan Two Palms is on and whether the Xane account is switching (Advanced has an API; anything below means a human clicks Export)", who: "Stef", when: "to confirm" },
+      { id: "reporting-18", stage: 1, task: "Confirm which Sprout plan Two Palms is on and whether the Xane account is switching (Advanced has an API; anything below means a human clicks Export)", who: "Taryn, Stef", when: "to confirm" },
       { id: "reporting-19", stage: 1, task: "Write the one-page definition of live for 18 Dec, both of you sign it", who: "Jem writes, Stef and Fergus sign", when: "to confirm" },
       { id: "reporting-20", stage: 1, task: "Write the data model: what one post row looks like, and the sheet layout the portal reads", who: "Jem", when: "to confirm" },
       { id: "reporting-11", stage: 1, task: "Write the project plan and timeline from the pack (pilot now, Netflix and talent in January, product ideas to Ed)", who: "Jem", when: "to confirm" },
@@ -464,7 +470,16 @@ export const BIG5: B5Job[] = [
       { id: "reporting-28", stage: 4, task: "Move the portal to a Two Palms domain with Workspace sign-in before any regulated client (Bank First) or Netflix goes near it", who: "Jem, Micky", when: "to confirm" },
       { id: "reporting-14", stage: 4, task: "Lock the template and roll it out client by client (Owala, Zambrero once on Sprout, then the rest)", who: "Stef, Fergus", when: "to confirm" },
     ],
-    notes: [DATES_DEC2, CONNECT_DEC2, LEADERSHIP_PREREAD, WEEKLY_UPDATE, FERGUS_PR, DEADLINES_REPLY, PROGRESS_CHECK, {
+    notes: [{
+      date: "Wed 2 Dec", title: "Slack update", who: "Jem, Stef",
+      heard: [
+        "Jem asked Stef for the two things still holding up the Turo pilot for 18 Dec: the raw Sprout export behind the Turo October report (CSV or XLSX), and which Sprout plan Two Palms is on.",
+        "Stef looped in Taryn, who can provide both directly.",
+      ],
+      decided: ["Taryn sends the Sprout export and confirms the Sprout plan, rather than Stef."],
+      open: ["When Taryn can send them. No date given yet."],
+      actions: [{ task: "Send the raw Sprout export behind Turo October and confirm the Sprout plan", who: "Taryn", when: "to confirm" }],
+    }, DATES_DEC2, CONNECT_DEC2, LEADERSHIP_PREREAD, WEEKLY_UPDATE, FERGUS_PR, DEADLINES_REPLY, PROGRESS_CHECK, {
       date: "Mon 23 Nov", title: "Slack update", who: "Nicky, Stef",
       heard: [
         "Zambrero have sent a list of requests for their reporting dashboard. Stef is working through them with Claude.",
