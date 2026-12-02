@@ -1,1607 +1,1676 @@
 {
-  "programme": {
-    "name": "AI Foundations",
-    "hub_name": "Two Palms AI Hub",
-    "through_line": "You direct. It makes.",
-    "summary": "Eight one-hour sessions that take everyone from \"what is this?\" to building their own tools and skills, and sharing them with the team. It's about getting your real work done faster, not creative work.",
-    "outcomes": [
-      "Everyone using Claude on their real work, every day",
-      "Time back on the admin that eats your week",
-      "Everyone able to build their own small tools and repeatable skills",
-      "The best of them shared across the whole team",
-      "Enjoying the work more"
-    ],
-    "phases": [
-      {
-        "name": "Learn it",
-        "sessions": [
-          1
-        ]
-      },
-      {
-        "name": "Use it",
-        "sessions": [
-          2,
-          3,
-          4
-        ]
-      },
-      {
-        "name": "Build it",
-        "sessions": [
-          5,
-          6,
-          7
-        ]
-      },
-      {
-        "name": "Run it",
-        "sessions": [
-          8
-        ]
-      }
-    ],
-    "slot": "Session 1 on Mon 2 Nov, Tue 10 Nov, then Wednesdays from 18 Nov. 5:30pm Sydney · 7:30am Munich. 60 minutes. Every session recorded.",
-    "timezones": [
-      "Sydney",
-      "Munich"
-    ],
-    "rules_of_engagement": [
-      "Cameras on.",
-      "Phones away, as close to airplane mode as you can get. Slack and email closed.",
-      "Expect to be called on at random to share a win, so have one ready.",
-      "Miss a session? Watch the recording (1.25x is fine) before the next one.",
-      "Homework is light: one small thing a week. The only thing you hand in is the Time · Money · Pain form.",
-      "The Slack channel is meant to be loud. Post what you make, half-finished included. Everyone's at a different level, so nothing is embarrassing. We only rise together when we can all see what everyone is doing.",
-      "Stuck? Ask your Claude first. Then the channel. Then Jem."
-    ],
-    "every_session": [
-      "Recording, one-page cheat sheet, wrap notes, homework and links on the session page",
-      "Fridays: a \"show what you made\" thread in the channel, plus the hub spotlight",
-      "Two or three people share a win from their week",
-      "The strongest users help out in Slack and at office hours"
-    ],
-    "big5_note": "Not on the team side of the hub. The Big 5 ops projects run separately with their owners (Backstage only).",
-    "meet_url": "https://meet.google.com/icp-cqjn-eya",
-    "every_session_short": [
-      "Recording, cheat sheet and homework land on each session page.",
-      "Fridays: show what you made in #tpm_ai_training."
+ "programme": {
+  "name": "AI Foundations",
+  "hub_name": "Two Palms AI Hub",
+  "through_line": "You direct. It makes.",
+  "summary": "Eight one-hour sessions that take everyone from \"what is this?\" to building their own tools and skills, and sharing them with the team. It's about getting your real work done faster, not creative work.",
+  "outcomes": [
+   "Everyone using Claude on their real work, every day",
+   "Time back on the admin that eats your week",
+   "Everyone able to build their own small tools and repeatable skills",
+   "The best of them shared across the whole team",
+   "Enjoying the work more"
+  ],
+  "phases": [
+   {
+    "name": "Learn it",
+    "sessions": [
+     1
     ]
-  },
-  "pre_brief": {
-    "label": "AI Foundations · Pre-brief",
-    "date": "Mon 2 Nov 2026",
-    "start_iso": "2026-11-02T13:00:00+11:00",
-    "duration_min": 15,
-    "where": "Monday WIP, Sydney",
-    "local": {
-      "sydney": "1:00pm",
-      "munich": "3:00am (watch the recording)",
-      "phuket": "9:00am"
-    },
-    "line": "The rules of engagement, and what this is all for.",
-    "cover": [
-      "Why this matters: for most of the room, the most important training of their careers",
-      "What the programme is: eight sessions, two office hours",
-      "What good looks like by Christmas",
-      "Rules of engagement, and what's expected of you"
-    ],
-    "munich_note": "It's 3am in Munich, so watch the recording before Session 1, or Jem recaps it in the first two minutes."
-  },
-  "office_hours": [
-    {
-      "n": 1,
-      "label": "Office hours 1",
-      "date": "around Thu 26 Nov (to confirm)",
-      "duration_min": 45,
-      "format": "Drop in. Bring what's stuck."
-    },
-    {
-      "n": 2,
-      "label": "Office hours 2",
-      "date": "around Thu 17 Dec (to confirm)",
-      "duration_min": 45,
-      "format": "Drop in. Bring what's stuck."
-    }
+   },
+   {
+    "name": "Use it",
+    "sessions": [
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "name": "Build it",
+    "sessions": [
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "name": "Run it",
+    "sessions": [
+     8
+    ]
+   }
   ],
-  "sessions": [
-    {
-      "n": 1,
-      "key": "shift",
-      "name": "SHIFT",
-      "phase": "Learn it",
-      "when": {
-        "date": "Mon 2 Nov 2026",
-        "start_iso": "2026-11-02T17:30:00+11:00",
-        "duration_min": 60,
-        "local": {
-          "sydney": "5:30pm",
-          "munich": "7:30am",
-          "phuket": "1:30pm"
-        }
-      },
-      "line": "What's changing, and why this matters.",
-      "goal": "Understand what AI actually is, drop the fear, and pick up the three habits that carry the whole programme.",
-      "cover": [
-        "Who Jem is, and why he's here",
-        "What AI actually is, in plain words: what it's brilliant at and where it trips up",
-        "The Four Barriers: not technical, changes too fast, too many tools, can't keep up. And how we get past each one",
-        "You direct. It makes. The 10/80/10 way of working",
-        "Ask your Claude, not me",
-        "Talk, don't type",
-        "Time · Money · Pain: the three processes you'd most like gone"
-      ],
-      "homework": [
-        {
-          "type": "submit",
-          "text": "Fill in the Time · Money · Pain form here in the hub by Fri 6 Nov. Your most time-consuming, most expensive and most annoying process, and roughly how many hours a week each takes. It's the only homework you hand in.",
-          "short": "Time · Money · Pain form, by Fri 6 Nov",
-          "cta": {
-            "label": "Open the form",
-            "href": "/two-palms/time-money-pain"
-          }
-        },
-        {
-          "type": "do",
-          "text": "Work through the Set up Claude page before Tue 10 Nov (about 40 minutes, once): accept your invite, run the onboarding prompt, and move across anything worth keeping with the Moving work prompts.",
-          "short": "Set up Claude, about 40 min, before Tue 10 Nov",
-          "cta": {
-            "label": "Set up Claude",
-            "href": "/two-palms/setup"
-          }
-        },
-        {
-          "type": "do",
-          "text": "Install Fluid Voice (free, Mac: fluidvoice.com) or your Mac's built-in dictation, and talk to Claude for 10 minutes about your job.",
-          "short": "Talk to Claude for 10 min about your job",
-          "cta": {
-            "label": "Get Fluid Voice",
-            "href": "https://fluidvoice.com"
-          }
-        }
-      ],
-      "slack": "Post one thing Claude said about your job that surprised you.",
-      "slides": [
-        "The quote (Jem to choose)",
-        "Four Barriers",
-        "You direct. It makes. (10/80/10)",
-        "Ask your Claude, not me",
-        "Time · Money · Pain"
-      ],
-      "ros": [
-        [
-          "0-2",
-          "Open on the quote: why this is the most important training of your career"
-        ],
-        [
-          "2-12",
-          "Who Jem is: creative first, brands, four years of AI on real client work"
-        ],
-        [
-          "12-22",
-          "What AI is: LLMs in plain words, strengths, where it trips up, most tools are wrappers"
-        ],
-        [
-          "22-32",
-          "Four Barriers, and how the programme removes each"
-        ],
-        [
-          "32-37",
-          "You direct. It makes. 10/80/10"
-        ],
-        [
-          "37-45",
-          "Ask your Claude, not me. Talk, don't type (Fluid Voice)"
-        ],
-        [
-          "45-55",
-          "Time · Money · Pain, introduce the hub form"
-        ],
-        [
-          "55-60",
-          "Homework, Slack, see you Tue 10 Nov"
-        ]
-      ],
-      "notes": "No demo.",
-      "number": "01",
-      "label": "AI Foundations Training · Session 1: Shift",
-      "status": "upcoming",
-      "recording_url": "https://drive.google.com/file/d/1Vt0BEe1gdnF1QE_J3fGFjGEWfu-HQxuu/view",
-      "cheat_sheet": "THE ONE IDEA\nYou direct. It makes. You write the brief (10%), AI does the making (80%), you check it (10%). The craft stays yours.\n\nWHAT AI IS\nA very well-read assistant that predicts the next word. Brilliant at drafts, options, summaries and structure. Trips up on facts, numbers and anything it can't see. Always check what it gives you.\n\nTHE FOUR BARRIERS, AND THE WAY PAST\n\"I'm not technical\": you don't need to be. You talk to it in plain English.\n\"It changes too fast\" and \"too many tools\": we use one tool, Claude, and go deep.\n\"I can't keep up\": you don't need to. Keep using it and the hub keeps you current.\n\nHABIT 1 · ASK YOUR CLAUDE, NOT ME\nStuck? Ask Claude first. Then #tpm_ai_training. Then Jem.\n\nHABIT 2 · TALK, DON'T TYPE\nFluid Voice (free, Mac): fluidvoice.com\nOpen office: headphones with a mic, so it only hears you.\n\nNOT SURE IF SOMETHING CAN GO IN?\nCheck the AI policy page. Still unsure, especially with client material: ask the leadership team or Jem before you paste it in.\n\nTHIS WEEK\n1. Time · Money · Pain form, by Fri 6 Nov. The only thing you hand in.\n2. Set up Claude page, about 40 minutes, before Tue 10 Nov.\n3. Talk to Claude for 10 minutes about your job.\n4. Post one thing it said that surprised you in #tpm_ai_training.",
-      "wrap_notes": "Good first one. Questions from the room:\n\nVoice in an open office? Headphones with a mic. It stops the dictation picking up everyone around you.\n\nWhat do I bring over from my personal AI accounts? Only live work you still need, using the Moving work prompts. Your client context comes in through the company Claude, not from old chats.\n\nWhat about clients with strict confidentiality? Check before anything goes in. The leadership team is confirming the rules per client, and Session 2 opens with the AI policy, line by line.\n\nWin already: one of the team had Claude build an After Effects set-up for a CCTV overlay. That's the shape of it: you know what you want, it does the making.\n\nNext: Session 2 · Brief, Tue 10 Nov.",
-      "recap": {
-        "goal": "We got clear on what AI actually is, dropped some of the fear, and picked up the habits that carry the whole programme.",
-        "agenda": [
-          "Who Jem is, and why he's here",
-          "What AI actually is",
-          "The Four Barriers",
-          "You direct. It makes.",
-          "It's not Google",
-          "Ask your Claude, not me",
-          "Talk, don't type",
-          "Time · Money · Pain"
-        ],
-        "big_idea": {
-          "head": "Stop searching. Start directing.",
-          "body": [
-            "The old way: AI is a search box you poke at when you're stuck. You get the internet's worth of answers, and most of them are average.",
-            "The new way: Claude is a teammate that knows Two Palms, your clients and you. You brief it, it makes, you finish it. The making scales. The thinking stays yours.",
-            "That's the next eight weeks."
-          ]
-        },
-        "framework": {
-          "head": "You direct. It makes.",
-          "intro": "Everything we make with AI runs on a 10/80/10 split.",
-          "split": [
-            {
-              "n": "10%",
-              "who": "You",
-              "d": "The brief. Context, references, what good looks like."
-            },
-            {
-              "n": "80%",
-              "who": "AI",
-              "d": "The making. Drafts, options, versions, volume."
-            },
-            {
-              "n": "10%",
-              "who": "You",
-              "d": "The finish. Checking, editing, taste, sign-off."
-            }
-          ],
-          "twist": "The twist: the 20% you put in is worth 80% of the result. The middle scales. The ends are where the craft is."
-        },
-        "remember": [
-          {
-            "t": "Ask your Claude, not me.",
-            "d": "Stuck? Claude first, then #tpm_ai_training, then Jem."
-          },
-          {
-            "t": "It's not Google.",
-            "d": "Lazy questions get lazy answers. Context is what makes it smart."
-          },
-          {
-            "t": "The barriers aren't real.",
-            "d": "Not technical, too fast, too many tools, can't keep up. We knock them over one by one."
-          },
-          {
-            "t": "We only rise together.",
-            "d": "Post what you make, half-finished included. Nothing is embarrassing."
-          }
-        ],
-        "hints": [
-          {
-            "t": "Talk, don't type.",
-            "d": "Fluid Voice is free on Mac. Set a hotkey and start talking."
-          },
-          {
-            "t": "Headphones in the office.",
-            "d": "A headset mic stops dictation picking up the whole room."
-          },
-          {
-            "t": "Your Claude learns the house.",
-            "d": "Two Palms, your clients, the AI policy and every session. Ask it what Jem said."
-          },
-          {
-            "t": "Not sure it can go in?",
-            "d": "Check the AI policy. Still unsure with client material? Ask the leadership team or Jem first."
-          }
-        ]
-      },
-      "meet_url": "https://meet.google.com/jox-jibf-eam"
-    },
-    {
-      "n": 2,
-      "key": "brief",
-      "name": "BRIEF",
-      "phase": "Use it",
-      "when": {
-        "date": "Tue 10 Nov 2026",
-        "start_iso": "2026-11-10T17:30:00+11:00",
-        "duration_min": 60,
-        "local": {
-          "sydney": "5:30pm",
-          "munich": "7:30am",
-          "phuket": "1:30pm"
-        }
-      },
-      "line": "Bring it the problem, brief it with ICC, and say it out loud.",
-      "goal": "Know your way around Claude, brief it with ICC, and turn one real time-waster into a prompt.",
-      "cover": [
-        "Show one: a skill built here in week one",
-        "A five-minute tour: where things live, and how Claude can use your browser and your computer",
-        "Chat vs Code, in one line",
-        "Connect once, tidy habits, and the right model",
-        "Bring it the problem, not your solution",
-        "From \"what can AI do?\" to \"what do I need done?\"",
-        "ICC: the ask (Instructions), the background (Context), the mandatories (Constraints)",
-        "Talk it, don't type it",
-        "Interview me",
-        "Green Light: the AI policy, as a game",
-        "Your instructions, built live"
-      ],
-      "homework": [
-        {
-          "type": "do",
-          "short": "Finish your setup",
-          "text": "Connect Drive, Gmail, Calendar and Slack, switch to Sonnet 5.5 on Medium, and ask Ask Two Palms Media one question.",
-          "time": "5 min",
-          "why": "Two minutes now saves you uploading files and burning your limit all week.",
-          "steps": [
-            "Claude › Settings › Connectors. Connect Google Drive, Gmail, Google Calendar and Slack with your Two Palms account. It only sees what you can already open.",
-            "Bottom of the chat box: switch the model to Sonnet 5.5, effort Medium. Leave it there. Need more? Ask Jem first.",
-            "Next time you're about to Slack Micky or Alyssa \"where's that file?\" or a policy question, ask Ask Two Palms Media in your sidebar first."
-          ]
-        },
-        {
-          "type": "do",
-          "short": "Set your personal instructions",
-          "text": "Talk Claude through the five points, let it write your instructions.md, then paste it into Settings.",
-          "time": "10 min",
-          "why": "Set it once and every chat knows who you are and how you like answers. We ran out of time to do it live, so here it is step by step. Not a creative? Swap any creative-director example for your own role. It works the same.",
-          "steps": [
-            "New chat. Hold your Fluid Voice key.",
-            "Say the prompt below out loud, filling each bracket with your own answers. Rambling is fine. (Or copy it, paste it, and fill the brackets by voice.)",
-            "Answer two or three of its questions, then say \"That's enough, write it.\"",
-            "Copy what it writes. Settings › Your Claude › Instructions, paste, save.",
-            "Test it: new chat, ask \"What do you know about me and how I like to work?\""
-          ],
-          "prompt": "I'm setting up my personal instructions for Claude. Here's me:\n\nWho I am: [your role, team and office, what you actually spend your week on, and how you think: creative, numbers or people]\n\nHow I want answers: [length, format and spelling. Answer first. One pick or options. Code blocks for anything I'll copy. Written for whoever's reading it]\n\nWhat to push back on: [disagree with me, check the real-world cost, flag anything that risks time, money or a client, and give me a better option]\n\nHonesty: [no made-up numbers, names or dates. Label estimates. Say when you're unsure. Check the AI policy before anything with client data]\n\nTurn that into my personal instructions: a markdown file called instructions.md, under 200 words, talking to you in the second person, with a short heading for each part, in a code block so I can copy it.\n\nAsk me a series of pertinent questions to understand more about my context and constraints before you get started.",
-          "prompt_label": "The prompt: fill the brackets out loud",
-          "cta": {
-            "label": "The five points",
-            "href": "#instructions"
-          }
-        },
-        {
-          "type": "share",
-          "short": "Your Time · Money · Pain, as a problem",
-          "text": "Take one problem from your form, talk it through with Claude for 3 or 4 minutes, and let it come back with the fixes. Post what it suggested.",
-          "time": "10 min",
-          "why": "Bring it the problem, not your solution. Let Claude tell you what it could do. That's where the surprises are.",
-          "steps": [
-            "Pick one problem from your Time · Money · Pain answers.",
-            "New chat, Fluid Voice key, and explain it like you'd explain it to a person: what happens, who's involved, which tools, why it's painful.",
-            "Catch yourself giving it the solution? Stop and say \"Actually, I don't want to give you the fix. Come back with options.\"",
-            "End with the questions line, answer its questions, and let it cook.",
-            "Post what it suggested in #tpm_ai_training. Half-finished is fine."
-          ],
-          "prompt": "Here's a problem from my week: [talk for 3 or 4 minutes. What happens today, who's involved, which tools, how often, and why it's painful].\n\nDon't fix it the way I would. Come back with two or three ways you could take this off my plate, including ones I wouldn't think of, and tell me which one you'd start with.\n\nAsk me a series of pertinent questions to understand more about my context and constraints before you get started.",
-          "prompt_label": "Or use this to start",
-          "cta": {
-            "label": "#tpm_ai_training",
-            "href": "https://twopalmsmedia.slack.com/archives/C0CD6JZPVJ8"
-          }
-        },
-        {
-          "type": "do",
-          "short": "End every chat with the questions line",
-          "text": "End every voice note to Claude with the questions line, even the quick ones.",
-          "time": "Every chat",
-          "why": "It makes Claude ask for the context you forgot to give. Answer by voice, no need to number your answers.",
-          "prompt": "Ask me a series of pertinent questions to understand more about my context and constraints before you get started.",
-          "prompt_label": "The line"
-        }
-      ],
-      "slack": "Post what Claude suggested for your Time · Money · Pain problem. Wins, fails and frustrations all welcome.",
-      "slides": [
-        "Cover",
-        "You are here",
-        "Show one",
-        "My week: the new model test",
-        "My week: one frame up close",
-        "My week: client work and tools",
-        "Where things live (tour)",
-        "Chat vs Code",
-        "Connect once",
-        "Tidy habits",
-        "Model picker",
-        "Problem, not solution",
-        "The shift",
-        "ICC",
-        "Same muscle (analogies)",
-        "Talk it, don't type it",
-        "Interview me",
-        "The policy, in five",
-        "Green Light",
-        "Your profile",
-        "Live: my new Claude",
-        "You told us",
-        "This week",
-        "The last line"
-      ],
-      "ros": [
-        [
-          "0-2",
-          "Open. You are here."
-        ],
-        [
-          "2-6",
-          "Show one: the Next on Netflix carousel skill."
-        ],
-        [
-          "6-9",
-          "Jem's week, built with AI: Tommy Hilfiger 2023 vs GPT Image 2.6, Zambrero Signature Bowl takes, motion templates."
-        ],
-        [
-          "9-18",
-          "Know your way around: the Claude tour (chats, projects, the box, settings, Claude in Chrome, the desktop app), Chat vs Code in one line, connect once, tidy habits, the model picker."
-        ],
-        [
-          "15-19",
-          "Problem, not solution, then the big line: from what can AI do to what do I need done."
-        ],
-        [
-          "19-29",
-          "ICC at length: definitions, agency analogies (creator brief, editor brief, coffee order), talk it don't type it."
-        ],
-        [
-          "29-34",
-          "Interview me."
-        ],
-        [
-          "34-42",
-          "The AI policy in five points (signed off today) and where to find it, then Green Light in room mode."
-        ],
-        [
-          "42-51",
-          "Your instructions: the five points, then live on Jem's brand-new Two Palms Claude."
-        ],
-        [
-          "51-58",
-          "You told us (Time · Money · Pain) and this week's homework."
-        ],
-        [
-          "58-60",
-          "The last line, see you Tue 17 Nov."
-        ]
-      ],
-      "notes": "Instructional session: Sydney is in the boardroom without laptops. No build-together, no Code demo, no lazy-vs-ICC demo (parked items: 03 Working/WS2/2026-11-10 Session 2 parked items.md). Slides: 2026-11-10 Session 2 Brief slides + presenter v12.html.",
-      "number": "02",
-      "label": "AI Foundations Training · Session 2: Brief",
-      "status": "upcoming",
-      "recording_url": "https://drive.google.com/file/d/1AVyzYWwTYPiccrxnY52pnvphj-My2q8F/view",
-      "cheat_sheet": null,
-      "wrap_notes": null,
-      "meet_url": null,
-      "play": {
-        "href": "/two-palms/green-light",
-        "title": "Green Light",
-        "line": "The AI policy as a game. Eight real moments: green, amber or red?",
-        "img": "/two-palms/img/h/green-light.jpg"
-      },
-      "recap": {
-        "goal": "We saw what the team built in week one, toured Claude, set up habits that save your limit, learned to brief with ICC, and played the AI policy as a game.",
-        "agenda": [
-          "Wins from the week: Charlie's cricket index, Matt's Netflix carousel, Nicky's self-briefing Zambrero project, Mia's timesheets",
-          "What Jem built: Tommy Hilfiger remade with a new image model, Zambrero, motion templates",
-          "A tour of Claude: chats, projects, artifacts, settings, Chat vs Code",
-          "Ask Two Palms Media, and why Claude only sees what you can see",
-          "Tidy habits, and Sonnet 5.5 on Medium",
-          "Bring it the problem, not your solution",
-          "From \"what can AI do?\" to \"what do I need done?\"",
-          "ICC: Instructions, Context, Constraints",
-          "Talk it, don't type it",
-          "The AI policy in five, then Green Light",
-          "What your Time · Money · Pain answers told us"
-        ],
-        "big_idea": {
-          "head": "Bring it the problem, not your solution.",
-          "body": [
-            "Most of us come to Claude with the answer already in our head. Write me three captions. Make this shorter. That's us doing the thinking and using Claude as a typist.",
-            "Describe the problem instead: what's going on, who it's for, what good looks like. Let it suggest the way through, then push back.",
-            "We've moved from the era of what can AI do to what do I need done."
-          ]
-        },
-        "framework": {
-          "head": "ICC: brief it like a person.",
-          "intro": "Every good brief, to a colleague or to Claude, has three parts.",
-          "split": [
-            {
-              "n": "I",
-              "who": "Instructions",
-              "d": "The ask. What you want made, and what done looks like."
-            },
-            {
-              "n": "C",
-              "who": "Context",
-              "d": "The background. Who it's for, what's happened, what you've tried, the files that matter."
-            },
-            {
-              "n": "C",
-              "who": "Constraints",
-              "d": "The mandatories. Length, format, tone, deadline, and what it must not do."
-            }
-          ],
-          "twist": "The twist: talk it, don't type it. ICC out loud in Fluid Voice is a full brief in thirty seconds."
-        },
-        "instructions": {
-          "head": "Set it once. It shows up in every chat.",
-          "items": [
-            {
-              "t": "Who you are",
-              "d": "Your role, team and office, what you actually spend your week on, and how you think: creative, numbers or people."
-            },
-            {
-              "t": "How you want answers",
-              "d": "Length, format and spelling. Answer first. One pick or options. Code blocks for anything you'll copy. Write for whoever's reading it."
-            },
-            {
-              "t": "What to push back on",
-              "d": "Tell it to disagree with you, check the real-world cost, flag anything that risks time, money or a client, and give you a better option."
-            },
-            {
-              "t": "Honesty",
-              "d": "No made-up numbers, names or dates. Estimates labelled as estimates. It says when it's unsure. Anything with client data checks the AI policy."
-            }
-          ],
-          "closer": "Ask me a series of pertinent questions to understand more about my context and constraints before you get started.",
-          "note": "Swap the creative director line for your own role and it works the same."
-        },
-        "remember": [
-          {
-            "t": "Sonnet 5.5, Medium.",
-            "d": "It covers everything you'll do. Want more? Ask Jem before you switch up."
-          },
-          {
-            "t": "One job, one chat.",
-            "d": "Claude re-reads the whole chat every time you send. New topic, new chat."
-          },
-          {
-            "t": "Your Claude sees what you see.",
-            "d": "Connectors only reach what you can already open. Connected doesn't mean cleared: the AI policy still applies."
-          },
-          {
-            "t": "Ask Two Palms Media first.",
-            "d": "Where's that file, what did we decide, what does the policy say. Ask it before you Slack a person."
-          }
-        ],
-        "hints": [
-          {
-            "t": "Long chat? Start fresh.",
-            "d": "After 20 to 30 minutes: \"Sum this up so I can start a new chat.\" Paste it into the next one."
-          },
-          {
-            "t": "Attach what it needs.",
-            "d": "Point it at the file in Drive instead of uploading the folder. Switch web search off when you don't need it."
-          },
-          {
-            "t": "Record calls? Ask first.",
-            "d": "Granola on a client call is amber: ask at the start. Some clients have said no."
-          },
-          {
-            "t": "Timesheets, for now.",
-            "d": "Ask Claude to scan your email and Slack for where your day went. A proper fix is coming."
-          }
-        ]
-      }
-    },
-    {
-      "n": 3,
-      "key": "context",
-      "name": "CONTEXT",
-      "phase": "Use it",
-      "when": {
-        "date": "Wed 18 Nov 2026",
-        "start_iso": "2026-11-18T17:30:00+11:00",
-        "duration_min": 60,
-        "local": {
-          "sydney": "5:30pm",
-          "munich": "7:30am",
-          "phuket": "1:30pm"
-        }
-      },
-      "line": "You, your client, your job: set each up once, then stop repeating yourself.",
-      "goal": "Instructions know you, projects know the client, skills know the job. Leave with your own Expert Panel installed.",
-      "cover": [
-        "Spotlight: skills built by one of the team in their first weeks",
-        "Three layers: instructions (you), projects (the client), skills (the job)",
-        "Projects, the pro version: brief itself from Drive, shared vs private, the Project Log",
-        "Skills: turn any chat that worked into something you never explain again",
-        "Can we trust our output? Build your own Expert Panel, with a confidence score that loops until it clears 90",
-        "What's new in Claude this month: five things"
-      ],
-      "homework": [
-        {
-          "type": "do",
-          "short": "Build your Expert Panel and save it",
-          "text": "Paste the prompt, answer its questions, approve your panel, save the skill.",
-          "time": "15 min",
-          "why": "The one we built live. It interviews you, proposes a panel for your job plus a Chair who scores out of 100, and loops until it clears the bar. It's just text, so tweak anything: the people, the bar, even the voice it talks back in.",
-          "steps": [
-            "New chat (a project called Skills works well). Paste the prompt below, or say it with Fluid Voice.",
-            "Answer its questions by voice. Too many questions? Say \"skip this, move on\". You're the boss, not it.",
-            "Read the panel it proposes. Swap or add anyone: a newcomer to AI, a famous name, two creative directors. Then say \"Keep it and build it.\"",
-            "Click Save skill. It's now /expertpanel in every chat, not just this project."
-          ],
-          "prompt": "INSTRUCTIONS\nBuild me a reusable skill called \"Expert Panel\" that I can run on any piece of my work before it goes out.\n\n1. Check my instructions first, and only ask me what they don't already cover. Interview me one question at a time: my role at Two Palms, the work I produce most often (client emails, decks, reports, briefs, captions, plans), who reads it, and what great looks like in my job.\n2. Propose a panel of 4 or 5 experts who would make my work better: someone who knows my craft deeply, the person on the receiving end (the client or reader), a sceptic who hunts for holes and risks, and someone two levels more senior than me. For each, give the role, what they care about and what they'd catch. Let me swap or add people before you go on.\n3. Add a Chair who doesn't review, only tallies.\n4. Build the skill. When I run it on a piece of work:\n- Each expert reviews it on their own and scores it out of 10.\n- The Chair tallies everything into a confidence score out of 100: how sure the panel is that this is ready to go out.\n- If the confidence score is under 95, stop, make the fixes and run the panel again from scratch. Repeat up to 3 rounds. If it still can't reach 90, tell me in one line what's blocking it.\n- If I say \"run it again\", do a fresh pass from scratch.\n\nCONTEXT\nUse what you already know about me and Two Palms from my instructions and Drive. Check the work against the Two Palms AI policy and the client's rules.\n\nCONSTRAINTS (how the panel reports back)\n- Start with a one-line TL;DR: the confidence score, ready or not, and which round.\n- Then a short bullet list: each expert's score with one line why, the top 3 changes ranked with the fix, and one idea to level it up.\n- No long paragraphs. Give me the full breakdown only if I ask for it.\n- Never invent facts, numbers or names.\n\nWhen it's ready, give me the skill to save, and tell me exactly how to run it.\n\nAsk me a series of pertinent questions to understand more about my context and constraints before you get started.",
-          "prompt_label": "The Expert Panel prompt"
-        },
-        {
-          "type": "do",
-          "short": "Run it on something real",
-          "text": "Take something you're working on today or tomorrow and run the panel on it.",
-          "time": "5 min",
-          "why": "Skills never run by themselves. Ask for it, or type / and pick it. Then don't take the first answer: the follow-up lines are under Lines to keep.",
-          "steps": [
-            "Open the chat with your work in it, or paste the work into a new one.",
-            "Say the line below, or type /expertpanel.",
-            "Read the TL;DR and the top 3 changes. Note what it caught that you'd have missed."
-          ],
-          "prompt": "Run my Expert Panel on this.",
-          "prompt_label": "The line"
-        },
-        {
-          "type": "do",
-          "short": "Turn one weekly job into a skill",
-          "text": "Go to a chat where you got a job right, turn it into a skill, then run the skill through your panel.",
-          "time": "10 min",
-          "why": "Anything you'll do again next week, or this afternoon. Do it once well, save it, never explain it again.",
-          "steps": [
-            "Go to the chat where the job came out right.",
-            "Paste the prompt below and answer its questions.",
-            "Before you save: \"Run my Expert Panel on this skill.\" Fix what it finds.",
-            "Save it."
-          ],
-          "prompt": "That worked. Turn what we just did into a skill I can reuse. Give it a short name, say when it should be used, write the steps it follows and what good output looks like, and include anything I had to correct along the way so it gets it right first time. Then give me the skill to save.\n\nAsk me a series of pertinent questions to understand more about my context and constraints before you get started.",
-          "prompt_label": "Paste at the end of a chat that worked"
-        },
-        {
-          "type": "share",
-          "short": "The Snoop challenge",
-          "text": "Add Snoop Dogg to your panel, run it on the most boring task of your week, post the result.",
-          "time": "5 min",
-          "why": "Best Snoop-style output on the driest task wins a prize. Wins and fails in the channel too.",
-          "prompt": "For this run, add Snoop Dogg to my Expert Panel as a guest. Give me their take in their own voice: one line on what they think, one thing they'd change and one idea to level it up. Then run my Expert Panel on this.",
-          "prompt_label": "The line",
-          "cta": {
-            "label": "#tpm_ai_training",
-            "href": "https://twopalmsmedia.slack.com/archives/C0CD6JZPVJ8"
-          }
-        }
-      ],
-      "slack": "Post your panel's best catch, and your Snoop output.",
-      "slides": [
-        "You lot didn't wait",
-        "Three layers",
-        "Can we trust our output?",
-        "Your own Expert Panel",
-        "Under 90, it goes round again",
-        "What's new in Claude"
-      ],
-      "ros": [
-        [
-          "0-10",
-          "Opening, this week's wins, Lucy spotlight, mind-blown reel"
-        ],
-        [
-          "10-24",
-          "Three layers, projects pro version, Project Log, skills"
-        ],
-        [
-          "24-46",
-          "Can we trust our output? Expert Panel built live, run on real work, the confidence loop"
-        ],
-        [
-          "46-52",
-          "What's new in Claude"
-        ],
-        [
-          "52-60",
-          "Homework and last line"
-        ]
-      ],
-      "notes": "Rebuilt 17 Nov: team is ahead (Micky's timesheet robot, Lucy building skills, Ed's creative database). Cut basics; skills + Expert Panel are the core.",
-      "number": "03",
-      "label": "AI Foundations Training · Session 3: Context",
-      "status": "upcoming",
-      "recording_url": "https://drive.google.com/file/d/1ziaYaDzFTcReFtfsBd23OWEkMQMycVNe/view",
-      "cheat_sheet": null,
-      "wrap_notes": null,
-      "meet_url": null,
-      "before": [
-        "Personal instructions set (Session 2 homework)",
-        "Bring your laptop, Sydney included. We build live",
-        "Bring one real piece of work you're about to send: an email, deck, report or brief",
-        "Skills are now switched on for everyone. If Claude says you're blocked, tell us in the channel"
-      ],
-      "recap": {
-        "goal": "We built a system of trust: an Expert Panel skill that checks your work, scores it and loops until it's good, plus projects and skills so you stop repeating yourself.",
-        "agenda": [
-          "Can we trust our output? An AI summary that got a client email wrong",
-          "Anyone can make it now. People make it good.",
-          "Spotlight: a timesheet Claude drafts for you to approve",
-          "Projects only know what you give them. Your chats stay private",
-          "Skills: any job that worked, saved and shareable",
-          "The Expert Panel, built live as a skill",
-          "What's new: live documents, side chats, the context ring, working with the lid closed"
-        ],
-        "big_idea": {
-          "head": "Can we trust our output? Make it check itself.",
-          "body": [
-            "It always sounds sure, and it still gets things wrong. Nobody has time to proofread every output.",
-            "So a panel of experts picked for your job reviews it, a Chair scores it out of 100, and under the bar it fixes the work and goes again.",
-            "Don't accept the first output. Ever."
-          ]
-        },
-        "framework": {
-          "head": "The panel.",
-          "intro": "Four or five experts, plus a Chair. Swap anyone, add anyone.",
-          "split": [
-            {
-              "n": "1",
-              "who": "Craft lead",
-              "d": "Knows your work deeply."
-            },
-            {
-              "n": "2",
-              "who": "The reader",
-              "d": "Whoever receives it: the client, your boss, the team."
-            },
-            {
-              "n": "3",
-              "who": "The sceptic",
-              "d": "Red-teams it. Holes, risks, policy."
-            }
-          ],
-          "twist": "Plus someone two levels above you, and a Chair who doesn't review, only scores. Under 95, it loops."
-        },
-        "lines": {
-          "head": "Say these to Claude.",
-          "intro": "Copy them, or just say them with Fluid Voice.",
-          "items": [
-            {
-              "t": "Run your panel",
-              "p": "Run my Expert Panel on this."
-            },
-            {
-              "t": "Want the detail",
-              "p": "Give me the full breakdown."
-            },
-            {
-              "t": "After your edits",
-              "p": "Run my Expert Panel again, a completely fresh pass from scratch."
-            },
-            {
-              "t": "Any output, any chat",
-              "p": "How can I make this better? More succinct, and easier to understand for the person who's going to receive it."
-            },
-            {
-              "t": "Share a skill",
-              "p": "Give me my [skill name] skill as an MD file so I can share it with [teammate]."
-            },
-            {
-              "t": "Tidy your skills",
-              "p": "Give me a list of all my skills. For each one, suggest one upgrade. Then tell me which ones I should combine, and which ones I should delete."
-            },
-            {
-              "t": "Chat getting full",
-              "p": "Wrap up this chat into an MD file so I can start a new chat in this project."
-            },
-            {
-              "t": "Once a week",
-              "p": "What's new in Claude this week? Based on the work I do, what can you do now that I didn't know about?"
-            }
-          ]
-        },
-        "remember": [
-          {
-            "t": "Skills don't run by themselves.",
-            "d": "Ask for it by name, or type / and pick it. They work in every chat, not just one project."
-          },
-          {
-            "t": "A skill is just text.",
-            "d": "Edit it, rename it, share it as an MD file, make five of them. Nothing breaks."
-          },
-          {
-            "t": "Projects only know what you give them.",
-            "d": "Connect the client's Drive folder. If it isn't in there, Claude doesn't know it exists."
-          },
-          {
-            "t": "Read what it gives you.",
-            "d": "An AI summary told us talent declined when they hadn't. The panel is the check, but you're the last one."
-          }
-        ],
-        "hints": [
-          {
-            "t": "Teach Fluid Voice your words.",
-            "d": "Add Two Palms, Zambrero and names to its dictionary so it stops mangling them."
-          },
-          {
-            "t": "You can pause.",
-            "d": "Fluid Voice waits while you think. No need to race."
-          },
-          {
-            "t": "Talk while you read.",
-            "d": "Hold Fluid Voice and give feedback as you read an output, top to bottom. Then send it all at once."
-          },
-          {
-            "t": "Let it write the prompt.",
-            "d": "Give it the problem and ask it to write the prompt. Then fix the prompt. That's how the timesheet got built."
-          }
-        ]
-      }
-    },
-    {
-      "n": 4,
-      "key": "connect",
-      "name": "CONNECT",
-      "phase": "Use it",
-      "when": {
-        "date": "Wed 25 Nov 2026",
-        "start_iso": "2026-11-25T17:30:00+11:00",
-        "duration_min": 60,
-        "local": {
-          "sydney": "5:30pm",
-          "munich": "7:30am",
-          "phuket": "1:30pm"
-        }
-      },
-      "line": "Plug Claude into the tools you already live in.",
-      "goal": "Information moves between your tools without you moving it.",
-      "cover": [
-        "Spotlight: Claude doing the follow-up the moment a client WIP wraps",
-        "Context comes from everywhere: Drive, meetings, Slack, email",
-        "Connect, done on purpose: check all four, link client Drive folders to projects",
-        "Ask one question across every source",
-        "What's new: Claude Meetings, live in the call",
-        "What's new: Whiteboards, built live from one prompt"
-      ],
-      "homework": [
-        {
-          "type": "do",
-          "short": "Connect everything",
-          "text": "Connect Drive, Gmail, Calendar, Slack and Granola, all signed in as you.",
-          "time": "10 min",
-          "why": "If Claude can't reach it, it can't use it. Connect it once and every chat can.",
-          "steps": [
-            "Claude › Settings › Connectors. Connect Google Drive, Gmail, Google Calendar, Slack and Granola.",
-            "On every Google screen, pick your twopalms account. Wrong account is the most common miss.",
-            "Open a new chat and paste the prompt below to check them.",
-            "In your main client project, add the client's Drive folder so the project can see it."
-          ],
-          "prompt": "Check every connector I have switched on. For each one, tell me which account it's signed in to. Flag anything that isn't my own Two Palms account, and anything I should connect that I haven't.",
-          "prompt_label": "Check your connectors"
-        },
-        {
-          "type": "do",
-          "short": "Ask one question across everything",
-          "text": "Ask one real question that needs Drive, Slack and email to answer.",
-          "time": "5 min",
-          "why": "This is the payoff. Check where each part of the answer came from.",
-          "steps": [
-            "Open a client project.",
-            "Paste the prompt below and swap in a real client and topic.",
-            "Check the sources it names. Missed one? Ask: did you check Slack?"
-          ],
-          "prompt": "What did [client] say about [topic], does the brand book allow it, and has anyone replied on Slack since? Give me the answer, where each part came from, and what I still need to check.",
-          "prompt_label": "Ask across everything"
-        },
-        {
-          "type": "share",
-          "short": "Build one skill and share it",
-          "text": "Turn one job you do every day or week into a skill, and post it in #tpm_ai_training.",
-          "time": "20 min",
-          "why": "Small is fine. The best ones go on the hub for everyone, like the two already on Team-built skills.",
-          "steps": [
-            "Pick a job you repeat: a recap, a check, a report, a brief.",
-            "Do it once with Claude in a chat until it's right.",
-            "Say the prompt below, then click Save skill.",
-            "Post it in #tpm_ai_training: what it does and how it works. Jem will help package it for the hub."
-          ],
-          "prompt": "Turn what we just did into a skill I can reuse. Ask me anything you need first. Then give it to me as an MD file I can share with the team.",
-          "prompt_label": "Make it a skill"
-        }
-      ],
-      "slack": "What did you stop doing by hand this week?",
-      "slides": [
-        "Transfer of information",
-        "Three levels higher"
-      ],
-      "ros": [
-        [
-          "0-11",
-          "Spotlights and wins, team-built skills"
-        ],
-        [
-          "11-20",
-          "Context comes from everywhere: the map"
-        ],
-        [
-          "20-33",
-          "Connect all four, then ask across all of it"
-        ],
-        [
-          "33-50",
-          "Claude Meetings, Whiteboards, live build"
-        ],
-        [
-          "50-60",
-          "When it breaks, homework, last line"
-        ]
-      ],
-      "notes": "",
-      "number": "04",
-      "label": "AI Foundations Training · Session 4: Connect",
-      "status": "upcoming",
-      "recording_url": "https://drive.google.com/file/d/1F8XLMljIWdfGt9OjUeD--Th28TxalPz3/view",
-      "cheat_sheet": null,
-      "wrap_notes": null,
-      "meet_url": null,
-      "before": [
-        "Watch the Session 3 recording if you missed it",
-        "Laptop handy: we'll check your connectors together",
-        "Built your Expert Panel? Bring your best catch"
-      ],
-      "recap": {
-        "goal": "Give Claude everything it needs, from everywhere your work lives.",
-        "agenda": [
-          "Spotlight: a WIP wrap-up that drafts the email, the Slack recap and the tracker update",
-          "Context comes from everywhere: connect every tool your work lives in",
-          "One question across Drive, Slack and email",
-          "Whiteboards: brainstorms, maps and mood boards inside Claude",
-          "Claude Meetings: not yet, Granola stays",
-          "Working smarter: let it do it, run chats side by side",
-          "AI and our clients"
-        ],
-        "big_idea": {
-          "head": "Context comes from everywhere.",
-          "body": [
-            "On any job, the brief and brand book are in Drive, the budget's in a sheet, the changes are in Slack, the approvals are in email and the detail was said on a call.",
-            "If Claude can't reach it, it doesn't know it exists. Connect it once and every chat can use all of it."
-          ]
-        },
-        "lines": {
-          "head": "Say these to Claude.",
-          "intro": "Copy them, or just say them with Fluid Voice.",
-          "items": [
-            {
-              "t": "After connecting",
-              "p": "Check every connector I have switched on. For each one, tell me which account it's signed in to. Flag anything that isn't my own Two Palms account."
-            },
-            {
-              "t": "Ask across everything",
-              "p": "What did [client] say about [topic], does the brand book allow it, and has anyone replied on Slack since? Give me the answer, where each part came from, and what I still need to check."
-            },
-            {
-              "t": "When it gives you steps",
-              "p": "You go ahead and do it. Come back to me if and when you need something, and bring me your questions at the very end."
-            },
-            {
-              "t": "When it's over your head",
-              "p": "I'm non-technical, a creative and a visual learner. Explain that again simply."
-            },
-            {
-              "t": "Before you do it by hand",
-              "p": "Is this something you can do or automate for me?"
-            },
-            {
-              "t": "Make it visual",
-              "p": "Put this on a whiteboard in [client]'s brand style, using the brand book in Drive."
-            },
-            {
-              "t": "After you change a process",
-              "p": "Update my [skill name] skill with what we just changed, and give me the new MD file."
-            }
-          ]
-        },
-        "links": [
-          {
-            "t": "The whiteboard from the session",
-            "d": "Every use case on one board: the map, a brainstorm, a process, a table and poll, a mood board and video. Scroll it, then make your own.",
-            "href": "https://claude.ai/artifact/17TfziLHuRivXdxBsWwn9Z"
-          },
-          {
-            "t": "Team-built skills",
-            "d": "Download the Expert Panel for production and the client WIP wrap-up. Install in a minute.",
-            "href": "/two-palms/tools"
-          }
-        ],
-        "remember": [
-          {
-            "t": "Granola, not Claude Meetings.",
-            "d": "Claude Meetings is in your sidebar. Don't use it yet. It's untested here and Granola stays."
-          },
-          {
-            "t": "Check whose account it is.",
-            "d": "A connector signed in as a colleague puts your work under their name. Ask Claude to check (the first line above)."
-          },
-          {
-            "t": "Don't accept the first answer.",
-            "d": "Ask again, ask it differently, ask for another format."
-          },
-          {
-            "t": "AI is a tool, so tell the client.",
-            "d": "Get the client's sign-off on AI-assisted work. Some clients are a no-go for AI-generated content: check before you use it."
-          }
-        ],
-        "hints": [
-          {
-            "t": "Run chats side by side.",
-            "d": "Start a task, hit go, switch chats. Orange dot means it needs you, grey flashing means working, blue means done."
-          },
-          {
-            "t": "Mark it unread.",
-            "d": "Come back to a chat (or a Slack message) later by marking it unread."
-          },
-          {
-            "t": "Stuck?",
-            "d": "Ask Claude what went wrong first. Then #tpm_ai_training. Business questions to Micky or Ed, technical ones to Jem."
-          }
-        ]
-      }
-    },
-    {
-      "n": 5,
-      "key": "make",
-      "name": "MAKE",
-      "phase": "Build it",
-      "when": {
-        "date": "Wed 2 Dec 2026",
-        "start_iso": "2026-12-02T17:30:00+11:00",
-        "duration_min": 60,
-        "local": {
-          "sydney": "5:30pm",
-          "munich": "7:30am",
-          "phuket": "1:30pm"
-        }
-      },
-      "line": "Build a tool for your own week. Use it. Bin it.",
-      "goal": "Everyone makes a small tool for a real moment in their week.",
-      "cover": [
-        "Spotlight: a slot machine that runs the weekly WIP",
-        "Which one do I make? Diagram, whiteboard, deck, sheet, app or image",
-        "Live: Claude suggests three tools for your job, you pick one, it builds while we talk",
-        "New: install your tool as a Mac app, and Claude Sheets",
-        "New: Twopalms Images, image generation inside Claude, and the rules",
-        "What did it build? Look, talk, fix one thing live"
-      ],
-      "homework": [
-        {
-          "type": "do",
-          "short": "Make your tool functional",
-          "text": "Take tonight's build and make it do something, not just show something.",
-          "time": "20 min",
-          "why": "Basic prompt, basic tool. The jump is from a nice dashboard to something that does part of the job for you.",
-          "steps": [
-            "Open tonight's chat and paste the prompt below.",
-            "Pick the action you'd actually use: a Slack message, a sheet update, a flag on what's late.",
-            "Use it on real work once this week.",
-            "Love it? Share, then Install as app, so it lives on your Mac."
-          ],
-          "prompt": "This looks good. Now make it functional in the way I actually work: don't just show me things, do something for me. Suggest three actions it could take (send a Slack message, update a sheet, flag what's late), then build the best one.",
-          "prompt_label": "Make it functional"
-        },
-        {
-          "type": "share",
-          "short": "Post your ideas and your build",
-          "text": "Post Claude's three ideas for you and a screenshot of what it built in #tpm_ai_training, even if it's unfinished.",
-          "time": "5 min",
-          "why": "Someone in the same role in the other office may want the same tool. And it shapes what we do in Session 6.",
-          "steps": [
-            "Copy Claude's three suggestions from tonight's chat.",
-            "Screenshot your build, or record 30 seconds of it working.",
-            "Post both in the Session 5 thread in #tpm_ai_training."
-          ]
-        },
-        {
-          "type": "do",
-          "short": "Turn on Twopalms Images and try it once",
-          "text": "Switch on the image connector and make one sketch for real work, the two-step way.",
-          "time": "10 min",
-          "why": "So it's ready when a pitch needs a storyboard sketch, and you know the rules before you need them.",
-          "steps": [
-            "In a chat, open the connector menu at the bottom left and switch Twopalms Images on (blue).",
-            "Ask for the image prompt first, then say go.",
-            "Check the client's AI level before anything client-related.",
-            "Teething issues? Post them in the channel."
-          ],
-          "prompt": "Write me an image prompt for [sketch]. Ask me what you need. Don't make the image yet.",
-          "prompt_label": "Image, step 1"
-        }
-      ],
-      "slack": "Post your three ideas and what it built.",
-      "slides": [
-        "One question, at a glance",
-        "Make it, use it, bin it",
-        "Make it lean",
-        "Provenance"
-      ],
-      "ros": [
-        [
-          "0-12",
-          "Hands up, where we are, wins, spotlight"
-        ],
-        [
-          "12-27",
-          "Let's build: make it lean, ask Claude what to make, build first, questions after"
-        ],
-        [
-          "27-39",
-          "While it cooks: install as app, Claude Sheets, Twopalms Images and the rules"
-        ],
-        [
-          "39-52",
-          "Back to your build: look, talk, fix one thing"
-        ],
-        [
-          "52-57",
-          "This week, last line"
-        ]
-      ],
-      "notes": "Timesheet skill is not installed in this session: Lucy's version is being tested by 1 to 2 people first.",
-      "number": "05",
-      "label": "AI Foundations Training · Session 5: Make",
-      "status": "upcoming",
-      "recording_url": null,
-      "cheat_sheet": null,
-      "wrap_notes": null,
-      "meet_url": null,
-      "before": [
-        "Laptop open, Claude open, everything else closed",
-        "Have this page open: you'll copy tonight's prompts from here",
-        "Missed Session 4? The wrap-up and recording are on the hub"
-      ],
-      "live": {
-        "head": "Session 5 prompts",
-        "intro": "The prompts from the session: ask Claude what to make, then build first, questions after.",
-        "items": [
-          {
-            "t": "1 · Start here",
-            "p": "INSTRUCTIONS: Don't build anything yet. Suggest 3 small tools you could build me right now that would save me time this week. Number them 1 to 3. CONTEXT: I'm [your role] at Two Palms, mainly on [clients]. Look at my Claude projects, my recent chats, and my Calendar for the last two weeks and next week, plus what you already know about me. Nothing else. CONSTRAINTS: One short paragraph each: what it does, the one question it answers at a glance, why you picked it for me, and what it would pull from. Plain English."
-          },
-          {
-            "t": "Optional · Surprise me",
-            "p": "Make one of them something really surprising that I'd never think of.",
-            "opt": true
-          },
-          {
-            "t": "Optional · My repeat job",
-            "p": "Make one of them for a process you can see I repeat every week.",
-            "opt": true
-          },
-          {
-            "t": "Optional · My hidden time sink",
-            "p": "Make one of them for the thing that takes me the most time without me realising.",
-            "opt": true
-          },
-          {
-            "t": "2 · Pick one, add a style, build it",
-            "p": "Build number [X] as an artifact, in the style of [a style, e.g. an F1 pit wall]. Don't ask me anything first: build it from everything you know about me and my work, finish it, then come back with the pointed questions you still need answered. Put the answer to its one question at the top, big, with \"Data as of\" and the date."
-          }
-        ]
-      },
-      "recap": {
-        "goal": "Make a small tool for a real moment in your week, live, and see what Claude builds when you let it lead.",
-        "agenda": [
-          "Hands up: where everyone's at",
-          "Spotlight: a slot machine that runs the weekly WIP",
-          "Ask Claude what to make, then build first, questions after",
-          "New: install a tool as a Mac app, and Claude Sheets",
-          "Twopalms Images: image generation inside Claude, and the rules",
-          "Back to your build: what it made, and what's next"
-        ],
-        "big_idea": {
-          "head": "Basic prompt, basic tool.",
-          "body": [
-            "Tonight's builds looked great: mood trackers, to-do grids, campaign trackers. But most moved information from one place to another.",
-            "The next step is making them do something in the way you work: send the message, update the sheet, flag what's late. Don't accept the first version. Ask Claude how to make it functional."
-          ]
-        },
-        "lines": {
-          "head": "Say these to Claude.",
-          "intro": "Copy them, or just say them with Fluid Voice.",
-          "items": [
-            {
-              "t": "Make it functional",
-              "p": "This looks good. Now make it functional in the way I actually work: don't just show me things, do something for me. Suggest three actions it could take (send a Slack message, update a sheet, flag what's late), then build the best one."
-            },
-            {
-              "t": "Point it at one place",
-              "p": "Only look at [the client project / this Slack channel / this Drive folder]. Nothing else."
-            },
-            {
-              "t": "Wrap up a long chat",
-              "p": "Wrap this chat up into a short summary I can paste into a fresh chat, with everything you'd need to carry on."
-            },
-            {
-              "t": "Slim it down",
-              "p": "Rebuild this so it uses as little of my usage as possible but gets exactly the same result. Tell me what you changed."
-            },
-            {
-              "t": "Image, step 1",
-              "p": "Write me an image prompt for [sketch]. Ask me what you need. Don't make the image yet."
-            },
-            {
-              "t": "Image, step 2",
-              "p": "Go: make it with Twopalms Images."
-            },
-            {
-              "t": "Keep a style",
-              "p": "Turn the style and prompt we just used into a skill so I can make more like it."
-            }
-          ]
-        },
-        "links": [
-          {
-            "t": "TPM Tools & Skills",
-            "d": "Four team-built skills to download and install, with previews of what they make.",
-            "href": "/two-palms/tools"
-          },
-          {
-            "t": "Prompt library",
-            "d": "Every prompt from tonight, plus all the earlier sessions.",
-            "href": "/two-palms/prompts"
-          }
-        ],
-        "remember": [
-          {
-            "t": "Every image costs money.",
-            "d": "A few cents each, billed to Two Palms. Two steps every time: get the image prompt first, then go."
-          },
-          {
-            "t": "Image rules.",
-            "d": "Check the client's AI level first. Reuse before you generate. Pitches get sketches and storyboards, not photoreal. Never put real people's faces in. If it looks like finished creative, bring in a creative lead."
-          },
-          {
-            "t": "Netflix.",
-            "d": "Mock-ups are fine, as long as nothing under embargo or NDA goes in."
-          },
-          {
-            "t": "Install as app is new.",
-            "d": "Test it on your own tool before anything goes near a client."
-          }
-        ],
-        "hints": [
-          {
-            "t": "Screenshot and paste.",
-            "d": "Faster than copy-paste for Slack threads, docs and transcripts. Claude reads images."
-          },
-          {
-            "t": "Wrap up long chats.",
-            "d": "When a chat gets long, ask for a summary and start fresh. It saves usage."
-          },
-          {
-            "t": "Point it at one place.",
-            "d": "The right Slack thread or Drive folder, not everything."
-          },
-          {
-            "t": "Rebuild for efficiency.",
-            "d": "Ask Claude to strip a tool or skill back so it uses less for the same result."
-          }
-        ]
-      }
-    },
-    {
-      "n": 6,
-      "key": "share",
-      "name": "SHARE",
-      "phase": "Build it",
-      "when": {
-        "date": "Wed 9 Dec 2026",
-        "start_iso": "2026-12-09T17:30:00+11:00",
-        "duration_min": 60,
-        "local": {
-          "sydney": "5:30pm",
-          "munich": "7:30am",
-          "phuket": "1:30pm"
-        }
-      },
-      "line": "Turn your best tricks into team skills.",
-      "goal": "Personal tricks become team skills, with one version of each.",
-      "cover": [
-        "When to make a skill: done it twice, takes 20 minutes, or you keep asking the same question",
-        "Build a skill live",
-        "Post the idea before you build. If it exists, join it",
-        "Nominate your skill for the whole team",
-        "Approved team-built tools: where the best ones live"
-      ],
-      "homework": [
-        {
-          "type": "do",
-          "text": "Finish your skill."
-        },
-        {
-          "type": "share",
-          "text": "Nominate it in the channel, or back someone else's."
-        }
-      ],
-      "slack": "Nominate a skill for the whole team, yours or someone else's.",
-      "slides": [
-        "When to make a skill",
-        "One version only"
-      ],
-      "ros": [
-        [
-          "0-5",
-          "Recap, best tools from Slack"
-        ],
-        [
-          "5-15",
-          "When to make a skill"
-        ],
-        [
-          "15-40",
-          "Build a skill live"
-        ],
-        [
-          "40-52",
-          "Sharing: post first, join if it exists, nominate; Jem/Micky publish org-wide; hub Approved team-built tools page"
-        ],
-        [
-          "52-60",
-          "Homework"
-        ]
-      ],
-      "notes": "",
-      "number": "06",
-      "label": "AI Foundations Training · Session 6: Share",
-      "status": "upcoming",
-      "recording_url": null,
-      "cheat_sheet": null,
-      "wrap_notes": null,
-      "meet_url": null
-    },
-    {
-      "n": 7,
-      "key": "show",
-      "name": "SHOW",
-      "phase": "Build it",
-      "when": {
-        "date": "Wed 16 Dec 2026",
-        "start_iso": "2026-12-16T17:30:00+11:00",
-        "duration_min": 60,
-        "local": {
-          "sydney": "5:30pm",
-          "munich": "7:30am",
-          "phuket": "1:30pm"
-        }
-      },
-      "line": "See what the team built. Steal the best of it.",
-      "goal": "The team sees what the team has built, and the best of it gets promoted.",
-      "cover": [
-        "Show and tell: three people, five minutes each",
-        "Make it better with the Expert Panel and Scorer prompts",
-        "Which tools join the approved list"
-      ],
-      "homework": [
-        {
-          "type": "do",
-          "text": "Note one thing you check every single day. RUN automates it."
-        }
-      ],
-      "slack": "Whose tool are you stealing?",
-      "slides": [
-        "The spotlight",
-        "Expert Panel and Scorer"
-      ],
-      "ros": [
-        [
-          "0-5",
-          "Recap"
-        ],
-        [
-          "5-25",
-          "Show and tell, 3 x 5 min, picked from Slack"
-        ],
-        [
-          "25-45",
-          "Expert Panel and Scorer, fix the weakest part"
-        ],
-        [
-          "45-55",
-          "Promotions to the approved list"
-        ],
-        [
-          "55-60",
-          "Homework, set up for RUN"
-        ]
-      ],
-      "notes": "",
-      "number": "07",
-      "label": "AI Foundations Training · Session 7: Show",
-      "status": "upcoming",
-      "recording_url": null,
-      "cheat_sheet": null,
-      "wrap_notes": null,
-      "meet_url": null
-    },
-    {
-      "n": 8,
-      "key": "run",
-      "name": "RUN",
-      "phase": "Run it",
-      "when": {
-        "date": "Wed 23 Dec 2026",
-        "start_iso": "2026-12-23T17:30:00+11:00",
-        "duration_min": 60,
-        "local": {
-          "sydney": "5:30pm",
-          "munich": "7:30am",
-          "phuket": "1:30pm"
-        }
-      },
-      "line": "Let work arrive without you asking for it.",
-      "goal": "Everyone has something running for them, and we measure what's changed.",
-      "cover": [
-        "Scheduled tasks and agents: they draft, sort and remind. A person sends",
-        "Set up your own daily briefing",
-        "Time · Money · Pain, again: what's changed since week one",
-        "What's next in 2027"
-      ],
-      "homework": [
-        {
-          "type": "do",
-          "text": "Keep your daily briefing running over the break."
-        },
-        {
-          "type": "share",
-          "text": "Post one thing it caught."
-        }
-      ],
-      "slack": "What did your briefing catch that you would have missed?",
-      "slides": [
-        "A person sends",
-        "Before and after",
-        "2027"
-      ],
-      "ros": [
-        [
-          "0-5",
-          "Recap"
-        ],
-        [
-          "5-15",
-          "Scheduled tasks and agents; a person sends"
-        ],
-        [
-          "15-40",
-          "Everyone sets up a daily briefing live"
-        ],
-        [
-          "40-50",
-          "Re-ask TMP hours vs week one"
-        ],
-        [
-          "50-60",
-          "2027: Creative programme, office hours, what continues"
-        ]
-      ],
-      "notes": "Week of the 23 Dec break; attendance may be thin.",
-      "number": "08",
-      "label": "AI Foundations Training · Session 8: Run",
-      "status": "upcoming",
-      "recording_url": null,
-      "cheat_sheet": null,
-      "wrap_notes": null,
-      "meet_url": null
-    }
+  "slot": "Session 1 on Mon 2 Nov, Tue 10 Nov, then Wednesdays from 18 Nov. 5:30pm Sydney · 7:30am Munich. 60 minutes. Every session recorded.",
+  "timezones": [
+   "Sydney",
+   "Munich"
   ],
-  "forms": {
-    "time_money_pain": {
-      "label": "Time · Money · Pain",
-      "opens": "after Session 1, Mon 2 Nov",
-      "due": "Fri 6 Nov 2026",
-      "reask": "Session 8, Wed 23 Dec",
-      "storage": "admin only (Backstage), never shown on the team side with names",
-      "intro": "Three processes from your job. The one that takes the most time, the one that costs the most, and the one that annoys you most. It takes about 5 minutes and it shapes every session from here.",
-      "questions": [
-        {
-          "id": "role",
-          "q": "Which best describes your role?",
-          "type": "choice",
-          "options": [
-            "Account / client services",
-            "Strategy",
-            "Creative",
-            "Content, social and community",
-            "Production, video and editing",
-            "Project management / operations",
-            "Finance / admin",
-            "Leadership",
-            "Other"
-          ]
-        },
-        {
-          "id": "office",
-          "q": "Where are you based?",
-          "type": "choice",
-          "options": [
-            "Sydney",
-            "Munich",
-            "Elsewhere"
-          ]
-        },
-        {
-          "id": "time",
-          "q": "TIME: the process that takes up the most of your time. What is it?",
-          "type": "text"
-        },
-        {
-          "id": "time_hours",
-          "q": "Roughly how many hours a week?",
-          "type": "choice",
-          "options": [
-            "Under 1",
-            "1 to 3",
-            "3 to 5",
-            "5 to 10",
-            "10+"
-          ]
-        },
-        {
-          "id": "money",
-          "q": "MONEY: the process that costs Two Palms the most (time billed, errors, rework, missed revenue). What is it?",
-          "type": "text"
-        },
-        {
-          "id": "money_hours",
-          "q": "Roughly how many hours a week?",
-          "type": "choice",
-          "options": [
-            "Under 1",
-            "1 to 3",
-            "3 to 5",
-            "5 to 10",
-            "10+"
-          ]
-        },
-        {
-          "id": "pain",
-          "q": "PAIN: the process that annoys you most. What is it?",
-          "type": "text"
-        },
-        {
-          "id": "pain_hours",
-          "q": "Roughly how many hours a week?",
-          "type": "choice",
-          "options": [
-            "Under 1",
-            "1 to 3",
-            "3 to 5",
-            "5 to 10",
-            "10+"
-          ]
-        },
-        {
-          "id": "tools",
-          "q": "Which tools do these live in? (Slack, Gmail, Drive, Sheets, Productive, Monday, Notion, other)",
-          "type": "text",
-          "optional": true
-        },
-        {
-          "id": "dream",
-          "q": "If Claude could take one of these off your plate tomorrow, which one?",
-          "type": "choice",
-          "options": [
-            "Time",
-            "Money",
-            "Pain"
-          ]
-        }
-      ]
-    }
-  },
-  "pages_to_add": {
-    "approved_tools": {
-      "label": "TPM Tools & Skills",
-      "empty_state": "Nothing here yet. The best skills and tools the team builds land here, one version of each.",
-      "fields": [
-        "name",
-        "what it does",
-        "who it's for (role, not person)",
-        "how to use it",
-        "added on"
-      ]
-    }
-  },
-  "open_items": [
-    "Opening quote for Session 1 (Jem to choose)",
-    "Office hours exact dates and times",
-    "Image connector live by Tue 1 Dec (deck in MAKE)",
-    "Freelancers in or out",
-    "Client projects set up by account leads by Fri 13 Nov",
-    "Drive folders locked before Drive connects",
-    "#tpm_ai_training Slack link"
+  "rules_of_engagement": [
+   "Cameras on.",
+   "Phones away, as close to airplane mode as you can get. Slack and email closed.",
+   "Expect to be called on at random to share a win, so have one ready.",
+   "Miss a session? Watch the recording (1.25x is fine) before the next one.",
+   "Homework is light: one small thing a week. The only thing you hand in is the Time · Money · Pain form.",
+   "The Slack channel is meant to be loud. Post what you make, half-finished included. Everyone's at a different level, so nothing is embarrassing. We only rise together when we can all see what everyone is doing.",
+   "Stuck? Ask your Claude first. Then the channel. Then Jem."
+  ],
+  "every_session": [
+   "Recording, one-page cheat sheet, wrap notes, homework and links on the session page",
+   "Fridays: a \"show what you made\" thread in the channel, plus the hub spotlight",
+   "Two or three people share a win from their week",
+   "The strongest users help out in Slack and at office hours"
+  ],
+  "big5_note": "Not on the team side of the hub. The Big 5 ops projects run separately with their owners (Backstage only).",
+  "meet_url": "https://meet.google.com/icp-cqjn-eya",
+  "every_session_short": [
+   "Recording, cheat sheet and homework land on each session page.",
+   "Fridays: show what you made in #tpm_ai_training."
   ]
+ },
+ "pre_brief": {
+  "label": "AI Foundations · Pre-brief",
+  "date": "Mon 2 Nov 2026",
+  "start_iso": "2026-11-02T13:00:00+11:00",
+  "duration_min": 15,
+  "where": "Monday WIP, Sydney",
+  "local": {
+   "sydney": "1:00pm",
+   "munich": "3:00am (watch the recording)",
+   "phuket": "9:00am"
+  },
+  "line": "The rules of engagement, and what this is all for.",
+  "cover": [
+   "Why this matters: for most of the room, the most important training of their careers",
+   "What the programme is: eight sessions, two office hours",
+   "What good looks like by Christmas",
+   "Rules of engagement, and what's expected of you"
+  ],
+  "munich_note": "It's 3am in Munich, so watch the recording before Session 1, or Jem recaps it in the first two minutes."
+ },
+ "office_hours": [
+  {
+   "n": 1,
+   "label": "Office hours 1",
+   "date": "around Thu 26 Nov (to confirm)",
+   "duration_min": 45,
+   "format": "Drop in. Bring what's stuck."
+  },
+  {
+   "n": 2,
+   "label": "Office hours 2",
+   "date": "around Thu 17 Dec (to confirm)",
+   "duration_min": 45,
+   "format": "Drop in. Bring what's stuck."
+  }
+ ],
+ "sessions": [
+  {
+   "n": 1,
+   "key": "shift",
+   "name": "SHIFT",
+   "phase": "Learn it",
+   "when": {
+    "date": "Mon 2 Nov 2026",
+    "start_iso": "2026-11-02T17:30:00+11:00",
+    "duration_min": 60,
+    "local": {
+     "sydney": "5:30pm",
+     "munich": "7:30am",
+     "phuket": "1:30pm"
+    }
+   },
+   "line": "What's changing, and why this matters.",
+   "goal": "Understand what AI actually is, drop the fear, and pick up the three habits that carry the whole programme.",
+   "cover": [
+    "Who Jem is, and why he's here",
+    "What AI actually is, in plain words: what it's brilliant at and where it trips up",
+    "The Four Barriers: not technical, changes too fast, too many tools, can't keep up. And how we get past each one",
+    "You direct. It makes. The 10/80/10 way of working",
+    "Ask your Claude, not me",
+    "Talk, don't type",
+    "Time · Money · Pain: the three processes you'd most like gone"
+   ],
+   "homework": [
+    {
+     "type": "submit",
+     "text": "Fill in the Time · Money · Pain form here in the hub by Fri 6 Nov. Your most time-consuming, most expensive and most annoying process, and roughly how many hours a week each takes. It's the only homework you hand in.",
+     "short": "Time · Money · Pain form, by Fri 6 Nov",
+     "cta": {
+      "label": "Open the form",
+      "href": "/two-palms/time-money-pain"
+     }
+    },
+    {
+     "type": "do",
+     "text": "Work through the Set up Claude page before Tue 10 Nov (about 40 minutes, once): accept your invite, run the onboarding prompt, and move across anything worth keeping with the Moving work prompts.",
+     "short": "Set up Claude, about 40 min, before Tue 10 Nov",
+     "cta": {
+      "label": "Set up Claude",
+      "href": "/two-palms/setup"
+     }
+    },
+    {
+     "type": "do",
+     "text": "Install Fluid Voice (free, Mac: fluidvoice.com) or your Mac's built-in dictation, and talk to Claude for 10 minutes about your job.",
+     "short": "Talk to Claude for 10 min about your job",
+     "cta": {
+      "label": "Get Fluid Voice",
+      "href": "https://fluidvoice.com"
+     }
+    }
+   ],
+   "slack": "Post one thing Claude said about your job that surprised you.",
+   "slides": [
+    "The quote (Jem to choose)",
+    "Four Barriers",
+    "You direct. It makes. (10/80/10)",
+    "Ask your Claude, not me",
+    "Time · Money · Pain"
+   ],
+   "ros": [
+    [
+     "0-2",
+     "Open on the quote: why this is the most important training of your career"
+    ],
+    [
+     "2-12",
+     "Who Jem is: creative first, brands, four years of AI on real client work"
+    ],
+    [
+     "12-22",
+     "What AI is: LLMs in plain words, strengths, where it trips up, most tools are wrappers"
+    ],
+    [
+     "22-32",
+     "Four Barriers, and how the programme removes each"
+    ],
+    [
+     "32-37",
+     "You direct. It makes. 10/80/10"
+    ],
+    [
+     "37-45",
+     "Ask your Claude, not me. Talk, don't type (Fluid Voice)"
+    ],
+    [
+     "45-55",
+     "Time · Money · Pain, introduce the hub form"
+    ],
+    [
+     "55-60",
+     "Homework, Slack, see you Tue 10 Nov"
+    ]
+   ],
+   "notes": "No demo.",
+   "number": "01",
+   "label": "AI Foundations Training · Session 1: Shift",
+   "status": "upcoming",
+   "recording_url": "https://drive.google.com/file/d/1Vt0BEe1gdnF1QE_J3fGFjGEWfu-HQxuu/view",
+   "cheat_sheet": "THE ONE IDEA\nYou direct. It makes. You write the brief (10%), AI does the making (80%), you check it (10%). The craft stays yours.\n\nWHAT AI IS\nA very well-read assistant that predicts the next word. Brilliant at drafts, options, summaries and structure. Trips up on facts, numbers and anything it can't see. Always check what it gives you.\n\nTHE FOUR BARRIERS, AND THE WAY PAST\n\"I'm not technical\": you don't need to be. You talk to it in plain English.\n\"It changes too fast\" and \"too many tools\": we use one tool, Claude, and go deep.\n\"I can't keep up\": you don't need to. Keep using it and the hub keeps you current.\n\nHABIT 1 · ASK YOUR CLAUDE, NOT ME\nStuck? Ask Claude first. Then #tpm_ai_training. Then Jem.\n\nHABIT 2 · TALK, DON'T TYPE\nFluid Voice (free, Mac): fluidvoice.com\nOpen office: headphones with a mic, so it only hears you.\n\nNOT SURE IF SOMETHING CAN GO IN?\nCheck the AI policy page. Still unsure, especially with client material: ask the leadership team or Jem before you paste it in.\n\nTHIS WEEK\n1. Time · Money · Pain form, by Fri 6 Nov. The only thing you hand in.\n2. Set up Claude page, about 40 minutes, before Tue 10 Nov.\n3. Talk to Claude for 10 minutes about your job.\n4. Post one thing it said that surprised you in #tpm_ai_training.",
+   "wrap_notes": "Good first one. Questions from the room:\n\nVoice in an open office? Headphones with a mic. It stops the dictation picking up everyone around you.\n\nWhat do I bring over from my personal AI accounts? Only live work you still need, using the Moving work prompts. Your client context comes in through the company Claude, not from old chats.\n\nWhat about clients with strict confidentiality? Check before anything goes in. The leadership team is confirming the rules per client, and Session 2 opens with the AI policy, line by line.\n\nWin already: one of the team had Claude build an After Effects set-up for a CCTV overlay. That's the shape of it: you know what you want, it does the making.\n\nNext: Session 2 · Brief, Tue 10 Nov.",
+   "recap": {
+    "goal": "We got clear on what AI actually is, dropped some of the fear, and picked up the habits that carry the whole programme.",
+    "agenda": [
+     "Who Jem is, and why he's here",
+     "What AI actually is",
+     "The Four Barriers",
+     "You direct. It makes.",
+     "It's not Google",
+     "Ask your Claude, not me",
+     "Talk, don't type",
+     "Time · Money · Pain"
+    ],
+    "big_idea": {
+     "head": "Stop searching. Start directing.",
+     "body": [
+      "The old way: AI is a search box you poke at when you're stuck. You get the internet's worth of answers, and most of them are average.",
+      "The new way: Claude is a teammate that knows Two Palms, your clients and you. You brief it, it makes, you finish it. The making scales. The thinking stays yours.",
+      "That's the next eight weeks."
+     ]
+    },
+    "framework": {
+     "head": "You direct. It makes.",
+     "intro": "Everything we make with AI runs on a 10/80/10 split.",
+     "split": [
+      {
+       "n": "10%",
+       "who": "You",
+       "d": "The brief. Context, references, what good looks like."
+      },
+      {
+       "n": "80%",
+       "who": "AI",
+       "d": "The making. Drafts, options, versions, volume."
+      },
+      {
+       "n": "10%",
+       "who": "You",
+       "d": "The finish. Checking, editing, taste, sign-off."
+      }
+     ],
+     "twist": "The twist: the 20% you put in is worth 80% of the result. The middle scales. The ends are where the craft is."
+    },
+    "remember": [
+     {
+      "t": "Ask your Claude, not me.",
+      "d": "Stuck? Claude first, then #tpm_ai_training, then Jem."
+     },
+     {
+      "t": "It's not Google.",
+      "d": "Lazy questions get lazy answers. Context is what makes it smart."
+     },
+     {
+      "t": "The barriers aren't real.",
+      "d": "Not technical, too fast, too many tools, can't keep up. We knock them over one by one."
+     },
+     {
+      "t": "We only rise together.",
+      "d": "Post what you make, half-finished included. Nothing is embarrassing."
+     }
+    ],
+    "hints": [
+     {
+      "t": "Talk, don't type.",
+      "d": "Fluid Voice is free on Mac. Set a hotkey and start talking."
+     },
+     {
+      "t": "Headphones in the office.",
+      "d": "A headset mic stops dictation picking up the whole room."
+     },
+     {
+      "t": "Your Claude learns the house.",
+      "d": "Two Palms, your clients, the AI policy and every session. Ask it what Jem said."
+     },
+     {
+      "t": "Not sure it can go in?",
+      "d": "Check the AI policy. Still unsure with client material? Ask the leadership team or Jem first."
+     }
+    ]
+   },
+   "meet_url": "https://meet.google.com/jox-jibf-eam"
+  },
+  {
+   "n": 2,
+   "key": "brief",
+   "name": "BRIEF",
+   "phase": "Use it",
+   "when": {
+    "date": "Tue 10 Nov 2026",
+    "start_iso": "2026-11-10T17:30:00+11:00",
+    "duration_min": 60,
+    "local": {
+     "sydney": "5:30pm",
+     "munich": "7:30am",
+     "phuket": "1:30pm"
+    }
+   },
+   "line": "Bring it the problem, brief it with ICC, and say it out loud.",
+   "goal": "Know your way around Claude, brief it with ICC, and turn one real time-waster into a prompt.",
+   "cover": [
+    "Show one: a skill built here in week one",
+    "A five-minute tour: where things live, and how Claude can use your browser and your computer",
+    "Chat vs Code, in one line",
+    "Connect once, tidy habits, and the right model",
+    "Bring it the problem, not your solution",
+    "From \"what can AI do?\" to \"what do I need done?\"",
+    "ICC: the ask (Instructions), the background (Context), the mandatories (Constraints)",
+    "Talk it, don't type it",
+    "Interview me",
+    "Green Light: the AI policy, as a game",
+    "Your instructions, built live"
+   ],
+   "homework": [
+    {
+     "type": "do",
+     "short": "Finish your setup",
+     "text": "Connect Drive, Gmail, Calendar and Slack, switch to Sonnet 5.5 on Medium, and ask Ask Two Palms Media one question.",
+     "time": "5 min",
+     "why": "Two minutes now saves you uploading files and burning your limit all week.",
+     "steps": [
+      "Claude › Settings › Connectors. Connect Google Drive, Gmail, Google Calendar and Slack with your Two Palms account. It only sees what you can already open.",
+      "Bottom of the chat box: switch the model to Sonnet 5.5, effort Medium. Leave it there. Need more? Ask Jem first.",
+      "Next time you're about to Slack Micky or Alyssa \"where's that file?\" or a policy question, ask Ask Two Palms Media in your sidebar first."
+     ]
+    },
+    {
+     "type": "do",
+     "short": "Set your personal instructions",
+     "text": "Talk Claude through the five points, let it write your instructions.md, then paste it into Settings.",
+     "time": "10 min",
+     "why": "Set it once and every chat knows who you are and how you like answers. We ran out of time to do it live, so here it is step by step. Not a creative? Swap any creative-director example for your own role. It works the same.",
+     "steps": [
+      "New chat. Hold your Fluid Voice key.",
+      "Say the prompt below out loud, filling each bracket with your own answers. Rambling is fine. (Or copy it, paste it, and fill the brackets by voice.)",
+      "Answer two or three of its questions, then say \"That's enough, write it.\"",
+      "Copy what it writes. Settings › Your Claude › Instructions, paste, save.",
+      "Test it: new chat, ask \"What do you know about me and how I like to work?\""
+     ],
+     "prompt": "I'm setting up my personal instructions for Claude. Here's me:\n\nWho I am: [your role, team and office, what you actually spend your week on, and how you think: creative, numbers or people]\n\nHow I want answers: [length, format and spelling. Answer first. One pick or options. Code blocks for anything I'll copy. Written for whoever's reading it]\n\nWhat to push back on: [disagree with me, check the real-world cost, flag anything that risks time, money or a client, and give me a better option]\n\nHonesty: [no made-up numbers, names or dates. Label estimates. Say when you're unsure. Check the AI policy before anything with client data]\n\nTurn that into my personal instructions: a markdown file called instructions.md, under 200 words, talking to you in the second person, with a short heading for each part, in a code block so I can copy it.\n\nAsk me a series of pertinent questions to understand more about my context and constraints before you get started.",
+     "prompt_label": "The prompt: fill the brackets out loud",
+     "cta": {
+      "label": "The five points",
+      "href": "#instructions"
+     }
+    },
+    {
+     "type": "share",
+     "short": "Your Time · Money · Pain, as a problem",
+     "text": "Take one problem from your form, talk it through with Claude for 3 or 4 minutes, and let it come back with the fixes. Post what it suggested.",
+     "time": "10 min",
+     "why": "Bring it the problem, not your solution. Let Claude tell you what it could do. That's where the surprises are.",
+     "steps": [
+      "Pick one problem from your Time · Money · Pain answers.",
+      "New chat, Fluid Voice key, and explain it like you'd explain it to a person: what happens, who's involved, which tools, why it's painful.",
+      "Catch yourself giving it the solution? Stop and say \"Actually, I don't want to give you the fix. Come back with options.\"",
+      "End with the questions line, answer its questions, and let it cook.",
+      "Post what it suggested in #tpm_ai_training. Half-finished is fine."
+     ],
+     "prompt": "Here's a problem from my week: [talk for 3 or 4 minutes. What happens today, who's involved, which tools, how often, and why it's painful].\n\nDon't fix it the way I would. Come back with two or three ways you could take this off my plate, including ones I wouldn't think of, and tell me which one you'd start with.\n\nAsk me a series of pertinent questions to understand more about my context and constraints before you get started.",
+     "prompt_label": "Or use this to start",
+     "cta": {
+      "label": "#tpm_ai_training",
+      "href": "https://twopalmsmedia.slack.com/archives/C0CD6JZPVJ8"
+     }
+    },
+    {
+     "type": "do",
+     "short": "End every chat with the questions line",
+     "text": "End every voice note to Claude with the questions line, even the quick ones.",
+     "time": "Every chat",
+     "why": "It makes Claude ask for the context you forgot to give. Answer by voice, no need to number your answers.",
+     "prompt": "Ask me a series of pertinent questions to understand more about my context and constraints before you get started.",
+     "prompt_label": "The line"
+    }
+   ],
+   "slack": "Post what Claude suggested for your Time · Money · Pain problem. Wins, fails and frustrations all welcome.",
+   "slides": [
+    "Cover",
+    "You are here",
+    "Show one",
+    "My week: the new model test",
+    "My week: one frame up close",
+    "My week: client work and tools",
+    "Where things live (tour)",
+    "Chat vs Code",
+    "Connect once",
+    "Tidy habits",
+    "Model picker",
+    "Problem, not solution",
+    "The shift",
+    "ICC",
+    "Same muscle (analogies)",
+    "Talk it, don't type it",
+    "Interview me",
+    "The policy, in five",
+    "Green Light",
+    "Your profile",
+    "Live: my new Claude",
+    "You told us",
+    "This week",
+    "The last line"
+   ],
+   "ros": [
+    [
+     "0-2",
+     "Open. You are here."
+    ],
+    [
+     "2-6",
+     "Show one: the Next on Netflix carousel skill."
+    ],
+    [
+     "6-9",
+     "Jem's week, built with AI: Tommy Hilfiger 2023 vs GPT Image 2.6, Zambrero Signature Bowl takes, motion templates."
+    ],
+    [
+     "9-18",
+     "Know your way around: the Claude tour (chats, projects, the box, settings, Claude in Chrome, the desktop app), Chat vs Code in one line, connect once, tidy habits, the model picker."
+    ],
+    [
+     "15-19",
+     "Problem, not solution, then the big line: from what can AI do to what do I need done."
+    ],
+    [
+     "19-29",
+     "ICC at length: definitions, agency analogies (creator brief, editor brief, coffee order), talk it don't type it."
+    ],
+    [
+     "29-34",
+     "Interview me."
+    ],
+    [
+     "34-42",
+     "The AI policy in five points (signed off today) and where to find it, then Green Light in room mode."
+    ],
+    [
+     "42-51",
+     "Your instructions: the five points, then live on Jem's brand-new Two Palms Claude."
+    ],
+    [
+     "51-58",
+     "You told us (Time · Money · Pain) and this week's homework."
+    ],
+    [
+     "58-60",
+     "The last line, see you Tue 17 Nov."
+    ]
+   ],
+   "notes": "Instructional session: Sydney is in the boardroom without laptops. No build-together, no Code demo, no lazy-vs-ICC demo (parked items: 03 Working/WS2/2026-11-10 Session 2 parked items.md). Slides: 2026-11-10 Session 2 Brief slides + presenter v12.html.",
+   "number": "02",
+   "label": "AI Foundations Training · Session 2: Brief",
+   "status": "upcoming",
+   "recording_url": "https://drive.google.com/file/d/1AVyzYWwTYPiccrxnY52pnvphj-My2q8F/view",
+   "cheat_sheet": null,
+   "wrap_notes": null,
+   "meet_url": null,
+   "play": {
+    "href": "/two-palms/green-light",
+    "title": "Green Light",
+    "line": "The AI policy as a game. Eight real moments: green, amber or red?",
+    "img": "/two-palms/img/h/green-light.jpg"
+   },
+   "recap": {
+    "goal": "We saw what the team built in week one, toured Claude, set up habits that save your limit, learned to brief with ICC, and played the AI policy as a game.",
+    "agenda": [
+     "Wins from the week: Charlie's cricket index, Matt's Netflix carousel, Nicky's self-briefing Zambrero project, Mia's timesheets",
+     "What Jem built: Tommy Hilfiger remade with a new image model, Zambrero, motion templates",
+     "A tour of Claude: chats, projects, artifacts, settings, Chat vs Code",
+     "Ask Two Palms Media, and why Claude only sees what you can see",
+     "Tidy habits, and Sonnet 5.5 on Medium",
+     "Bring it the problem, not your solution",
+     "From \"what can AI do?\" to \"what do I need done?\"",
+     "ICC: Instructions, Context, Constraints",
+     "Talk it, don't type it",
+     "The AI policy in five, then Green Light",
+     "What your Time · Money · Pain answers told us"
+    ],
+    "big_idea": {
+     "head": "Bring it the problem, not your solution.",
+     "body": [
+      "Most of us come to Claude with the answer already in our head. Write me three captions. Make this shorter. That's us doing the thinking and using Claude as a typist.",
+      "Describe the problem instead: what's going on, who it's for, what good looks like. Let it suggest the way through, then push back.",
+      "We've moved from the era of what can AI do to what do I need done."
+     ]
+    },
+    "framework": {
+     "head": "ICC: brief it like a person.",
+     "intro": "Every good brief, to a colleague or to Claude, has three parts.",
+     "split": [
+      {
+       "n": "I",
+       "who": "Instructions",
+       "d": "The ask. What you want made, and what done looks like."
+      },
+      {
+       "n": "C",
+       "who": "Context",
+       "d": "The background. Who it's for, what's happened, what you've tried, the files that matter."
+      },
+      {
+       "n": "C",
+       "who": "Constraints",
+       "d": "The mandatories. Length, format, tone, deadline, and what it must not do."
+      }
+     ],
+     "twist": "The twist: talk it, don't type it. ICC out loud in Fluid Voice is a full brief in thirty seconds."
+    },
+    "instructions": {
+     "head": "Set it once. It shows up in every chat.",
+     "items": [
+      {
+       "t": "Who you are",
+       "d": "Your role, team and office, what you actually spend your week on, and how you think: creative, numbers or people."
+      },
+      {
+       "t": "How you want answers",
+       "d": "Length, format and spelling. Answer first. One pick or options. Code blocks for anything you'll copy. Write for whoever's reading it."
+      },
+      {
+       "t": "What to push back on",
+       "d": "Tell it to disagree with you, check the real-world cost, flag anything that risks time, money or a client, and give you a better option."
+      },
+      {
+       "t": "Honesty",
+       "d": "No made-up numbers, names or dates. Estimates labelled as estimates. It says when it's unsure. Anything with client data checks the AI policy."
+      }
+     ],
+     "closer": "Ask me a series of pertinent questions to understand more about my context and constraints before you get started.",
+     "note": "Swap the creative director line for your own role and it works the same."
+    },
+    "remember": [
+     {
+      "t": "Sonnet 5.5, Medium.",
+      "d": "It covers everything you'll do. Want more? Ask Jem before you switch up."
+     },
+     {
+      "t": "One job, one chat.",
+      "d": "Claude re-reads the whole chat every time you send. New topic, new chat."
+     },
+     {
+      "t": "Your Claude sees what you see.",
+      "d": "Connectors only reach what you can already open. Connected doesn't mean cleared: the AI policy still applies."
+     },
+     {
+      "t": "Ask Two Palms Media first.",
+      "d": "Where's that file, what did we decide, what does the policy say. Ask it before you Slack a person."
+     }
+    ],
+    "hints": [
+     {
+      "t": "Long chat? Start fresh.",
+      "d": "After 20 to 30 minutes: \"Sum this up so I can start a new chat.\" Paste it into the next one."
+     },
+     {
+      "t": "Attach what it needs.",
+      "d": "Point it at the file in Drive instead of uploading the folder. Switch web search off when you don't need it."
+     },
+     {
+      "t": "Record calls? Ask first.",
+      "d": "Granola on a client call is amber: ask at the start. Some clients have said no."
+     },
+     {
+      "t": "Timesheets, for now.",
+      "d": "Ask Claude to scan your email and Slack for where your day went. A proper fix is coming."
+     }
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "key": "context",
+   "name": "CONTEXT",
+   "phase": "Use it",
+   "when": {
+    "date": "Wed 18 Nov 2026",
+    "start_iso": "2026-11-18T17:30:00+11:00",
+    "duration_min": 60,
+    "local": {
+     "sydney": "5:30pm",
+     "munich": "7:30am",
+     "phuket": "1:30pm"
+    }
+   },
+   "line": "You, your client, your job: set each up once, then stop repeating yourself.",
+   "goal": "Instructions know you, projects know the client, skills know the job. Leave with your own Expert Panel installed.",
+   "cover": [
+    "Spotlight: skills built by one of the team in their first weeks",
+    "Three layers: instructions (you), projects (the client), skills (the job)",
+    "Projects, the pro version: brief itself from Drive, shared vs private, the Project Log",
+    "Skills: turn any chat that worked into something you never explain again",
+    "Can we trust our output? Build your own Expert Panel, with a confidence score that loops until it clears 90",
+    "What's new in Claude this month: five things"
+   ],
+   "homework": [
+    {
+     "type": "do",
+     "short": "Build your Expert Panel and save it",
+     "text": "Paste the prompt, answer its questions, approve your panel, save the skill.",
+     "time": "15 min",
+     "why": "The one we built live. It interviews you, proposes a panel for your job plus a Chair who scores out of 100, and loops until it clears the bar. It's just text, so tweak anything: the people, the bar, even the voice it talks back in.",
+     "steps": [
+      "New chat (a project called Skills works well). Paste the prompt below, or say it with Fluid Voice.",
+      "Answer its questions by voice. Too many questions? Say \"skip this, move on\". You're the boss, not it.",
+      "Read the panel it proposes. Swap or add anyone: a newcomer to AI, a famous name, two creative directors. Then say \"Keep it and build it.\"",
+      "Click Save skill. It's now /expertpanel in every chat, not just this project."
+     ],
+     "prompt": "INSTRUCTIONS\nBuild me a reusable skill called \"Expert Panel\" that I can run on any piece of my work before it goes out.\n\n1. Check my instructions first, and only ask me what they don't already cover. Interview me one question at a time: my role at Two Palms, the work I produce most often (client emails, decks, reports, briefs, captions, plans), who reads it, and what great looks like in my job.\n2. Propose a panel of 4 or 5 experts who would make my work better: someone who knows my craft deeply, the person on the receiving end (the client or reader), a sceptic who hunts for holes and risks, and someone two levels more senior than me. For each, give the role, what they care about and what they'd catch. Let me swap or add people before you go on.\n3. Add a Chair who doesn't review, only tallies.\n4. Build the skill. When I run it on a piece of work:\n- Each expert reviews it on their own and scores it out of 10.\n- The Chair tallies everything into a confidence score out of 100: how sure the panel is that this is ready to go out.\n- If the confidence score is under 95, stop, make the fixes and run the panel again from scratch. Repeat up to 3 rounds. If it still can't reach 90, tell me in one line what's blocking it.\n- If I say \"run it again\", do a fresh pass from scratch.\n\nCONTEXT\nUse what you already know about me and Two Palms from my instructions and Drive. Check the work against the Two Palms AI policy and the client's rules.\n\nCONSTRAINTS (how the panel reports back)\n- Start with a one-line TL;DR: the confidence score, ready or not, and which round.\n- Then a short bullet list: each expert's score with one line why, the top 3 changes ranked with the fix, and one idea to level it up.\n- No long paragraphs. Give me the full breakdown only if I ask for it.\n- Never invent facts, numbers or names.\n\nWhen it's ready, give me the skill to save, and tell me exactly how to run it.\n\nAsk me a series of pertinent questions to understand more about my context and constraints before you get started.",
+     "prompt_label": "The Expert Panel prompt"
+    },
+    {
+     "type": "do",
+     "short": "Run it on something real",
+     "text": "Take something you're working on today or tomorrow and run the panel on it.",
+     "time": "5 min",
+     "why": "Skills never run by themselves. Ask for it, or type / and pick it. Then don't take the first answer: the follow-up lines are under Lines to keep.",
+     "steps": [
+      "Open the chat with your work in it, or paste the work into a new one.",
+      "Say the line below, or type /expertpanel.",
+      "Read the TL;DR and the top 3 changes. Note what it caught that you'd have missed."
+     ],
+     "prompt": "Run my Expert Panel on this.",
+     "prompt_label": "The line"
+    },
+    {
+     "type": "do",
+     "short": "Turn one weekly job into a skill",
+     "text": "Go to a chat where you got a job right, turn it into a skill, then run the skill through your panel.",
+     "time": "10 min",
+     "why": "Anything you'll do again next week, or this afternoon. Do it once well, save it, never explain it again.",
+     "steps": [
+      "Go to the chat where the job came out right.",
+      "Paste the prompt below and answer its questions.",
+      "Before you save: \"Run my Expert Panel on this skill.\" Fix what it finds.",
+      "Save it."
+     ],
+     "prompt": "That worked. Turn what we just did into a skill I can reuse. Give it a short name, say when it should be used, write the steps it follows and what good output looks like, and include anything I had to correct along the way so it gets it right first time. Then give me the skill to save.\n\nAsk me a series of pertinent questions to understand more about my context and constraints before you get started.",
+     "prompt_label": "Paste at the end of a chat that worked"
+    },
+    {
+     "type": "share",
+     "short": "The Snoop challenge",
+     "text": "Add Snoop Dogg to your panel, run it on the most boring task of your week, post the result.",
+     "time": "5 min",
+     "why": "Best Snoop-style output on the driest task wins a prize. Wins and fails in the channel too.",
+     "prompt": "For this run, add Snoop Dogg to my Expert Panel as a guest. Give me their take in their own voice: one line on what they think, one thing they'd change and one idea to level it up. Then run my Expert Panel on this.",
+     "prompt_label": "The line",
+     "cta": {
+      "label": "#tpm_ai_training",
+      "href": "https://twopalmsmedia.slack.com/archives/C0CD6JZPVJ8"
+     }
+    }
+   ],
+   "slack": "Post your panel's best catch, and your Snoop output.",
+   "slides": [
+    "You lot didn't wait",
+    "Three layers",
+    "Can we trust our output?",
+    "Your own Expert Panel",
+    "Under 90, it goes round again",
+    "What's new in Claude"
+   ],
+   "ros": [
+    [
+     "0-10",
+     "Opening, this week's wins, Lucy spotlight, mind-blown reel"
+    ],
+    [
+     "10-24",
+     "Three layers, projects pro version, Project Log, skills"
+    ],
+    [
+     "24-46",
+     "Can we trust our output? Expert Panel built live, run on real work, the confidence loop"
+    ],
+    [
+     "46-52",
+     "What's new in Claude"
+    ],
+    [
+     "52-60",
+     "Homework and last line"
+    ]
+   ],
+   "notes": "Rebuilt 17 Nov: team is ahead (Micky's timesheet robot, Lucy building skills, Ed's creative database). Cut basics; skills + Expert Panel are the core.",
+   "number": "03",
+   "label": "AI Foundations Training · Session 3: Context",
+   "status": "upcoming",
+   "recording_url": "https://drive.google.com/file/d/1ziaYaDzFTcReFtfsBd23OWEkMQMycVNe/view",
+   "cheat_sheet": null,
+   "wrap_notes": null,
+   "meet_url": null,
+   "before": [
+    "Personal instructions set (Session 2 homework)",
+    "Bring your laptop, Sydney included. We build live",
+    "Bring one real piece of work you're about to send: an email, deck, report or brief",
+    "Skills are now switched on for everyone. If Claude says you're blocked, tell us in the channel"
+   ],
+   "recap": {
+    "goal": "We built a system of trust: an Expert Panel skill that checks your work, scores it and loops until it's good, plus projects and skills so you stop repeating yourself.",
+    "agenda": [
+     "Can we trust our output? An AI summary that got a client email wrong",
+     "Anyone can make it now. People make it good.",
+     "Spotlight: a timesheet Claude drafts for you to approve",
+     "Projects only know what you give them. Your chats stay private",
+     "Skills: any job that worked, saved and shareable",
+     "The Expert Panel, built live as a skill",
+     "What's new: live documents, side chats, the context ring, working with the lid closed"
+    ],
+    "big_idea": {
+     "head": "Can we trust our output? Make it check itself.",
+     "body": [
+      "It always sounds sure, and it still gets things wrong. Nobody has time to proofread every output.",
+      "So a panel of experts picked for your job reviews it, a Chair scores it out of 100, and under the bar it fixes the work and goes again.",
+      "Don't accept the first output. Ever."
+     ]
+    },
+    "framework": {
+     "head": "The panel.",
+     "intro": "Four or five experts, plus a Chair. Swap anyone, add anyone.",
+     "split": [
+      {
+       "n": "1",
+       "who": "Craft lead",
+       "d": "Knows your work deeply."
+      },
+      {
+       "n": "2",
+       "who": "The reader",
+       "d": "Whoever receives it: the client, your boss, the team."
+      },
+      {
+       "n": "3",
+       "who": "The sceptic",
+       "d": "Red-teams it. Holes, risks, policy."
+      }
+     ],
+     "twist": "Plus someone two levels above you, and a Chair who doesn't review, only scores. Under 95, it loops."
+    },
+    "lines": {
+     "head": "Say these to Claude.",
+     "intro": "Copy them, or just say them with Fluid Voice.",
+     "items": [
+      {
+       "t": "Run your panel",
+       "p": "Run my Expert Panel on this."
+      },
+      {
+       "t": "Want the detail",
+       "p": "Give me the full breakdown."
+      },
+      {
+       "t": "After your edits",
+       "p": "Run my Expert Panel again, a completely fresh pass from scratch."
+      },
+      {
+       "t": "Any output, any chat",
+       "p": "How can I make this better? More succinct, and easier to understand for the person who's going to receive it."
+      },
+      {
+       "t": "Share a skill",
+       "p": "Give me my [skill name] skill as an MD file so I can share it with [teammate]."
+      },
+      {
+       "t": "Tidy your skills",
+       "p": "Give me a list of all my skills. For each one, suggest one upgrade. Then tell me which ones I should combine, and which ones I should delete."
+      },
+      {
+       "t": "Chat getting full",
+       "p": "Wrap up this chat into an MD file so I can start a new chat in this project."
+      },
+      {
+       "t": "Once a week",
+       "p": "What's new in Claude this week? Based on the work I do, what can you do now that I didn't know about?"
+      }
+     ]
+    },
+    "remember": [
+     {
+      "t": "Skills don't run by themselves.",
+      "d": "Ask for it by name, or type / and pick it. They work in every chat, not just one project."
+     },
+     {
+      "t": "A skill is just text.",
+      "d": "Edit it, rename it, share it as an MD file, make five of them. Nothing breaks."
+     },
+     {
+      "t": "Projects only know what you give them.",
+      "d": "Connect the client's Drive folder. If it isn't in there, Claude doesn't know it exists."
+     },
+     {
+      "t": "Read what it gives you.",
+      "d": "An AI summary told us talent declined when they hadn't. The panel is the check, but you're the last one."
+     }
+    ],
+    "hints": [
+     {
+      "t": "Teach Fluid Voice your words.",
+      "d": "Add Two Palms, Zambrero and names to its dictionary so it stops mangling them."
+     },
+     {
+      "t": "You can pause.",
+      "d": "Fluid Voice waits while you think. No need to race."
+     },
+     {
+      "t": "Talk while you read.",
+      "d": "Hold Fluid Voice and give feedback as you read an output, top to bottom. Then send it all at once."
+     },
+     {
+      "t": "Let it write the prompt.",
+      "d": "Give it the problem and ask it to write the prompt. Then fix the prompt. That's how the timesheet got built."
+     }
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "key": "connect",
+   "name": "CONNECT",
+   "phase": "Use it",
+   "when": {
+    "date": "Wed 25 Nov 2026",
+    "start_iso": "2026-11-25T17:30:00+11:00",
+    "duration_min": 60,
+    "local": {
+     "sydney": "5:30pm",
+     "munich": "7:30am",
+     "phuket": "1:30pm"
+    }
+   },
+   "line": "Plug Claude into the tools you already live in.",
+   "goal": "Information moves between your tools without you moving it.",
+   "cover": [
+    "Spotlight: Claude doing the follow-up the moment a client WIP wraps",
+    "Context comes from everywhere: Drive, meetings, Slack, email",
+    "Connect, done on purpose: check all four, link client Drive folders to projects",
+    "Ask one question across every source",
+    "What's new: Claude Meetings, live in the call",
+    "What's new: Whiteboards, built live from one prompt"
+   ],
+   "homework": [
+    {
+     "type": "do",
+     "short": "Connect everything",
+     "text": "Connect Drive, Gmail, Calendar, Slack and Granola, all signed in as you.",
+     "time": "10 min",
+     "why": "If Claude can't reach it, it can't use it. Connect it once and every chat can.",
+     "steps": [
+      "Claude › Settings › Connectors. Connect Google Drive, Gmail, Google Calendar, Slack and Granola.",
+      "On every Google screen, pick your twopalms account. Wrong account is the most common miss.",
+      "Open a new chat and paste the prompt below to check them.",
+      "In your main client project, add the client's Drive folder so the project can see it."
+     ],
+     "prompt": "Check every connector I have switched on. For each one, tell me which account it's signed in to. Flag anything that isn't my own Two Palms account, and anything I should connect that I haven't.",
+     "prompt_label": "Check your connectors"
+    },
+    {
+     "type": "do",
+     "short": "Ask one question across everything",
+     "text": "Ask one real question that needs Drive, Slack and email to answer.",
+     "time": "5 min",
+     "why": "This is the payoff. Check where each part of the answer came from.",
+     "steps": [
+      "Open a client project.",
+      "Paste the prompt below and swap in a real client and topic.",
+      "Check the sources it names. Missed one? Ask: did you check Slack?"
+     ],
+     "prompt": "What did [client] say about [topic], does the brand book allow it, and has anyone replied on Slack since? Give me the answer, where each part came from, and what I still need to check.",
+     "prompt_label": "Ask across everything"
+    },
+    {
+     "type": "share",
+     "short": "Build one skill and share it",
+     "text": "Turn one job you do every day or week into a skill, and post it in #tpm_ai_training.",
+     "time": "20 min",
+     "why": "Small is fine. The best ones go on the hub for everyone, like the two already on Team-built skills.",
+     "steps": [
+      "Pick a job you repeat: a recap, a check, a report, a brief.",
+      "Do it once with Claude in a chat until it's right.",
+      "Say the prompt below, then click Save skill.",
+      "Post it in #tpm_ai_training: what it does and how it works. Jem will help package it for the hub."
+     ],
+     "prompt": "Turn what we just did into a skill I can reuse. Ask me anything you need first. Then give it to me as an MD file I can share with the team.",
+     "prompt_label": "Make it a skill"
+    }
+   ],
+   "slack": "What did you stop doing by hand this week?",
+   "slides": [
+    "Transfer of information",
+    "Three levels higher"
+   ],
+   "ros": [
+    [
+     "0-11",
+     "Spotlights and wins, team-built skills"
+    ],
+    [
+     "11-20",
+     "Context comes from everywhere: the map"
+    ],
+    [
+     "20-33",
+     "Connect all four, then ask across all of it"
+    ],
+    [
+     "33-50",
+     "Claude Meetings, Whiteboards, live build"
+    ],
+    [
+     "50-60",
+     "When it breaks, homework, last line"
+    ]
+   ],
+   "notes": "",
+   "number": "04",
+   "label": "AI Foundations Training · Session 4: Connect",
+   "status": "upcoming",
+   "recording_url": "https://drive.google.com/file/d/1F8XLMljIWdfGt9OjUeD--Th28TxalPz3/view",
+   "cheat_sheet": null,
+   "wrap_notes": null,
+   "meet_url": null,
+   "before": [
+    "Watch the Session 3 recording if you missed it",
+    "Laptop handy: we'll check your connectors together",
+    "Built your Expert Panel? Bring your best catch"
+   ],
+   "recap": {
+    "goal": "Give Claude everything it needs, from everywhere your work lives.",
+    "agenda": [
+     "Spotlight: a WIP wrap-up that drafts the email, the Slack recap and the tracker update",
+     "Context comes from everywhere: connect every tool your work lives in",
+     "One question across Drive, Slack and email",
+     "Whiteboards: brainstorms, maps and mood boards inside Claude",
+     "Claude Meetings: not yet, Granola stays",
+     "Working smarter: let it do it, run chats side by side",
+     "AI and our clients"
+    ],
+    "big_idea": {
+     "head": "Context comes from everywhere.",
+     "body": [
+      "On any job, the brief and brand book are in Drive, the budget's in a sheet, the changes are in Slack, the approvals are in email and the detail was said on a call.",
+      "If Claude can't reach it, it doesn't know it exists. Connect it once and every chat can use all of it."
+     ]
+    },
+    "lines": {
+     "head": "Say these to Claude.",
+     "intro": "Copy them, or just say them with Fluid Voice.",
+     "items": [
+      {
+       "t": "After connecting",
+       "p": "Check every connector I have switched on. For each one, tell me which account it's signed in to. Flag anything that isn't my own Two Palms account."
+      },
+      {
+       "t": "Ask across everything",
+       "p": "What did [client] say about [topic], does the brand book allow it, and has anyone replied on Slack since? Give me the answer, where each part came from, and what I still need to check."
+      },
+      {
+       "t": "When it gives you steps",
+       "p": "You go ahead and do it. Come back to me if and when you need something, and bring me your questions at the very end."
+      },
+      {
+       "t": "When it's over your head",
+       "p": "I'm non-technical, a creative and a visual learner. Explain that again simply."
+      },
+      {
+       "t": "Before you do it by hand",
+       "p": "Is this something you can do or automate for me?"
+      },
+      {
+       "t": "Make it visual",
+       "p": "Put this on a whiteboard in [client]'s brand style, using the brand book in Drive."
+      },
+      {
+       "t": "After you change a process",
+       "p": "Update my [skill name] skill with what we just changed, and give me the new MD file."
+      }
+     ]
+    },
+    "links": [
+     {
+      "t": "The whiteboard from the session",
+      "d": "Every use case on one board: the map, a brainstorm, a process, a table and poll, a mood board and video. Scroll it, then make your own.",
+      "href": "https://claude.ai/artifact/17TfziLHuRivXdxBsWwn9Z"
+     },
+     {
+      "t": "Team-built skills",
+      "d": "Download the Expert Panel for production and the client WIP wrap-up. Install in a minute.",
+      "href": "/two-palms/tools"
+     }
+    ],
+    "remember": [
+     {
+      "t": "Granola, not Claude Meetings.",
+      "d": "Claude Meetings is in your sidebar. Don't use it yet. It's untested here and Granola stays."
+     },
+     {
+      "t": "Check whose account it is.",
+      "d": "A connector signed in as a colleague puts your work under their name. Ask Claude to check (the first line above)."
+     },
+     {
+      "t": "Don't accept the first answer.",
+      "d": "Ask again, ask it differently, ask for another format."
+     },
+     {
+      "t": "AI is a tool, so tell the client.",
+      "d": "Get the client's sign-off on AI-assisted work. Some clients are a no-go for AI-generated content: check before you use it."
+     }
+    ],
+    "hints": [
+     {
+      "t": "Run chats side by side.",
+      "d": "Start a task, hit go, switch chats. Orange dot means it needs you, grey flashing means working, blue means done."
+     },
+     {
+      "t": "Mark it unread.",
+      "d": "Come back to a chat (or a Slack message) later by marking it unread."
+     },
+     {
+      "t": "Stuck?",
+      "d": "Ask Claude what went wrong first. Then #tpm_ai_training. Business questions to Micky or Ed, technical ones to Jem."
+     }
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "key": "make",
+   "name": "MAKE",
+   "phase": "Build it",
+   "when": {
+    "date": "Wed 2 Dec 2026",
+    "start_iso": "2026-12-02T17:30:00+11:00",
+    "duration_min": 60,
+    "local": {
+     "sydney": "5:30pm",
+     "munich": "7:30am",
+     "phuket": "1:30pm"
+    }
+   },
+   "line": "Build a tool for your own week. Use it. Bin it.",
+   "goal": "Everyone makes a small tool for a real moment in their week.",
+   "cover": [
+    "Spotlight: a slot machine that runs the weekly WIP",
+    "Which one do I make? Diagram, whiteboard, deck, sheet, app or image",
+    "Live: Claude suggests three tools for your job, you pick one, it builds while we talk",
+    "New: install your tool as a Mac app, and Claude Sheets",
+    "New: Twopalms Images, image generation inside Claude, and the rules",
+    "What did it build? Look, talk, fix one thing live"
+   ],
+   "homework": [
+    {
+     "type": "do",
+     "short": "Make your tool functional",
+     "text": "Take tonight's build and make it do something, not just show something.",
+     "time": "20 min",
+     "why": "Basic prompt, basic tool. The jump is from a nice dashboard to something that does part of the job for you.",
+     "steps": [
+      "Open tonight's chat and paste the prompt below.",
+      "Pick the action you'd actually use: a Slack message, a sheet update, a flag on what's late.",
+      "Use it on real work once this week.",
+      "Love it? Share, then Install as app, so it lives on your Mac."
+     ],
+     "prompt": "This looks good. Now make it functional in the way I actually work: don't just show me things, do something for me. Suggest three actions it could take (send a Slack message, update a sheet, flag what's late), then build the best one.",
+     "prompt_label": "Make it functional"
+    },
+    {
+     "type": "share",
+     "short": "Post your ideas and your build",
+     "text": "Post Claude's three ideas for you and a screenshot of what it built in #tpm_ai_training, even if it's unfinished.",
+     "time": "5 min",
+     "why": "Someone in the same role in the other office may want the same tool. And it shapes what we do in Session 6.",
+     "steps": [
+      "Copy Claude's three suggestions from tonight's chat.",
+      "Screenshot your build, or record 30 seconds of it working.",
+      "Post both in the Session 5 thread in #tpm_ai_training."
+     ]
+    },
+    {
+     "type": "do",
+     "short": "Turn on Twopalms Images and try it once",
+     "text": "Switch on the image connector and make one sketch for real work, the two-step way.",
+     "time": "10 min",
+     "why": "So it's ready when a pitch needs a storyboard sketch, and you know the rules before you need them.",
+     "steps": [
+      "In a chat, open the connector menu at the bottom left and switch Twopalms Images on (blue).",
+      "Ask for the image prompt first, then say go.",
+      "Check the client's AI level before anything client-related.",
+      "Teething issues? Post them in the channel."
+     ],
+     "prompt": "Write me an image prompt for [sketch]. Ask me what you need. Don't make the image yet.",
+     "prompt_label": "Image, step 1"
+    }
+   ],
+   "slack": "Post your three ideas and what it built.",
+   "slides": [
+    "One question, at a glance",
+    "Make it, use it, bin it",
+    "Make it lean",
+    "Provenance"
+   ],
+   "ros": [
+    [
+     "0-12",
+     "Hands up, where we are, wins, spotlight"
+    ],
+    [
+     "12-27",
+     "Let's build: make it lean, ask Claude what to make, build first, questions after"
+    ],
+    [
+     "27-39",
+     "While it cooks: install as app, Claude Sheets, Twopalms Images and the rules"
+    ],
+    [
+     "39-52",
+     "Back to your build: look, talk, fix one thing"
+    ],
+    [
+     "52-57",
+     "This week, last line"
+    ]
+   ],
+   "notes": "Timesheet skill is not installed in this session: Lucy's version is being tested by 1 to 2 people first.",
+   "number": "05",
+   "label": "AI Foundations Training · Session 5: Make",
+   "status": "upcoming",
+   "recording_url": null,
+   "cheat_sheet": null,
+   "wrap_notes": null,
+   "meet_url": null,
+   "before": [
+    "Laptop open, Claude open, everything else closed",
+    "Have this page open: you'll copy tonight's prompts from here",
+    "Missed Session 4? The wrap-up and recording are on the hub"
+   ],
+   "live": {
+    "head": "Session 5 prompts",
+    "intro": "The prompts from the session: ask Claude what to make, then build first, questions after.",
+    "items": [
+     {
+      "t": "1 · Start here",
+      "p": "INSTRUCTIONS: Don't build anything yet. Suggest 3 small tools you could build me right now that would save me time this week. Number them 1 to 3. CONTEXT: I'm [your role] at Two Palms, mainly on [clients]. Look at my Claude projects, my recent chats, and my Calendar for the last two weeks and next week, plus what you already know about me. Nothing else. CONSTRAINTS: One short paragraph each: what it does, the one question it answers at a glance, why you picked it for me, and what it would pull from. Plain English."
+     },
+     {
+      "t": "Optional · Surprise me",
+      "p": "Make one of them something really surprising that I'd never think of.",
+      "opt": true
+     },
+     {
+      "t": "Optional · My repeat job",
+      "p": "Make one of them for a process you can see I repeat every week.",
+      "opt": true
+     },
+     {
+      "t": "Optional · My hidden time sink",
+      "p": "Make one of them for the thing that takes me the most time without me realising.",
+      "opt": true
+     },
+     {
+      "t": "2 · Pick one, add a style, build it",
+      "p": "Build number [X] as an artifact, in the style of [a style, e.g. an F1 pit wall]. Don't ask me anything first: build it from everything you know about me and my work, finish it, then come back with the pointed questions you still need answered. Put the answer to its one question at the top, big, with \"Data as of\" and the date."
+     }
+    ]
+   },
+   "recap": {
+    "goal": "Make a small tool for a real moment in your week, live, and see what Claude builds when you let it lead.",
+    "agenda": [
+     "Hands up: where everyone's at",
+     "Spotlight: a slot machine that runs the weekly WIP",
+     "Ask Claude what to make, then build first, questions after",
+     "New: install a tool as a Mac app, and Claude Sheets",
+     "Twopalms Images: image generation inside Claude, and the rules",
+     "Back to your build: what it made, and what's next"
+    ],
+    "big_idea": {
+     "head": "Basic prompt, basic tool.",
+     "body": [
+      "Tonight's builds looked great: mood trackers, to-do grids, campaign trackers. But most moved information from one place to another.",
+      "The next step is making them do something in the way you work: send the message, update the sheet, flag what's late. Don't accept the first version. Ask Claude how to make it functional."
+     ]
+    },
+    "lines": {
+     "head": "Say these to Claude.",
+     "intro": "Copy them, or just say them with Fluid Voice.",
+     "items": [
+      {
+       "t": "Make it functional",
+       "p": "This looks good. Now make it functional in the way I actually work: don't just show me things, do something for me. Suggest three actions it could take (send a Slack message, update a sheet, flag what's late), then build the best one."
+      },
+      {
+       "t": "Point it at one place",
+       "p": "Only look at [the client project / this Slack channel / this Drive folder]. Nothing else."
+      },
+      {
+       "t": "Wrap up a long chat",
+       "p": "Wrap this chat up into a short summary I can paste into a fresh chat, with everything you'd need to carry on."
+      },
+      {
+       "t": "Slim it down",
+       "p": "Rebuild this so it uses as little of my usage as possible but gets exactly the same result. Tell me what you changed."
+      },
+      {
+       "t": "Image, step 1",
+       "p": "Write me an image prompt for [sketch]. Ask me what you need. Don't make the image yet."
+      },
+      {
+       "t": "Image, step 2",
+       "p": "Go: make it with Twopalms Images."
+      },
+      {
+       "t": "Keep a style",
+       "p": "Turn the style and prompt we just used into a skill so I can make more like it."
+      }
+     ]
+    },
+    "links": [
+     {
+      "t": "TPM Tools & Skills",
+      "d": "Four team-built skills to download and install, with previews of what they make.",
+      "href": "/two-palms/tools"
+     },
+     {
+      "t": "Prompt library",
+      "d": "Every prompt from tonight, plus all the earlier sessions.",
+      "href": "/two-palms/prompts"
+     }
+    ],
+    "remember": [
+     {
+      "t": "Every image costs money.",
+      "d": "A few cents each, billed to Two Palms. Two steps every time: get the image prompt first, then go."
+     },
+     {
+      "t": "Image rules.",
+      "d": "Check the client's AI level first. Reuse before you generate. Pitches get sketches and storyboards, not photoreal. Never put real people's faces in. If it looks like finished creative, bring in a creative lead."
+     },
+     {
+      "t": "Netflix.",
+      "d": "Mock-ups are fine, as long as nothing under embargo or NDA goes in."
+     },
+     {
+      "t": "Install as app is new.",
+      "d": "Test it on your own tool before anything goes near a client."
+     }
+    ],
+    "hints": [
+     {
+      "t": "Screenshot and paste.",
+      "d": "Faster than copy-paste for Slack threads, docs and transcripts. Claude reads images."
+     },
+     {
+      "t": "Wrap up long chats.",
+      "d": "When a chat gets long, ask for a summary and start fresh. It saves usage."
+     },
+     {
+      "t": "Point it at one place.",
+      "d": "The right Slack thread or Drive folder, not everything."
+     },
+     {
+      "t": "Rebuild for efficiency.",
+      "d": "Ask Claude to strip a tool or skill back so it uses less for the same result."
+     }
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "key": "multiply",
+   "name": "MULTIPLY",
+   "phase": "Build it",
+   "when": {
+    "date": "Wed 9 Dec 2026",
+    "start_iso": "2026-12-09T17:30:00+11:00",
+    "duration_min": 60,
+    "local": {
+     "sydney": "5:30pm",
+     "munich": "7:30am",
+     "phuket": "1:30pm"
+    }
+   },
+   "line": "Nine moves that make everything you already do count for more.",
+   "goal": "Everyone leaves with a scheduled task running and three new habits that multiply their week.",
+   "cover": [
+    "Voice from anywhere: talk to Claude from any app on your Mac",
+    "Scheduled tasks: everyone sets one up live",
+    "The multiplier: one good one, then all of them",
+    "Rewind, don't argue: edit the message instead of correcting it",
+    "Ask your own history, and when to go incognito",
+    "Take the client's temperature: the pre-mortem",
+    "Write once, ship four ways",
+    "The Rule of Three, and where to level up"
+   ],
+   "homework": [
+    {
+     "type": "do",
+     "text": "Keep your scheduled task running. Not reading it? Pause it."
+    },
+    {
+     "type": "do",
+     "text": "Run one pre-mortem before a real meeting."
+    },
+    {
+     "type": "share",
+     "text": "Post your 'three times' job in #tpm_ai_training."
+    }
+   ],
+   "slack": "What have you asked Claude to do three times? Post your top one.",
+   "slides": [
+    "How big",
+    "Rewind, don't argue",
+    "The Rule of Three"
+   ],
+   "ros": [
+    [
+     "0-5",
+     "Hands up, you are here, two builds from Slack"
+    ],
+    [
+     "5-11",
+     "Nine moves. Move 1: voice from anywhere, everyone turns it on"
+    ],
+    [
+     "11-25",
+     "Move 2: scheduled tasks, everyone sets one up live"
+    ],
+    [
+     "25-29",
+     "Move 3: the multiplier"
+    ],
+    [
+     "29-34",
+     "Move 4: rewind, don't argue"
+    ],
+    [
+     "34-36",
+     "Move 5: ask your own history"
+    ],
+    [
+     "36-44",
+     "Move 6: take the client's temperature, live pre-mortem"
+    ],
+    [
+     "44-50",
+     "Move 7: write once, ship four ways. Move 8: the Rule of Three"
+    ],
+    [
+     "50-53",
+     "Move 9: steal like a pro"
+    ],
+    [
+     "53-58",
+     "Homework"
+    ]
+   ],
+   "notes": "",
+   "number": "06",
+   "label": "AI Foundations Training · Session 6: Multiply",
+   "status": "upcoming",
+   "recording_url": null,
+   "cheat_sheet": null,
+   "wrap_notes": null,
+   "meet_url": null,
+   "before": [
+    "Claude desktop app open and updated (Mac). Everything else closed",
+    "Have this page open: you'll copy tonight's prompts from here",
+    "Think of one client or pitch you've got a meeting about soon"
+   ],
+   "live": {
+    "head": "Session 6 prompts",
+    "intro": "Tonight's prompts, in order. Copy, fill in the brackets, send.",
+    "items": [
+     {
+      "t": "1 · Scheduled task",
+      "p": "Sidebar: Scheduled, New task, Create with Claude. Then paste: Set up a scheduled task for me. Every [Monday] at [8am], check my Gmail, Calendar and Slack for [client 1, client 2, client 3], plus any news about them on the web. Give me one short summary: what changed since last week, what's due this week, and the one thing I should raise in WIP. Only look at those clients. Never send or reply to anything."
+     },
+     {
+      "t": "2 · The multiplier",
+      "p": "That's perfect. Now do exactly the same for every client on this list, same format, one each: [paste your list]"
+     },
+     {
+      "t": "3 · Ask your own history",
+      "p": "Search my past chats. What did I decide about [client or topic], and when? Give me the decision, the date and a link to the chat."
+     },
+     {
+      "t": "4 · Pre-mortem",
+      "p": "Run a pre-mortem on [client, pitch or project]. It's three months from now and it's gone wrong. First, search the web for what's happened at [company] in the last 90 days: leadership hires and exits, restructures, agency changes, results, launches, press. Then check my Slack, Gmail and Drive for [client] only. Give me the five most likely reasons it went wrong, most likely first. Put a link and a date on every fact, and keep what you found separate from what you're guessing. End with: who signs this off right now, and three questions I should ask in my next meeting."
+     },
+     {
+      "t": "Then add",
+      "p": "Now search like their customers would. What does the internet believe about them right now?",
+      "opt": true
+     },
+     {
+      "t": "Chain it",
+      "p": "Turn this doc into a 6-slide deck for [client]. Same facts, add nothing new.",
+      "opt": true
+     },
+     {
+      "t": "5 · Three times",
+      "p": "Search my past chats from the last month. What have I asked you to do three or more times? List the top five. For each, tell me: skill, scheduled task, or neither, and why."
+     }
+    ]
+   }
+  },
+  {
+   "n": 7,
+   "key": "show",
+   "name": "SHOW",
+   "phase": "Build it",
+   "when": {
+    "date": "Wed 16 Dec 2026",
+    "start_iso": "2026-12-16T17:30:00+11:00",
+    "duration_min": 60,
+    "local": {
+     "sydney": "5:30pm",
+     "munich": "7:30am",
+     "phuket": "1:30pm"
+    }
+   },
+   "line": "See what the team built. Steal the best of it.",
+   "goal": "The team sees what the team has built, and the best of it gets promoted.",
+   "cover": [
+    "Show and tell: three people, five minutes each",
+    "Make it better with the Expert Panel and Scorer prompts",
+    "Which tools join the approved list"
+   ],
+   "homework": [
+    {
+     "type": "do",
+     "text": "Note one thing you check every single day. RUN automates it."
+    }
+   ],
+   "slack": "Whose tool are you stealing?",
+   "slides": [
+    "The spotlight",
+    "Expert Panel and Scorer"
+   ],
+   "ros": [
+    [
+     "0-5",
+     "Recap"
+    ],
+    [
+     "5-25",
+     "Show and tell, 3 x 5 min, picked from Slack"
+    ],
+    [
+     "25-45",
+     "Expert Panel and Scorer, fix the weakest part"
+    ],
+    [
+     "45-55",
+     "Promotions to the approved list"
+    ],
+    [
+     "55-60",
+     "Homework, set up for RUN"
+    ]
+   ],
+   "notes": "",
+   "number": "07",
+   "label": "AI Foundations Training · Session 7: Show",
+   "status": "upcoming",
+   "recording_url": null,
+   "cheat_sheet": null,
+   "wrap_notes": null,
+   "meet_url": null
+  },
+  {
+   "n": 8,
+   "key": "run",
+   "name": "RUN",
+   "phase": "Run it",
+   "when": {
+    "date": "Wed 23 Dec 2026",
+    "start_iso": "2026-12-23T17:30:00+11:00",
+    "duration_min": 60,
+    "local": {
+     "sydney": "5:30pm",
+     "munich": "7:30am",
+     "phuket": "1:30pm"
+    }
+   },
+   "line": "What's changed since week one, and what runs next.",
+   "goal": "We measure what's changed, and everyone leaves with their 2027 list.",
+   "cover": [
+    "Time · Money · Pain, again: what's changed since week one",
+    "What your scheduled tasks caught",
+    "Your Rule of Three list for 2027",
+    "What continues in 2027"
+   ],
+   "homework": [
+    {
+     "type": "do",
+     "text": "Keep your scheduled tasks running over the break."
+    },
+    {
+     "type": "share",
+     "text": "Post one thing they caught."
+    }
+   ],
+   "slack": "What did your briefing catch that you would have missed?",
+   "slides": [
+    "Before and after",
+    "Rule of Three, 2027",
+    "What continues"
+   ],
+   "ros": [
+    [
+     "0-5",
+     "Recap"
+    ],
+    [
+     "5-20",
+     "Re-ask Time · Money · Pain vs week one"
+    ],
+    [
+     "20-35",
+     "What your scheduled tasks caught; tune or kill them"
+    ],
+    [
+     "35-50",
+     "Everyone's Rule of Three list for 2027"
+    ],
+    [
+     "50-60",
+     "2027: what continues"
+    ]
+   ],
+   "notes": "Week of the 23 Dec break; attendance may be thin.",
+   "number": "08",
+   "label": "AI Foundations Training · Session 8: Run",
+   "status": "upcoming",
+   "recording_url": null,
+   "cheat_sheet": null,
+   "wrap_notes": null,
+   "meet_url": null
+  }
+ ],
+ "forms": {
+  "time_money_pain": {
+   "label": "Time · Money · Pain",
+   "opens": "after Session 1, Mon 2 Nov",
+   "due": "Fri 6 Nov 2026",
+   "reask": "Session 8, Wed 23 Dec",
+   "storage": "admin only (Backstage), never shown on the team side with names",
+   "intro": "Three processes from your job. The one that takes the most time, the one that costs the most, and the one that annoys you most. It takes about 5 minutes and it shapes every session from here.",
+   "questions": [
+    {
+     "id": "role",
+     "q": "Which best describes your role?",
+     "type": "choice",
+     "options": [
+      "Account / client services",
+      "Strategy",
+      "Creative",
+      "Content, social and community",
+      "Production, video and editing",
+      "Project management / operations",
+      "Finance / admin",
+      "Leadership",
+      "Other"
+     ]
+    },
+    {
+     "id": "office",
+     "q": "Where are you based?",
+     "type": "choice",
+     "options": [
+      "Sydney",
+      "Munich",
+      "Elsewhere"
+     ]
+    },
+    {
+     "id": "time",
+     "q": "TIME: the process that takes up the most of your time. What is it?",
+     "type": "text"
+    },
+    {
+     "id": "time_hours",
+     "q": "Roughly how many hours a week?",
+     "type": "choice",
+     "options": [
+      "Under 1",
+      "1 to 3",
+      "3 to 5",
+      "5 to 10",
+      "10+"
+     ]
+    },
+    {
+     "id": "money",
+     "q": "MONEY: the process that costs Two Palms the most (time billed, errors, rework, missed revenue). What is it?",
+     "type": "text"
+    },
+    {
+     "id": "money_hours",
+     "q": "Roughly how many hours a week?",
+     "type": "choice",
+     "options": [
+      "Under 1",
+      "1 to 3",
+      "3 to 5",
+      "5 to 10",
+      "10+"
+     ]
+    },
+    {
+     "id": "pain",
+     "q": "PAIN: the process that annoys you most. What is it?",
+     "type": "text"
+    },
+    {
+     "id": "pain_hours",
+     "q": "Roughly how many hours a week?",
+     "type": "choice",
+     "options": [
+      "Under 1",
+      "1 to 3",
+      "3 to 5",
+      "5 to 10",
+      "10+"
+     ]
+    },
+    {
+     "id": "tools",
+     "q": "Which tools do these live in? (Slack, Gmail, Drive, Sheets, Productive, Monday, Notion, other)",
+     "type": "text",
+     "optional": true
+    },
+    {
+     "id": "dream",
+     "q": "If Claude could take one of these off your plate tomorrow, which one?",
+     "type": "choice",
+     "options": [
+      "Time",
+      "Money",
+      "Pain"
+     ]
+    }
+   ]
+  }
+ },
+ "pages_to_add": {
+  "approved_tools": {
+   "label": "TPM Tools & Skills",
+   "empty_state": "Nothing here yet. The best skills and tools the team builds land here, one version of each.",
+   "fields": [
+    "name",
+    "what it does",
+    "who it's for (role, not person)",
+    "how to use it",
+    "added on"
+   ]
+  }
+ },
+ "open_items": [
+  "Opening quote for Session 1 (Jem to choose)",
+  "Office hours exact dates and times",
+  "Image connector live by Tue 1 Dec (deck in MAKE)",
+  "Freelancers in or out",
+  "Client projects set up by account leads by Fri 13 Nov",
+  "Drive folders locked before Drive connects",
+  "#tpm_ai_training Slack link"
+ ]
 }
