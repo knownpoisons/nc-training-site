@@ -6,7 +6,7 @@
 import { REPORTING_INTAKE, REPORTING_PLAN, REPORTING_TRANSCRIPT, SCOPING_OPTIONS, SCOPING_TRANSCRIPT, TIMESHEETS_BRIEF } from "./big5-docs";
 
 /** When the quickfire summary was last checked. */
-export const B5_UPDATED = "Tue 1 Dec";
+export const B5_UPDATED = "Wed 2 Dec";
 
 export const B5_STAGES = ["Intake", "Plan", "Build", "Test", "Live"] as const;
 /** -1 = not started; 0..4 = the stage it is working through now. */
@@ -201,10 +201,10 @@ export const BIG5: B5Job[] = [
     tools: "Productive",
     done_looks_like: "Near-automatic entry with no chasing. People confirm a draft in about two minutes a day.",
     tldr: "Timesheets are late, thin and nobody visibly uses them, so nobody fills them in well. This job has Claude draft each person's day from their calendar, Granola, Slack and Productive, then ask them to confirm in two minutes. Nothing submits on its own. A weekly capacity brief and a monthly close-out give the data a reader, which is the real fix.",
-    quick: "Interim plan agreed with Micky on Wed 25 Nov, adjusted Tue 1 Dec: Lucy's timesheet skill gets tested with one or two people for at least a week before it goes to everyone. People self-solve through December. In January, Jem and Micky go back to Ed ready to move off Productive.",
-    stage: 1,
-    now: "Micky is back and the catch-up happened (Wed 25 Nov). Ed wants to drop Productive, but there is no rush. Lucy has already automated her own timesheets, so rather than build from scratch, Jem is turning Lucy's version into a shared timesheet skill (asked for Mon 30 Nov). It is no longer installed with everyone at training: once Lucy has packaged it, one or two people test it for at least a week, and it goes company-wide only if it holds up. Timesheets stay in Productive until the January decision. Through December the team self-solves, with Micky's Monday report and Slack nudges doing the chasing. In January, Jem and Micky go back to Ed ready to move off Productive and work out what else lives in it. Micky has since booked a Productive review for Tue 8 Dec, ahead of the renewal at the end of February.",
-    next: { what: "Get Lucy's packaged timesheet skill, then test it with one or two people for at least a week before rolling it out", who: "Lucy, then Jem and the testers", when: "once Lucy sends it" },
+    quick: "Micky has combined Lucy's and Nicky's versions into one timesheet skill, already in Claude. Stef, Fergus, Lucy and Nicky test it this week and next. Live from Mon 14 Dec: no more manual timesheets.",
+    stage: 3,
+    now: "Testing. Micky combined the best of Lucy's and Nicky's own timesheet setups into one skill, now in Claude and shared with Jem, Stef and Fergus. Stef and Fergus test it, and Lucy and Nicky trial the updated version this week. On Mon 7 Dec Micky asks each of them four questions, tightens the skill and trials it again. Milestones agreed by Ed and Micky on Wed 2 Dec: test this week and next, then live from Mon 14 Dec, automated or semi-automated, with no more manual timesheets. The team gets walked through it in a training session. Timesheets stay in Productive; the Productive review is Tue 8 Dec.",
+    next: { what: "Collect the testers' feedback with the four questions, tighten the skill and trial it again", who: "Micky (testers: Stef, Fergus, Lucy, Nicky)", when: "Mon 7 Dec" },
     todos: [
       { id: "timesheets-3", stage: 0, task: "Intake call with Micky", who: "Micky, Jem", when: "Thu 29 Oct", done: true },
       { id: "timesheets-4", stage: 0, task: "Write the plan as a brief for Micky", who: "Jem", when: "Thu 29 Oct", done: true },
@@ -217,17 +217,40 @@ export const BIG5: B5Job[] = [
       { id: "timesheets-13", stage: 1, task: "Talk to Lucy about her timesheet setup and whether it changes the workshop and rollout", who: "Jem", when: "to confirm" },
       { id: "timesheets-14", stage: 1, task: "Bring Nicky in on timesheets (she used to sell an AI time-tracking product)", who: "to confirm", when: "to confirm" },
       { id: "timesheets-15", stage: 1, task: "Agree how to benchmark the AI change: admin time taken out, time moved to high-value work", who: "Fergus, Jem", when: "to confirm" },
-      { id: "timesheets-16", stage: 1, task: "Get Lucy's timesheet skill and check it works before sharing it", who: "Lucy sends, Jem checks", when: "before training" },
-      { id: "timesheets-17", stage: 1, task: "Roll the timesheet skill out to everyone, once the testers' week holds up", who: "Jem, the team", when: "to confirm" },
+      { id: "timesheets-16", stage: 1, task: "Combine the team's own timesheet setups into one skill (Micky combined Lucy's and Nicky's)", who: "Micky", when: "done by Wed 2 Dec", done: true },
+      { id: "timesheets-17", stage: 4, task: "Go live: automated or semi-automated timesheets, no more manual entry. Walk the team through it at a training session", who: "Micky, Jem", when: "Mon 14 Dec" },
       { id: "timesheets-18", stage: 1, task: "Add a line to the Monday timesheet nudges pointing people to the skill, and offer to help each person set it up", who: "Micky", when: "to confirm" },
-      { id: "timesheets-21", stage: 1, task: "Test the timesheet skill with one or two people for at least a week and collect their feedback", who: "1 or 2 of the leadership group (to confirm), Jem", when: "to confirm" },
+      { id: "timesheets-21", stage: 3, task: "Test the timesheet skill this week and next. Check: did it get your hours and targets right? Did time land in the right client budgets? Did it miss anything, or count a meeting you didn't attend? Was the budget watch useful and accurate?", who: "Stef, Fergus, Lucy, Nicky", when: "this week and next (to Fri 11 Dec)" },
+      { id: "timesheets-22", stage: 3, task: "Ask each tester the four questions, tighten the skill and trial it again; fix any bugs", who: "Micky", when: "Mon 7 Dec" },
+      { id: "timesheets-23", stage: 3, task: "Send the team a timesheet summary on a schedule during the test", who: "Micky", when: "this week and next" },
       { id: "timesheets-19", stage: 1, task: "Go back to Ed ready to move off Productive: list what else lives in it and what replaces it", who: "Jem, Micky", when: "January" },
       { id: "timesheets-20", stage: 1, task: "Resourcing & Capacity call: what Productive is used for, what works, what doesn't, and whether to switch tools or build some of it with Claude", who: "Micky, Ed, Fergus, Stef, Allyssa, Jem", when: "Tue 8 Dec" },
       { id: "timesheets-2", stage: 2, task: "Proof of concept: automate Jem's own Productive timesheet", who: "Jem", when: "to confirm" },
       { id: "timesheets-8", stage: 3, task: "4-week pilot with about 6 volunteers across both offices", who: "Micky, Sam", when: "to confirm" },
       { id: "timesheets-9", stage: 4, task: "Go or no-go at a capacity meeting before the January rollout", who: "Ed, Micky", when: "before January" },
     ],
-    notes: [LEADERSHIP_PREREAD, WEEKLY_UPDATE, DEADLINES_REPLY, PROGRESS_CHECK, {
+    notes: [{
+      date: "Wed 2 Dec", title: "Slack update", who: "Micky, Ed",
+      heard: [
+        "Micky suggested Stef and Fergus as testers for the timesheet skill.",
+        "Ed said that if timesheets hadn't moved in two weeks, nobody was holding the actions to account, and the progress updates weren't capturing what was happening. He also said Fergus has built a skill too, and he expected a recommendation on the best way forward, not just Lucy's skill rolled out.",
+        "Micky explained: at her catch-up with Jem last week they decided not to build from scratch, because some of the team had their own versions. She asked Lucy and Nicky for theirs and had Claude combine the best of both into one skill. It is in Claude now, shared with Jem, Stef and Fergus.",
+        "Ed asked for human eyes over AI before any messages get sent.",
+      ],
+      decided: [
+        "Testers: Stef and Fergus, plus Lucy and Nicky trialling the updated version this week.",
+        "On Mon 7 Dec Micky asks each tester four questions, tightens the skill and trials it again.",
+        "What testers check: did it get your hours and targets right? Did time land in the right client budgets? Did it miss anything, or count a meeting you didn't attend? Was the budget watch useful and accurate?",
+        "Milestones (Ed proposed, Micky confirmed): test this week and next, semi-automated, with a summary sent to the team on a schedule and any bugs fixed. Live from Mon 14 Dec, automated or semi-automated. No more manual timesheets.",
+        "After testing, the team gets walked through it in a training session.",
+      ],
+      open: ["Whether Fergus's own timesheet skill gets compared or folded in, as Ed expected."],
+      actions: [
+        { task: "Test the skill and answer the four questions", who: "Stef, Fergus, Lucy, Nicky", when: "this week and next" },
+        { task: "Collect feedback, tighten and trial again", who: "Micky", when: "Mon 7 Dec" },
+        { task: "Go live, no more manual timesheets", who: "Micky, Jem", when: "Mon 14 Dec" },
+      ],
+    }, LEADERSHIP_PREREAD, WEEKLY_UPDATE, DEADLINES_REPLY, PROGRESS_CHECK, {
       date: "Mon 30 Nov", title: "Update", who: "Jem",
       heard: ["Correction: the timesheet setup being shared is Lucy's. Jem asked Lucy for it as a skill file today."],
       actions: [{ task: "Send Jem the timesheet skill file", who: "Lucy", when: "before training" }],
