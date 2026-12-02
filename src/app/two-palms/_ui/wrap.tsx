@@ -209,12 +209,26 @@ export function Wrap({ s, next, v }: { s: TeamSession; next: FSession | null; v:
     </Link>
   ) : null;
 
+  const live = s.live ? (
+    <section className="wp-live" aria-label={s.live.head}>
+      <p className="wp-k">Session {s.n} prompts</p>
+      <h2 className="wp-live-h">{s.live.head}</h2>
+      {s.live.intro ? <p className="wp-live-i">{s.live.intro}</p> : null}
+      <ul className="wp-lines">
+        {s.live.items.map((x) => (
+          <li key={x.t}><span className="wp-lines-t">{x.t}</span><span className="wp-lines-p">&ldquo;{x.p}&rdquo;</span><CopyButton text={x.p} label="Copy" className="btn btn--sec wp-lines-copy" /></li>
+        ))}
+      </ul>
+    </section>
+  ) : null;
+
   const back = <div className="wp-back"><Link className="tpb-back" href="/two-palms/foundations"><IconArrow back />AI Foundations</Link></div>;
 
   if (v === "c") {
     return (
       <div className="wp wp--c">
         {back}
+        {live}
         <div className="wp-grid">
           <aside className="wp-rail">
             <Win src={`/two-palms/img/l/session-${s.number}.jpg`} w={520} h={520} className="wp-rail-img" eager />
@@ -235,6 +249,7 @@ export function Wrap({ s, next, v }: { s: TeamSession; next: FSession | null; v:
   return (
     <div className={`wp wp--${v}`}>
       {back}
+      {live ? <div className="wp-col">{live}</div> : null}
       {v === "a" ? (
         <div className="wp-col">
           <Win src="/two-palms/img/h/foundations-flatlay.jpg" w={1600} h={900} className="wp-banner" eager />

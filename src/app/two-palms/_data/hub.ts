@@ -578,6 +578,20 @@ Ask me a series of pertinent questions to understand more about my context and c
     body: `Make me a shared sheet to track [thing] this month: one row per [item], a status dropdown, and a summary at the top that says how many are still missing.`,
   },
   {
+    id: "make-it-functional",
+    tab: "Everyday",
+    title: "Make it functional",
+    when: "Session 5. When your tool shows things but doesn't do anything yet.",
+    body: `This looks good. Now make it functional in the way I actually work: don't just show me things, do something for me. Suggest three actions it could take (send a Slack message, update a sheet, flag what's late), then build the best one.`,
+  },
+  {
+    id: "screenshot-paste",
+    tab: "Everyday",
+    title: "Read this screenshot",
+    when: "Session 5. Faster than copy-paste for Slack threads, docs and transcripts.",
+    body: `Here's a screenshot of [a Slack thread / a doc / a transcript]. Read it and tell me [what was decided / what I need to reply to / the three actions].`,
+  },
+  {
     id: "project-log-rule",
     tab: "Everyday",
     title: "The Project Log rule (for project instructions)",

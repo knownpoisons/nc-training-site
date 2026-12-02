@@ -1059,14 +1059,48 @@
       "homework": [
         {
           "type": "do",
-          "text": "Use your tool three times this week."
+          "short": "Make your tool functional",
+          "text": "Take tonight's build and make it do something, not just show something.",
+          "time": "20 min",
+          "why": "Basic prompt, basic tool. The jump is from a nice dashboard to something that does part of the job for you.",
+          "steps": [
+            "Open tonight's chat and paste the prompt below.",
+            "Pick the action you'd actually use: a Slack message, a sheet update, a flag on what's late.",
+            "Use it on real work once this week.",
+            "Love it? Share, then Install as app, so it lives on your Mac."
+          ],
+          "prompt": "This looks good. Now make it functional in the way I actually work: don't just show me things, do something for me. Suggest three actions it could take (send a Slack message, update a sheet, flag what's late), then build the best one.",
+          "prompt_label": "Make it functional"
         },
         {
           "type": "share",
-          "text": "Post a 30-second screen recording in #tpm_ai_training: what would you change?"
+          "short": "Post your ideas and your build",
+          "text": "Post Claude's three ideas for you and a screenshot of what it built in #tpm_ai_training, even if it's unfinished.",
+          "time": "5 min",
+          "why": "Someone in the same role in the other office may want the same tool. And it shapes what we do in Session 6.",
+          "steps": [
+            "Copy Claude's three suggestions from tonight's chat.",
+            "Screenshot your build, or record 30 seconds of it working.",
+            "Post both in the Session 5 thread in #tpm_ai_training."
+          ]
+        },
+        {
+          "type": "do",
+          "short": "Turn on Twopalms Images and try it once",
+          "text": "Switch on the image connector and make one sketch for real work, the two-step way.",
+          "time": "10 min",
+          "why": "So it's ready when a pitch needs a storyboard sketch, and you know the rules before you need them.",
+          "steps": [
+            "In a chat, open the connector menu at the bottom left and switch Twopalms Images on (blue).",
+            "Ask for the image prompt first, then say go.",
+            "Check the client's AI level before anything client-related.",
+            "Teething issues? Post them in the channel."
+          ],
+          "prompt": "Write me an image prompt for [sketch]. Ask me what you need. Don't make the image yet.",
+          "prompt_label": "Image, step 1"
         }
       ],
-      "slack": "Show the tool. What would you change?",
+      "slack": "Post your three ideas and what it built.",
       "slides": [
         "One question, at a glance",
         "Make it, use it, bin it",
@@ -1109,8 +1143,8 @@
         "Missed Session 4? The wrap-up and recording are on the hub"
       ],
       "live": {
-        "head": "Tonight's prompts",
-        "intro": "Copy and paste these tonight. Just this once, no Fluid Voice: we're all in the one room.",
+        "head": "Session 5 prompts",
+        "intro": "The prompts from the session: ask Claude what to make, then build first, questions after.",
         "items": [
           {
             "t": "1 · Start here",
@@ -1134,6 +1168,106 @@
           {
             "t": "2 · Pick one, add a style, build it",
             "p": "Build number [X] as an artifact, in the style of [a style, e.g. an F1 pit wall]. Don't ask me anything first: build it from everything you know about me and my work, finish it, then come back with the pointed questions you still need answered. Put the answer to its one question at the top, big, with \"Data as of\" and the date."
+          }
+        ]
+      },
+      "recap": {
+        "goal": "Make a small tool for a real moment in your week, live, and see what Claude builds when you let it lead.",
+        "agenda": [
+          "Hands up: where everyone's at",
+          "Spotlight: a slot machine that runs the weekly WIP",
+          "Ask Claude what to make, then build first, questions after",
+          "New: install a tool as a Mac app, and Claude Sheets",
+          "Twopalms Images: image generation inside Claude, and the rules",
+          "Back to your build: what it made, and what's next"
+        ],
+        "big_idea": {
+          "head": "Basic prompt, basic tool.",
+          "body": [
+            "Tonight's builds looked great: mood trackers, to-do grids, campaign trackers. But most moved information from one place to another.",
+            "The next step is making them do something in the way you work: send the message, update the sheet, flag what's late. Don't accept the first version. Ask Claude how to make it functional."
+          ]
+        },
+        "lines": {
+          "head": "Say these to Claude.",
+          "intro": "Copy them, or just say them with Fluid Voice.",
+          "items": [
+            {
+              "t": "Make it functional",
+              "p": "This looks good. Now make it functional in the way I actually work: don't just show me things, do something for me. Suggest three actions it could take (send a Slack message, update a sheet, flag what's late), then build the best one."
+            },
+            {
+              "t": "Point it at one place",
+              "p": "Only look at [the client project / this Slack channel / this Drive folder]. Nothing else."
+            },
+            {
+              "t": "Wrap up a long chat",
+              "p": "Wrap this chat up into a short summary I can paste into a fresh chat, with everything you'd need to carry on."
+            },
+            {
+              "t": "Slim it down",
+              "p": "Rebuild this so it uses as little of my usage as possible but gets exactly the same result. Tell me what you changed."
+            },
+            {
+              "t": "Image, step 1",
+              "p": "Write me an image prompt for [sketch]. Ask me what you need. Don't make the image yet."
+            },
+            {
+              "t": "Image, step 2",
+              "p": "Go: make it with Twopalms Images."
+            },
+            {
+              "t": "Keep a style",
+              "p": "Turn the style and prompt we just used into a skill so I can make more like it."
+            }
+          ]
+        },
+        "links": [
+          {
+            "t": "TPM Tools & Skills",
+            "d": "Four team-built skills to download and install, with previews of what they make.",
+            "href": "/two-palms/tools"
+          },
+          {
+            "t": "Prompt library",
+            "d": "Every prompt from tonight, plus all the earlier sessions.",
+            "href": "/two-palms/prompts"
+          }
+        ],
+        "remember": [
+          {
+            "t": "Every image costs money.",
+            "d": "A few cents each, billed to Two Palms. Two steps every time: get the image prompt first, then go."
+          },
+          {
+            "t": "Image rules.",
+            "d": "Check the client's AI level first. Reuse before you generate. Pitches get sketches and storyboards, not photoreal. Never put real people's faces in. If it looks like finished creative, bring in a creative lead."
+          },
+          {
+            "t": "Netflix.",
+            "d": "Mock-ups are fine, as long as nothing under embargo or NDA goes in."
+          },
+          {
+            "t": "Install as app is new.",
+            "d": "Test it on your own tool before anything goes near a client."
+          }
+        ],
+        "hints": [
+          {
+            "t": "Screenshot and paste.",
+            "d": "Faster than copy-paste for Slack threads, docs and transcripts. Claude reads images."
+          },
+          {
+            "t": "Wrap up long chats.",
+            "d": "When a chat gets long, ask for a summary and start fresh. It saves usage."
+          },
+          {
+            "t": "Point it at one place.",
+            "d": "The right Slack thread or Drive folder, not everything."
+          },
+          {
+            "t": "Rebuild for efficiency.",
+            "d": "Ask Claude to strip a tool or skill back so it uses less for the same result."
           }
         ]
       }

@@ -1456,3 +1456,10 @@
 .tpb .lv-hot .lv-list li { border-color: rgba(255,255,255,.5); }
 .tpb .lv-hot .lv-list li.is-opt { background: rgba(255,255,255,.08); }
 .tpb .lv-hot .lv-list li.is-opt .lv-t, .tpb .lv-hot .lv-list li.is-opt .lv-p { color: #fff; }
+
+/* Wrap-up: session prompts kept at the top */
+.tpb .wp-live { background: #d2552f; color: #fff; border-radius: 10px; padding: 22px 24px 18px; margin: 0 0 28px; }
+.tpb .wp-live .wp-k, .tpb .wp-live .wp-live-i { color: #fff; opacity: .9; }
+.tpb .wp-live-h { font: 400 clamp(26px, 2.2vw, 36px)/1.05 var(--f-serif); margin: 6px 0 6px; color: #fff; }
+.tpb .wp-live .wp-lines li { background: #fff; color: var(--text); border-radius: 8px; }
+.tpb .wp-live .wp-lines { margin-top: 12px; } .tpb .wp-live .wp-lines li { padding: 12px 14px; margin-bottom: 8px; border: 0; }
