@@ -1051,7 +1051,7 @@
       "cover": [
         "Spotlight: a slot machine that runs the weekly WIP",
         "Small tool, real moment: make the next step obvious, and make it fun",
-        "Make-a-thon: build a tool from your Time · Money · Pain answer",
+        "Live: Claude suggests three tools for your job, you pick one, it builds while we talk",
         "New: install your tool as a Mac app, and Claude Sheets",
         "Which one do I make? Diagram, whiteboard, deck, sheet, app or image",
         "Image generation: the rules, the use cases, and how to make one"
@@ -1079,23 +1079,23 @@
           "Welcome, wins, spotlight, small tool, real moment"
         ],
         [
-          "10-20",
-          "Make it, use it, bin it; make it lean; the make prompt"
+          "10-16",
+          "Make it, use it, bin it; make it lean"
         ],
         [
-          "20-42",
-          "Make-a-thon, then show and tell"
+          "16-25",
+          "Live: three ideas, then pick one and build it"
         ],
         [
-          "42-48",
-          "New: install as app, Claude Sheets, which one to make"
+          "25-43",
+          "While it builds: install as app, Sheets, which one to make, image generation"
         ],
         [
-          "48-55",
-          "Image generation: use cases, rules, how to"
+          "43-53",
+          "What did it build? Look and talk"
         ],
         [
-          "55-60",
+          "53-60",
           "This week, last line"
         ]
       ],
@@ -1109,9 +1109,38 @@
       "meet_url": null,
       "before": [
         "Laptop open, Claude open, everything else closed",
-        "Know your Time · Money · Pain answer: the job that eats your week",
-        "Missed Session 4? The wrap-up is on the hub"
-      ]
+        "Have this page open: you'll copy tonight's prompts from here",
+        "Missed Session 4? The wrap-up and recording are on the hub"
+      ],
+      "live": {
+        "head": "Tonight's prompts",
+        "intro": "Copy and paste these tonight. Just this once, no Fluid Voice: we're all in the one room.",
+        "items": [
+          {
+            "t": "1 · Start here",
+            "p": "INSTRUCTIONS: Based on what you know about my job, suggest 3 small tools you could build me right now that would save me time this week. Number them 1 to 3. CONTEXT: I'm [your role] at Two Palms. Use what you know about me, my projects and my connected apps (Gmail, Calendar, Drive, Slack) to work out what my week actually looks like. CONSTRAINTS: One short paragraph each: what it does, why you picked it for me, and what it would pull from. Plain English. Don't build anything yet."
+          },
+          {
+            "t": "Optional · Surprise me",
+            "p": "Make one of them something really surprising that I'd never think of.",
+            "opt": true
+          },
+          {
+            "t": "Optional · My repeat job",
+            "p": "Make one of them for a process you can see I repeat every week.",
+            "opt": true
+          },
+          {
+            "t": "Optional · My hidden time sink",
+            "p": "Make one of them for the thing that takes me the most time without me realising.",
+            "opt": true
+          },
+          {
+            "t": "2 · Pick one and build it",
+            "p": "Build number [X] as an artifact. Check my instructions first, and only ask me what they don't already cover. Put the answer to its one question at the top, big. When it's done, tell me how to use it."
+          }
+        ]
+      }
     },
     {
       "n": 6,

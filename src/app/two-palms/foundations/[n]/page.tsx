@@ -6,6 +6,7 @@ import { isAdminAuthed } from "../../_lib/auth";
 import { FC, SESSIONS, countEvents, presenterFor, sessionByParam, sessionHref, sessionTitle, teamSession, twoZones, type PresenterContent, type TeamSession } from "../../_data/foundations";
 import { AdminUnlock, IsNextMark } from "../../_ui/b-client";
 import { VideoEmbed } from "../../_ui/video-embed";
+import { CopyButton } from "../../_ui/bits";
 import { Wrap } from "../../_ui/wrap";
 import { Bento, IconArrow, IconHash, Lab, PageTitle, PrintTile, Tile, Win } from "../../_ui/b";
 
@@ -228,6 +229,22 @@ export default async function Page({ params, searchParams }: Params) {
           >
             <div className="acts"><span className="btn btn--sec">Play it <IconArrow /></span></div>
           </PrintTile>
+        ) : null}
+
+        {s.live ? (
+          <Tile span="F" hue="bone" label={s.live.head}>
+            <Lab l={s.live.head} r="Copy, paste, send" />
+            {s.live.intro ? <p className="lv-intro">{s.live.intro}</p> : null}
+            <ul className="lv-list">
+              {s.live.items.map((x) => (
+                <li key={x.t} className={x.opt ? "is-opt" : undefined}>
+                  <span className="lv-t">{x.t}</span>
+                  <span className="lv-p">{x.p}</span>
+                  <CopyButton text={x.p} label="Copy" className="btn btn--sec lv-copy" />
+                </li>
+              ))}
+            </ul>
+          </Tile>
         ) : null}
 
         {s.before ? (
