@@ -29,12 +29,18 @@ export async function submitIntakeV2(a: IntakeV2): Promise<{ ok: boolean; stored
   let stored = false;
   const sb = getSupabaseServer();
   if (sb) {
-    const { error } = await sb.from("tp_intake_v2").insert(row);
-    if (error) console.error("[two-palms] intake v2 insert failed", error.message, JSON.stringify(row));
-    else stored = true;
+    try {
+      const { error } = await sb.from("tp_intake_v2").insert(row);
+      if (error) console.error("[two-palms] intake v2 insert failed", error.message, JSON.stringify(row));
+      else stored = true;
+    } catch (e) {
+      console.error("[two-palms] intake v2 insert threw", String(e), JSON.stringify(row));
+    }
   } else {
     console.warn("[two-palms] intake v2 not stored (no database)", JSON.stringify(row));
   }
-  if (stored) await markIntakeDone();
-  return { ok: stored, stored };
+  // Fail open: a database outage must never lock a new starter out of the hub.
+  // If the insert failed, the full answers are already in the server log above.
+  await markIntakeDone();
+  return { ok: true, stored };
 }
