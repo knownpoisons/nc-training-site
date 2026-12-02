@@ -1075,23 +1075,23 @@
       ],
       "ros": [
         [
-          "0-10",
-          "Welcome, wins, spotlight, small tool, which one to make"
+          "0-12",
+          "Hands up, where we are, wins, spotlight"
         ],
         [
-          "10-24",
-          "Make it lean, then live: three ideas, pick one, build it"
+          "12-27",
+          "Let's build: make it lean, ask Claude what to make, build first, questions after"
         ],
         [
-          "24-36",
-          "While it builds: install as app, Claude Sheets, Twopalms Images and the rules"
+          "27-39",
+          "While it cooks: install as app, Claude Sheets, Twopalms Images and the rules"
         ],
         [
-          "36-50",
-          "What did it build? Look, talk, fix one thing live"
+          "39-52",
+          "Back to your build: look, talk, fix one thing"
         ],
         [
-          "50-55",
+          "52-57",
           "This week, last line"
         ]
       ],
@@ -1132,8 +1132,8 @@
             "opt": true
           },
           {
-            "t": "2 · Pick one and build it",
-            "p": "Build number [X] as an artifact. Ask me at most two questions in one message, then build without stopping. Put the answer to its one question at the top, big, with \"Data as of\" and the date. End with the one line I send to refresh it."
+            "t": "2 · Pick one, add a style, build it",
+            "p": "Build number [X] as an artifact, in the style of [a style, e.g. an F1 pit wall]. Don't ask me anything first: build it from everything you know about me and my work, finish it, then come back with the pointed questions you still need answered. Put the answer to its one question at the top, big, with \"Data as of\" and the date."
           }
         ]
       }

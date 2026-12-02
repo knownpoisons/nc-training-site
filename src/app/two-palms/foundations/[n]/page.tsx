@@ -181,6 +181,22 @@ export default async function Page({ params, searchParams }: Params) {
     <>
       <PageTitle back={{ href: "/two-palms/foundations", label: "AI Foundations" }} title={s.label} right={<span className="lab-x">{s.phase}</span>} />
       <Bento>
+        {s.live ? (
+          <Tile span="F" hue="orange" className="lv-hot" label="In session">
+            <Lab l="In session · right now" r="Copy, paste, send" />
+            <p className="lv-h">{s.live.head}</p>
+            {s.live.intro ? <p className="lv-intro">{s.live.intro}</p> : null}
+            <ul className="lv-list">
+              {s.live.items.map((x) => (
+                <li key={x.t} className={x.opt ? "is-opt" : undefined}>
+                  <span className="lv-t">{x.t}</span>
+                  <span className="lv-p">{x.p}</span>
+                  <CopyButton text={x.p} label="Copy" className="btn btn--sec lv-copy" />
+                </li>
+              ))}
+            </ul>
+          </Tile>
+        ) : null}
         <Tile span={2} hue="mustard" label="What it's for">
           <Lab l="What it's for" r={s.phase} />
           <div className="t-body">
@@ -229,22 +245,6 @@ export default async function Page({ params, searchParams }: Params) {
           >
             <div className="acts"><span className="btn btn--sec">Play it <IconArrow /></span></div>
           </PrintTile>
-        ) : null}
-
-        {s.live ? (
-          <Tile span="F" hue="bone" label={s.live.head}>
-            <Lab l={s.live.head} r="Copy, paste, send" />
-            {s.live.intro ? <p className="lv-intro">{s.live.intro}</p> : null}
-            <ul className="lv-list">
-              {s.live.items.map((x) => (
-                <li key={x.t} className={x.opt ? "is-opt" : undefined}>
-                  <span className="lv-t">{x.t}</span>
-                  <span className="lv-p">{x.p}</span>
-                  <CopyButton text={x.p} label="Copy" className="btn btn--sec lv-copy" />
-                </li>
-              ))}
-            </ul>
-          </Tile>
         ) : null}
 
         {s.before ? (
