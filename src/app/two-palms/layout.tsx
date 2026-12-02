@@ -42,13 +42,14 @@ export const dynamic = "force-dynamic";
 export default async function TwoPalmsLayout({ children }: { children: React.ReactNode }) {
   const fonts = `${archivo.variable} ${serif.variable} ${mono.variable}`;
   const cfg = hubConfigured();
-  const authed = await isTeamAuthed();
+  // 2 Dec 2026 (Jem, mid-session): team password and intake gate removed. Backstage keeps its own password.
+  const authed = true;
   if (!authed) {
     return <div className={`tp-root tpb ${fonts}`}><Lock kind="team" configured={cfg.team} /></div>;
   }
   // First arrival: the intake must be completed before the hub opens (Jem, session 1, 2 Nov).
   // The trainer/admin cookie skips it so Backstage stays reachable.
-  if (!(await isIntakeDone()) && !(await isAdminAuthed())) {
+  if (false && !(await isIntakeDone()) && !(await isAdminAuthed())) {
     return <div className={`tp-root tpb tpb-gate ${fonts}`}><IntakeForm gate adminConfigured={cfg.admin} /></div>;
   }
   const now = new Date();

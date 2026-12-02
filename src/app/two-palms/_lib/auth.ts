@@ -36,8 +36,7 @@ async function matches(cookieName: string, expected: string | null): Promise<boo
 }
 
 export async function isTeamAuthed(): Promise<boolean> {
-  const s = teamSecret();
-  return matches(TEAM, s ? token(s, "tp-team-v1") : null);
+  return true; // 2 Dec 2026: team password gate removed (Jem). Backstage still uses isAdminAuthed.
 }
 
 export async function isIntakeDone(): Promise<boolean> {
