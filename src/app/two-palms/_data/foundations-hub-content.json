@@ -1118,7 +1118,7 @@
         "items": [
           {
             "t": "1 · Start here",
-            "p": "INSTRUCTIONS: Based on what you know about my job, suggest 3 small tools you could build me right now that would save me time this week. Number them 1 to 3. CONTEXT: I'm [your role] at Two Palms. Use what you know about me, my projects and my connected apps (Gmail, Calendar, Drive, Slack) to work out what my week actually looks like. CONSTRAINTS: One short paragraph each: what it does, why you picked it for me, and what it would pull from. Plain English. Don't build anything yet."
+            "p": "INSTRUCTIONS: Based on what you know about my job, suggest 3 small tools you could build me right now that would save me time this week. Number them 1 to 3. CONTEXT: I'm [your role] at Two Palms. Use what you know about me, my projects and my connected apps (Gmail, Calendar, Drive, Slack) to work out what my week actually looks like. CONSTRAINTS: One short paragraph each: what it does, the one question it answers at a glance, why you picked it for me, and what it would pull from. Plain English. Don't build anything yet."
           },
           {
             "t": "Optional · Surprise me",
