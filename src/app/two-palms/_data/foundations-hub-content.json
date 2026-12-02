@@ -1047,10 +1047,10 @@
         }
       },
       "line": "Build a tool for your own week. Use it. Bin it.",
-      "goal": "Everyone makes a small tool for their own week that answers one question at a glance.",
+      "goal": "Everyone makes a small tool for a real moment in their week.",
       "cover": [
-        "Spotlight: a social scope tracker, and a slot machine for the weekly WIP",
-        "One question, at a glance: green, orange, red",
+        "Spotlight: a slot machine that runs the weekly WIP",
+        "Small tool, real moment: make the next step obvious, and make it fun",
         "Make-a-thon: build a tool from your Time · Money · Pain answer",
         "New: install your tool as a Mac app, and Claude Sheets",
         "Which one do I make? Diagram, whiteboard, deck, sheet, app or image",
@@ -1076,7 +1076,7 @@
       "ros": [
         [
           "0-10",
-          "Welcome, wins, spotlight, the one-question rule"
+          "Welcome, wins, spotlight, small tool, real moment"
         ],
         [
           "10-20",
