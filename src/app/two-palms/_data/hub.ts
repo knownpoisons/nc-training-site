@@ -519,7 +519,7 @@ Ask me a series of pertinent questions to understand more about my context and c
     tab: "Everyday",
     title: "Make a tool for your week",
     when: "Session 5. The make prompt. Fill the brackets from your Time · Money · Pain answer.",
-    body: `INSTRUCTIONS: Don't build anything yet. Suggest 3 small tools you could build me right now that would save me time this week. Number them 1 to 3. CONTEXT: I'm [your role] at Two Palms, mainly on [clients]. Look at my Calendar for the last two weeks and next week, plus what you already know about me. Nothing else. CONSTRAINTS: One short paragraph each: what it does, the one question it answers at a glance, why you picked it for me, and what it would pull from. Plain English.`,
+    body: `INSTRUCTIONS: Don't build anything yet. Suggest 3 small tools you could build me right now that would save me time this week. Number them 1 to 3. CONTEXT: I'm [your role] at Two Palms, mainly on [clients]. Look at my Claude projects, my recent chats, and my Calendar for the last two weeks and next week, plus what you already know about me. Nothing else. CONSTRAINTS: One short paragraph each: what it does, the one question it answers at a glance, why you picked it for me, and what it would pull from. Plain English.`,
   },
   {
     id: "what-tool",
