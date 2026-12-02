@@ -40,6 +40,20 @@ export default function Page() {
               ) : (
                 <p className="sk-what">{t.how}</p>
               )}
+              {t.pairs ? <p className="sk-pairs"><span className="lab-x">Next to the others</span>{t.pairs}</p> : null}
+              {t.previews?.length ? (
+                <div className="sk-prev">
+                  <p className="lab-x sk-sub">What it makes</p>
+                  <div className="sk-prev-row">
+                    {t.previews.map((pv) => (
+                      <a key={pv.href} href={pv.href} target="_blank" rel="noreferrer" className="sk-prev-a">
+                        <img src={pv.img} alt={`Example output: ${pv.t}`} loading="lazy" />
+                        <span>{pv.t} <span aria-hidden="true">↗</span></span>
+                      </a>
+                    ))}
+                  </div>
+                </div>
+              ) : null}
               <div className="sk-foot">
                 {t.file ? <a className="sk-dl" href={t.file} download>Download skill <span aria-hidden="true">↓</span></a> : t.href ? <a className="sk-dl" href={t.href}>Open <span aria-hidden="true">→</span></a> : null}
                 <span className="sk-date">Added {t.addedOn}</span>
@@ -53,7 +67,7 @@ export default function Page() {
                 <span className="sk-tag">Coming soon</span>
               </div>
               <h2 className="sk-t">Your skill here.</h2>
-              <p className="sk-what">Built something that saves you time every week? Turn it into a skill, run it through the Expert Panel, and send the file to the Head of AI. The best one of each job lands on this shelf.</p>
+              <p className="sk-what">Built something that saves you time every week? Turn it into a skill, run it through the Expert Panel, and send the Head of AI the file plus a screenshot or PDF of what it makes. The best one of each job lands on this shelf.</p>
             </article>
           ))}
         </div>

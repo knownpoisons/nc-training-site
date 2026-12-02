@@ -101,6 +101,8 @@ export interface ApprovedTool {
   kind?: "Skill" | "Tool";
   builtBy?: string; // credit line (Jem's call to name the builder)
   steps?: string[]; // install + use steps
+  pairs?: string; // how it sits next to the other skills, so nobody doubles up
+  previews?: { t: string; href: string; img: string }[]; // example output (standard: every skill ships with one)
 }
 export const TOOLS: ApprovedTool[] = [
   {
@@ -117,6 +119,7 @@ export const TOOLS: ApprovedTool[] = [
       "Want a fresh pass? Say: run it again.",
     ],
     addedOn: "Wed 25 Nov",
+    pairs: "Checks the whole document. Use it on a finished call sheet, including the weather page from Call sheet weather report.",
     file: "/two-palms/skills/expert-panel-production.md",
   },
   {
@@ -133,6 +136,7 @@ export const TOOLS: ApprovedTool[] = [
       "After any WIP, say: wrap up my WIP for [client]. Check the drafts, then send them yourself.",
     ],
     addedOn: "Wed 25 Nov",
+    pairs: "The account side, after a WIP: the client email, the Slack recap, the tracker. Turning client notes into edit steps? That\'s Feedback to edit checklist.",
     file: "/two-palms/skills/client-wip-wrap-up.md",
   },
   {
@@ -149,7 +153,29 @@ export const TOOLS: ApprovedTool[] = [
       "Answer its open questions, then tick through the list.",
     ],
     addedOn: "Wed 2 Dec",
+    pairs: "The edit side: client notes into an ordered to-do list. It runs its own panel, so you don\'t need the Expert Panel on top.",
     file: "/two-palms/skills/feedback-to-edit-checklist.md",
+  },
+  {
+    name: "Call sheet weather report",
+    kind: "Skill",
+    what: "Builds the weather page that sits after the run sheet. It confirms the location, call times and which setups are indoors or out, checks more than one forecast, then gives the best window to film, the light, what to pack and when to re-check.",
+    forRole: "Producers",
+    builtBy: "Mia McLaren",
+    how: "Download the file, install it in Claude, then say: build the weather report for [shoot].",
+    steps: [
+      "Download the skill file below.",
+      "Open a new Claude chat, attach it and say: Install this as a skill.",
+      "Say: build the weather report for [shoot]. Paste the run sheet or give it the address and times.",
+      "Answer its three questions (where, when, indoor or out). Re-run it the night before for an update.",
+    ],
+    pairs: "Builds one page of the call sheet. When the whole call sheet's done, run Expert Panel: Production on it.",
+    previews: [
+      { t: "Beach shoot, dawn call", href: "/two-palms/skills/previews/weather-beach-shoot.pdf", img: "/two-palms/skills/previews/weather-beach-shoot.webp" },
+      { t: "Studio shoot, heatwave", href: "/two-palms/skills/previews/weather-studio-shoot.pdf", img: "/two-palms/skills/previews/weather-studio-shoot.webp" },
+    ],
+    addedOn: "Wed 2 Dec",
+    file: "/two-palms/skills/callsheet-weather-report.md",
   },
 ];
 
