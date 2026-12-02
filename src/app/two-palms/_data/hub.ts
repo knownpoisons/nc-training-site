@@ -519,7 +519,7 @@ Ask me a series of pertinent questions to understand more about my context and c
     tab: "Everyday",
     title: "Make a tool for your week",
     when: "Session 5. The make prompt. Fill the brackets from your Time · Money · Pain answer.",
-    body: `INSTRUCTIONS: Build me a small tool, as an artifact, that I'll use this week. The job: [the task from your Time · Money · Pain answer]. The one question it must answer at a glance: [e.g. how many posts are still missing this month?]. CONTEXT: I'm [your role] at Two Palms. Pull the data from [one source: a sheet, a Drive folder or a Slack channel], or from what I paste in. Check my instructions first, and only ask me what they don't already cover, three questions max. CONSTRAINTS: Put the answer to the one question at the top, big, as a traffic light: green, orange or red. Everything else is one click away. Usable in 10 seconds. Two Palms orange and black. When it's done, tell me how to use it, and the one-line prompt I send to rebuild it with fresh data.`,
+    body: `INSTRUCTIONS: Don't build anything yet. Suggest 3 small tools you could build me right now that would save me time this week. Number them 1 to 3. CONTEXT: I'm [your role] at Two Palms, mainly on [clients]. Look at my Calendar for the last two weeks and next week, plus what you already know about me. Nothing else. CONSTRAINTS: One short paragraph each: what it does, the one question it answers at a glance, why you picked it for me, and what it would pull from. Plain English.`,
   },
   {
     id: "what-tool",

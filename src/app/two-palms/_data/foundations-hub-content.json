@@ -1050,11 +1050,11 @@
       "goal": "Everyone makes a small tool for a real moment in their week.",
       "cover": [
         "Spotlight: a slot machine that runs the weekly WIP",
-        "Small tool, real moment: make the next step obvious, and make it fun",
+        "Which one do I make? Diagram, whiteboard, deck, sheet, app or image",
         "Live: Claude suggests three tools for your job, you pick one, it builds while we talk",
         "New: install your tool as a Mac app, and Claude Sheets",
-        "Which one do I make? Diagram, whiteboard, deck, sheet, app or image",
-        "Image generation: the rules, the use cases, and how to make one"
+        "New: Twopalms Images, image generation inside Claude, and the rules",
+        "What did it build? Look, talk, fix one thing live"
       ],
       "homework": [
         {
@@ -1076,26 +1076,22 @@
       "ros": [
         [
           "0-10",
-          "Welcome, wins, spotlight, small tool, real moment"
+          "Welcome, wins, spotlight, small tool, which one to make"
         ],
         [
-          "10-16",
-          "Make it, use it, bin it; make it lean"
+          "10-24",
+          "Make it lean, then live: three ideas, pick one, build it"
         ],
         [
-          "16-25",
-          "Live: three ideas, then pick one and build it"
+          "24-36",
+          "While it builds: install as app, Claude Sheets, Twopalms Images and the rules"
         ],
         [
-          "25-43",
-          "While it builds: install as app, Sheets, which one to make, image generation"
+          "36-50",
+          "What did it build? Look, talk, fix one thing live"
         ],
         [
-          "43-53",
-          "What did it build? Look and talk"
-        ],
-        [
-          "53-60",
+          "50-55",
           "This week, last line"
         ]
       ],
@@ -1118,7 +1114,7 @@
         "items": [
           {
             "t": "1 · Start here",
-            "p": "INSTRUCTIONS: Based on what you know about my job, suggest 3 small tools you could build me right now that would save me time this week. Number them 1 to 3. CONTEXT: I'm [your role] at Two Palms. Use what you know about me, my projects and my connected apps (Gmail, Calendar, Drive, Slack) to work out what my week actually looks like. CONSTRAINTS: One short paragraph each: what it does, the one question it answers at a glance, why you picked it for me, and what it would pull from. Plain English. Don't build anything yet."
+            "p": "INSTRUCTIONS: Don't build anything yet. Suggest 3 small tools you could build me right now that would save me time this week. Number them 1 to 3. CONTEXT: I'm [your role] at Two Palms, mainly on [clients]. Look at my Calendar for the last two weeks and next week, plus what you already know about me. Nothing else. CONSTRAINTS: One short paragraph each: what it does, the one question it answers at a glance, why you picked it for me, and what it would pull from. Plain English."
           },
           {
             "t": "Optional · Surprise me",
@@ -1137,7 +1133,7 @@
           },
           {
             "t": "2 · Pick one and build it",
-            "p": "Build number [X] as an artifact. Check my instructions first, and only ask me what they don't already cover. Put the answer to its one question at the top, big. When it's done, tell me how to use it."
+            "p": "Build number [X] as an artifact. Ask me at most two questions in one message, then build without stopping. Put the answer to its one question at the top, big, with \"Data as of\" and the date. End with the one line I send to refresh it."
           }
         ]
       }
