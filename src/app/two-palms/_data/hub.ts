@@ -135,6 +135,22 @@ export const TOOLS: ApprovedTool[] = [
     addedOn: "Wed 25 Nov",
     file: "/two-palms/skills/client-wip-wrap-up.md",
   },
+  {
+    name: "Feedback to edit checklist",
+    kind: "Skill",
+    what: "Pulls every piece of client feedback (brief, email, Slack, the last meeting) into one ordered, tickable list per edit, with a link back to where each note came from. It flags where sources disagree instead of guessing, checks the client's AI level, then runs a five-expert panel before you see it.",
+    forRole: "Editors and producers",
+    builtBy: "Matt Henning",
+    how: "Download the file, install it in Claude, then say: combine the feedback into a list.",
+    steps: [
+      "Download the skill file below.",
+      "Open a new Claude chat, attach it and say: Install this as a skill.",
+      "Say: combine the feedback for [job] into a list. Point it at the brief, the thread and the meeting.",
+      "Answer its open questions, then tick through the list.",
+    ],
+    addedOn: "Wed 2 Dec",
+    file: "/two-palms/skills/feedback-to-edit-checklist.md",
+  },
 ];
 
 export const CREATIVE: Programme = {
