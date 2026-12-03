@@ -177,6 +177,25 @@ export const TOOLS: ApprovedTool[] = [
     addedOn: "Wed 2 Dec",
     file: "/two-palms/skills/callsheet-weather-report.md",
   },
+  {
+    name: "Leadership feedback",
+    kind: "Skill",
+    what: "A private second read on one conversation: a draft before you send it, a thread or email you've sent, or a meeting you ran. It coaches the move, not the wording, and spots client promises that aren't agreed. Feedback stays in your chat. It never watches your Slack, email or meetings.",
+    forRole: "Leadership",
+    how: "Download the file, install it in Claude, then say: leadership feedback on this.",
+    steps: [
+      "Download the skill file below.",
+      "Open a new Claude chat, attach it and say: Install this as a skill.",
+      "Paste a draft, or give it a Slack link, an email or a Granola meeting, and say: leadership feedback on this.",
+      "Read the TL;DR. Want more? Say: full breakdown. You send the final version yourself.",
+    ],
+    addedOn: "Thu 3 Dec",
+    pairs: "Checks how a conversation was handled. Checking a finished document instead? That's Expert Panel: Production.",
+    previews: [
+      { t: "Team Slack draft", href: "/two-palms/skills/previews/leadership-feedback.pdf", img: "/two-palms/skills/previews/leadership-feedback.webp" },
+    ],
+    file: "/two-palms/skills/leadership-feedback.md",
+  },
 ];
 
 export const CREATIVE: Programme = {
