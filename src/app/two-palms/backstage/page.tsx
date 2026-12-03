@@ -7,6 +7,8 @@ import Link from "next/link";
 import { BackstageTabs } from "./tabs";
 import { readTmp } from "../_lib/tmp";
 import { readBig5Ticks } from "../_lib/big5";
+import { readLevels } from "../_lib/level";
+import { LevelBoard } from "./level";
 import { Big5Board } from "./big-5/board";
 import { tmpSummary, TMP_QUESTIONS } from "../_data/tmp";
 import { FC } from "../_data/foundations";
@@ -34,7 +36,7 @@ export default async function Page() {
   }
   const persisted = !!getSupabaseServer();
   const sb = getSupabaseServer();
-  const [state, countRes, tmpRows, b5] = await Promise.all([readChecklist(), sb ? sb.from("tp_intake_v2").select("id", { count: "exact", head: true }) : Promise.resolve({ count: 0 }), readTmp(), readBig5Ticks()]);
+  const [state, countRes, tmpRows, b5, lv] = await Promise.all([readChecklist(), sb ? sb.from("tp_intake_v2").select("id", { count: "exact", head: true }) : Promise.resolve({ count: 0 }), readTmp(), readBig5Ticks(), readLevels()]);
   const tmp = tmpSummary(tmpRows);
   const qText = (id: string) => TMP_QUESTIONS.find((q) => q.id === id)?.q.split(":")[0] ?? id;
   const intakeCount = (countRes as { count: number | null }).count ?? 0;
@@ -50,6 +52,7 @@ export default async function Page() {
         <div className="tp-wrap">
           <BackstageTabs
             big5={<Big5Board ticks={b5.ticks} />}
+            level={<LevelBoard rows={lv.rows} missing={lv.missing} persisted={persisted} />}
             tmp={
               <div>
                 <h2 className="tp-h2" style={{ marginBottom: 6 }}>{FC.forms.time_money_pain.label}</h2>

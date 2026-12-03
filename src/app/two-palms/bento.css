@@ -1463,3 +1463,16 @@
 .tpb .wp-live-h { font: 400 clamp(26px, 2.2vw, 36px)/1.05 var(--f-serif); margin: 6px 0 6px; color: #fff; }
 .tpb .wp-live .wp-lines li { background: #fff; color: var(--text); border-radius: 8px; }
 .tpb .wp-live .wp-lines { margin-top: 12px; } .tpb .wp-live .wp-lines li { padding: 12px 14px; margin-bottom: 8px; border: 0; }
+
+/* AI level check-in */
+.tpb .lvs { list-style: none; margin: 14px 0 18px; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.tpb .lvs li { display: grid; gap: 4px; padding: 14px 16px; border-radius: 8px; background: var(--card); border: 1px solid var(--rule-2); }
+.tpb .lvs-n { font-size: 12px; color: var(--text-2); }
+.tpb .lvs b { font: 600 16px/20px var(--f-sans); }
+.tpb .lvs span:last-child { font: 400 14px/20px var(--f-sans); color: var(--text-2); }
+.tpb .lv-prompt { display: grid; gap: 12px; justify-items: start; }
+.tpb .lv-prompt pre { margin: 0; width: 100%; box-sizing: border-box; max-height: 260px; overflow: auto; white-space: pre-wrap; font: 400 13px/19px var(--f-mono, ui-monospace, monospace); padding: 14px 16px; border-radius: 8px; background: var(--card); border: 1px solid var(--rule-2); }
+.tpb .lvf { display: grid; gap: 6px; }
+.tpb .lvf-l { display: block; margin-top: 14px; font: 600 15px/20px var(--f-sans); }
+.tpb .lvf-row { display: grid; grid-template-columns: repeat(2, minmax(0, 320px)); gap: 20px; }
+@media (max-width: 760px) { .tpb .lvs { grid-template-columns: 1fr 1fr; } .tpb .lvf-row { grid-template-columns: 1fr; } }
