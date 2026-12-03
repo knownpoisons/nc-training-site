@@ -6,7 +6,7 @@
 import { REPORTING_INTAKE, REPORTING_PLAN, REPORTING_TRANSCRIPT, SCOPING_OPTIONS, SCOPING_TRANSCRIPT, TIMESHEETS_BRIEF } from "./big5-docs";
 
 /** When the quickfire summary was last checked. */
-export const B5_UPDATED = "Wed 2 Dec";
+export const B5_UPDATED = "Thu 3 Dec";
 
 export const B5_STAGES = ["Intake", "Plan", "Build", "Test", "Live"] as const;
 /** -1 = not started; 0..4 = the stage it is working through now. */
@@ -152,6 +152,22 @@ const DATES_DEC2: B5Note = {
   ],
 };
 
+const MINUTES_DEC3: B5Note = {
+  date: "Thu 3 Dec", title: "Slack update (Connect minutes)", who: "Fergus",
+  heard: ["Fergus posted the minutes and actions from Wednesday's Initiatives Connect in the initiatives channel."],
+  decided: [
+    "Timesheets stay the priority for the next two weeks. The minutes put the final trial in the week of Mon 14 Dec and rollout the week after, with a 15-minute minimum entry.",
+    "Workplace surveillance policy: Ed gets a lawyer to review Fergus's draft against the Act; all staff sign it when timesheet automation goes live.",
+    "Budgets and recon: rebook the intake with Sam, Ed and Allyssa. Tasks and hygiene: Munich intake with Sam and Will first, then Australia.",
+  ],
+  open: ["The minutes' timesheet dates (final trial w/c 14 Dec, rollout the week after) are a week later than the dates Jem sent Ed (live Mon 14 Dec if both test rounds are clean). Which one stands is to confirm."],
+  actions: [
+    { task: "Add deadlines for all five jobs and a red, amber or green progress bar to the hub", who: "Jem", when: "by end of this week" },
+    { task: "Send owners their Big 5 tasks in Slack each Monday, and chase anything that slips", who: "Jem", when: "each Monday" },
+    { task: "Have a lawyer review the workplace surveillance policy", who: "Ed", when: "before rollout" },
+  ],
+};
+
 export const BIG5: B5Job[] = [
   {
     id: "scoping", n: 1, name: "Scoping to flighting", short: "Scoping",
@@ -182,7 +198,7 @@ export const BIG5: B5Job[] = [
       { id: "scoping-7", stage: 3, task: "Run three real scopes through it with the owners", who: "Allyssa, Sam", when: "to confirm" },
       { id: "scoping-18", stage: 4, task: "Barry live as an org skill in Claude Team", who: "Jem", when: "end of January" },
     ],
-    notes: [DATES_DEC2, CONNECT_DEC2, LEADERSHIP_PREREAD, WEEKLY_UPDATE, DEADLINES_REPLY, PROGRESS_CHECK, {
+    notes: [MINUTES_DEC3, DATES_DEC2, CONNECT_DEC2, LEADERSHIP_PREREAD, WEEKLY_UPDATE, DEADLINES_REPLY, PROGRESS_CHECK, {
       date: "Wed 11 Nov", title: "Slack update", who: "Sam, Jem",
       heard: ["Sam sent times for his three remaining Big 5 sessions, all after he's back. His Claude Console invite hasn't reached his inbox yet."],
       decided: ["Booked: timesheets Tue 17 Nov and budgets and invoicing Thu 19 Nov, both 10:30 Munich time.", "Jem asked to move task management to Thu 19 Nov at 13:15 Munich, as Fri 20 is his day off."],
@@ -236,10 +252,10 @@ export const BIG5: B5Job[] = [
     tools: "Productive",
     done_looks_like: "Near-automatic entry with no chasing. People confirm a draft in about two minutes a day.",
     tldr: "Timesheets are late, thin and nobody visibly uses them, so nobody fills them in well. This job has Claude draft each person's day from their calendar, Granola, Slack and Productive, then ask them to confirm in two minutes. Nothing submits on its own. A weekly capacity brief and a monthly close-out give the data a reader, which is the real fix.",
-    quick: "The priority job for the next two weeks. Micky's combined skill (Lucy's and Nicky's) is in testing with Stef, Fergus, Lucy and Nicky, and Fergus has sent his own for comparison. First test on Friday's timesheets, second round mid next week, live Mon 14 Dec if both come back clean.",
+    quick: "The priority job for the next two weeks. Micky has folded Nicky's, Lucy's and Fergus's prompts into one draft skill and shared it with Jem; testers (Stef, Fergus, Lucy, Nicky) start on Friday's timesheets. Go-live date to confirm: Jem's dates say Mon 14 Dec, Fergus's minutes say final trial that week and rollout the week after.",
     stage: 3,
-    now: "Testing, and the priority job for the next two weeks. Micky combined the best of Lucy's and Nicky's own timesheet setups into one skill, set to run every Monday morning for the previous week. Fergus has now sent his own skill (the one Max uses) so all of them can be compared for the best coverage before the next round. Testers: Stef, Fergus, Lucy and Nicky. Dates: first test on Friday's timesheets, second round mid next week, live Mon 14 Dec if both rounds come back clean, then installed together with a walkthrough at the next training session. Before it goes to everyone, Fergus's new workplace surveillance policy needs a lawyer's check and every staff member signs it. Timesheets stay in Productive; the Productive review is Tue 8 Dec.",
-    next: { what: "Compare Fergus's skill with the combined one, then run the first test on Friday's timesheets", who: "Micky, then the testers (Stef, Fergus, Lucy, Nicky)", when: "Fri 4 Dec" },
+    now: "Testing, and the priority job for the next two weeks. Micky has combined Nicky's, Lucy's and Fergus's prompts (Fergus's is the one Max uses) into one draft skill, set to run every Monday morning for the previous week, and shared it with Jem on Thu 3 Dec. She has asked Jem to look it over and set it up as a shared Claude project so the testers can start on Friday. Testers: Stef, Fergus, Lucy and Nicky. Dates: first test on Friday's timesheets, second round mid next week, live Mon 14 Dec if both rounds come back clean, then installed together with a walkthrough at the next training session (Fergus's minutes put the final trial in that week and rollout the week after; which stands is to confirm). Before it goes to everyone, Fergus's new workplace surveillance policy gets a lawyer's check (Ed) and every staff member signs it. Timesheets stay in Productive; the Productive review is Tue 8 Dec.",
+    next: { what: "Set up Micky's combined draft skill as a shared Claude project, then the testers run it on Friday's timesheets", who: "Jem, then the testers (Stef, Fergus, Lucy, Nicky)", when: "Fri 4 Dec" },
     todos: [
       { id: "timesheets-3", stage: 0, task: "Intake call with Micky", who: "Micky, Jem", when: "Thu 29 Oct", done: true },
       { id: "timesheets-4", stage: 0, task: "Write the plan as a brief for Micky", who: "Jem", when: "Thu 29 Oct", done: true },
@@ -259,9 +275,11 @@ export const BIG5: B5Job[] = [
       { id: "timesheets-22", stage: 3, task: "Ask each tester the four questions, tighten the skill and trial it again; fix any bugs", who: "Micky", when: "Mon 7 Dec" },
       { id: "timesheets-23", stage: 3, task: "Send the team a timesheet summary on a schedule during the test", who: "Micky", when: "this week and next" },
       { id: "timesheets-24", stage: 3, task: "Export the timesheet skill Max uses and share it, with a sample of its output", who: "Fergus", when: "Wed 2 Dec", done: true },
-      { id: "timesheets-25", stage: 3, task: "Compare the skills side by side (Lucy's, Nicky's and Fergus's) and fold the best of each into the combined one", who: "Micky (Jem offered to help)", when: "before the next test round" },
-      { id: "timesheets-26", stage: 3, task: "Set the smallest timesheet entry, so the skill groups the day's work into blocks (15 minutes suggested) rather than one- or two-minute entries", who: "to confirm", when: "to confirm" },
-      { id: "timesheets-27", stage: 3, task: "Get a lawyer to check the new workplace surveillance policy (Fair Work), kept separate from contracts", who: "Fergus", when: "before rollout" },
+      { id: "timesheets-25", stage: 3, task: "Compare the skills side by side (Lucy's, Nicky's and Fergus's) and fold the best of each into the combined one", who: "Micky (Jem offered to help)", when: "done Thu 3 Dec", done: true },
+      { id: "timesheets-26", stage: 3, task: "Set the smallest timesheet entry, so the skill groups the day's work into blocks (15 minutes in Fergus's minutes) rather than one- or two-minute entries", who: "to confirm", when: "to confirm" },
+      { id: "timesheets-27", stage: 3, task: "Get a lawyer to check the new workplace surveillance policy (Fair Work), kept separate from contracts. Fergus drafted it", who: "Ed", when: "before rollout" },
+      { id: "timesheets-30", stage: 3, task: "Look over Micky's combined draft skill, set it up as a shared Claude project and share it with Micky, so the testers can start", who: "Jem", when: "before Fri 4 Dec" },
+      { id: "timesheets-31", stage: 3, task: "Confirm the go-live dates: live Mon 14 Dec (Jem's dates) or final trial that week and rollout the week after (Fergus's minutes)", who: "Jem, Micky, Ed", when: "to confirm" },
       { id: "timesheets-28", stage: 4, task: "Everyone signs the updated workplace surveillance policy when automated timesheets go live", who: "to confirm", when: "at rollout" },
       { id: "timesheets-19", stage: 1, task: "Go back to Ed ready to move off Productive: list what else lives in it and what replaces it", who: "Jem, Micky", when: "January" },
       { id: "timesheets-20", stage: 1, task: "Resourcing & Capacity call: what Productive is used for, what works, what doesn't, and whether to switch tools or build some of it with Claude", who: "Micky, Ed, Fergus, Stef, Allyssa, Jem", when: "Tue 8 Dec" },
@@ -271,6 +289,17 @@ export const BIG5: B5Job[] = [
       { id: "timesheets-9", stage: 4, task: "Go or no-go at a capacity meeting before the January rollout", who: "Ed, Micky", when: "before January" },
     ],
     notes: [{
+      date: "Thu 3 Dec", title: "Slack update", who: "Micky",
+      heard: [
+        "Micky sent Jem the draft timesheet skill. It combines Nicky's, Fergus's and Lucy's prompts.",
+        "She had made a Claude project for it but it was private and couldn't be switched to shared, so she couldn't invite Jem.",
+        "She asked Jem to look it over, make a shared project and share it with her, so Nicky, Fergus, Stef and Lucy can test it on Fri 4 Dec.",
+      ],
+      actions: [
+        { task: "Look over the skill, set it up as a shared project and share it with Micky", who: "Jem", when: "before Fri 4 Dec" },
+        { task: "Test the combined skill", who: "Nicky, Fergus, Stef, Lucy", when: "Fri 4 Dec" },
+      ],
+    }, MINUTES_DEC3, {
       date: "Wed 2 Dec", title: "Slack update (Productive)", who: "Ed, Micky",
       heard: ["Ed found the Client Service workflows the team wrote when Productive was set up (every department did one), and asked Micky to share the full set with Jem."],
       open: ["Whether Micky has all the department workflows in one folder."],
@@ -570,7 +599,7 @@ export const BIG5: B5Job[] = [
       { id: "finance-3", stage: 0, task: "Hold the intake call", who: "Sam, Jem (Ed, Allyssa)", when: "by Fri 18 Dec" },
       { id: "finance-4", stage: 4, task: "Budgets, invoicing and recon live", who: "Sam, Jem", when: "end of March" },
     ],
-    notes: [DATES_DEC2, CONNECT_DEC2, LEADERSHIP_PREREAD, WEEKLY_UPDATE, DEADLINES_REPLY, PROGRESS_CHECK, {
+    notes: [MINUTES_DEC3, DATES_DEC2, CONNECT_DEC2, LEADERSHIP_PREREAD, WEEKLY_UPDATE, DEADLINES_REPLY, PROGRESS_CHECK, {
       date: "Wed 18 Nov", title: "Update", who: "Jem",
       heard: ["The intake listed for Thu 19 Nov wasn't booked: Sam was away. To rebook."],
     }, {
@@ -600,7 +629,7 @@ export const BIG5: B5Job[] = [
       { id: "tasks-4", stage: 0, task: "Australia intake with the new Group Account Director", who: "Jem, new GAD", when: "January" },
       { id: "tasks-5", stage: 4, task: "Task management and client hygiene live", who: "to confirm", when: "end of March" },
     ],
-    notes: [DATES_DEC2, CONNECT_DEC2, LEADERSHIP_PREREAD, WEEKLY_UPDATE, DEADLINES_REPLY, PROGRESS_CHECK, {
+    notes: [MINUTES_DEC3, DATES_DEC2, CONNECT_DEC2, LEADERSHIP_PREREAD, WEEKLY_UPDATE, DEADLINES_REPLY, PROGRESS_CHECK, {
       date: "Thu 19 Nov", title: "Slack update", who: "Stef",
       heard: ["Stef has set Claude up to run her post-WIP steps on its own once a client WIP wraps: a client follow-up email with tasks split into ours and theirs, an internal WIP summary with actions posted to the client's Slack channel, and an update to the WIP tracker (that last one still being tested)."],
       open: ["Whether Stef's setup is the starting point for the WIP and follow-up part of this job."],
